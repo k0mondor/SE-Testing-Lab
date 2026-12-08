@@ -1,0 +1,33 @@
+# Dependencies and generated artifacts
+node_modules/
+target/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+.tmp/
+.old/
+release/
+*.log
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+*.iml
+# Local runtime and credentials
+**/script/xaccount
+**/script/deploy/.generated/
+**/script/deploy/.runtime/
+**/script/deploy/logs/
+**/script/deploy/pids/
+records/**/raw/
+
+# Local DSH and Node installation
+/agent-team/.runtime/
+
+# Preliminary agent-framework trials (kept locally, not course deliverables)
+/agent-team/sandbox/trial-*/
+/records/trials/trial-*/
+/agent-team/trial-task.txt

@@ -1,0 +1,16 @@
+name: Repository structure
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check repository entry points
+        shell: bash
+        run: |
+          for path in README.md CONTRIBUTING.md app/readme.md meterials/code meterials/docs agent-team tests deploy docs records; do
+            test -e "$path" || { echo "Missing: $path"; exit 1; }
+          done
+# Only checks layout. Build and product tests are not configured yet.
