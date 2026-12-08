@@ -141,3 +141,7 @@ python agent-team/evidence_runner.py --help
 - Git提示GIT_CONFIG_KEY_0缺失：属于环境配置问题，保留报错联系组长，不全局修改Git配置掩盖。
 
 官方资料：[DSH项目](https://github.com/deepseek-ai/deepseek-harness)、[模型配置](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/providers.md)。当前说明对应锁定版本，后续升级需要重新核对。
+
+## 省Token默认规则
+
+角色提示与工具已精简。默认只写必要代码测试、runner原始证据和一份简短报告；不生成全仓清单、重复日志或角色长报告。移除默认网页搜索、办公文件、插件管理等非本轮开发必需工具；文件操作、终端、检索、团队协作及上下文压缩保留。省Token效果需要真实任务对比，尚无量化保证。已有会话可能保留旧预设，请新建会话验证。
