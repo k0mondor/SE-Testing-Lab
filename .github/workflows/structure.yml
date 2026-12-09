@@ -13,4 +13,8 @@ jobs:
           for path in README.md CONTRIBUTING.md app/readme.md meterials/code meterials/docs agent-team tests deploy docs records; do
             test -e "$path" || { echo "Missing: $path"; exit 1; }
           done
-# Only checks layout. Build and product tests are not configured yet.
+# Fast layout/configuration checks only; no full build or product tests.
+      - name: Test local environment configuration
+        run: python3 -B -m unittest discover -s deploy/tests -v
+      - name: Check build helper syntax
+        run: bash -n deploy/build-backend.sh

@@ -1,0 +1,49 @@
+services:
+  installer:
+    image: se-testing-lab/builder:jdk25-node22
+    profiles: [setup]
+    working_dir: /workspace
+    env_file: .local/core.env
+    environment:
+      SC_ENV_FILE: /run/core.env
+    volumes:
+      - backend-source:/workspace
+      - maven-cache:/root/.m2
+      - ./.local/maven-settings.xml:/root/.m2/settings.xml:ro
+      - ./.local/core.env:/run/core.env:ro
+    networks: [infra]
+    command: [bash, -lc, "mvn -B -ntp -f deliverable/core/src/pom.xml -pl application dependency:build-classpath -Dmdep.outputFile=/workspace/deliverable/core/src/application/target/cp.txt && bash script/deploy/install.sh"]
+  core:
+    image: se-testing-lab/builder:jdk25-node22
+    working_dir: /workspace
+    env_file: .local/core.env
+    environment:
+      JAVA_TOOL_OPTIONS: -Xms256m -Xmx2g
+    ports: ["127.0.0.1:28280:28280"]
+    volumes:
+      - backend-source:/workspace:ro
+    networks: [default, infra]
+    command: [bash, -lc, "exec java -jar deliverable/core/src/application/target/*-boot.jar"]
+  console:
+    image: se-testing-lab/builder:jdk25-node22
+    working_dir: /workspace/deliverable/webconsole/src
+    environment:
+      CI: "true"
+      VITE_XY_TARGET: http://core:28280
+      VITE_APP_TITLE: SConnect
+    ports: ["127.0.0.1:28100:3001"]
+    volumes:
+      - ../app:/workspace
+      - console-modules:/workspace/deliverable/webconsole/src/node_modules
+    networks: [default]
+    command: [pnpm, -F, webconsole, dev, --host, 0.0.0.0, --port, "3001"]
+networks:
+  infra:
+    external: true
+    name: sconnect_net
+volumes:
+  maven-cache:
+  backend-source:
+    external: true
+    name: deploy_backend-source
+  console-modules:

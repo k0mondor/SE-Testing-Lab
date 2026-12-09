@@ -31,3 +31,8 @@ records/**/raw/
 /agent-team/sandbox/trial-*/
 /records/trials/trial-*/
 /agent-team/trial-task.txt
+
+# pnpm local dependency store
+.pnpm-store/
+
+/deploy/.local/

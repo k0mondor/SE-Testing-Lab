@@ -16,6 +16,6 @@
 
 ## 当前状态
 
-目前仅完成目录和协作模板，尚未验证构建、部署或测试通过。仿真方向拟采用pandapower，多Agent方向拟验证DeepSeek Harness。
+已配置DSH四角色开发团队，并在本机Docker中构建、初始化SConnect核心服务，前后端已接通。启动步骤见[Docker环境指南](deploy/README.md)，Agent配置见[四角色指南](agent-team/README.md)。全新机器复现及完整功能回归仍待验证；pandapower仿真功能尚未开发。
 
 先阅读[协作说明](CONTRIBUTING.md)、[开发说明](docs/development.md)及[交付追踪](docs/deliverables.md)。不要把老师基线的既有问题记成新增功能造成的回归。

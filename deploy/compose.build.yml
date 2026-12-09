@@ -1,0 +1,20 @@
+services:
+  builder:
+    image: se-testing-lab/builder:jdk25-node22
+    build:
+      context: .
+      dockerfile: Dockerfile.build
+    working_dir: /workspace
+    environment:
+      CI: "true"
+      SC_NPM_REGISTRY: https://registry.npmjs.org
+      npm_config_store_dir: /cache/pnpm
+    volumes:
+      - ../app:/workspace
+      - console-modules:/workspace/deliverable/webconsole/src/node_modules
+      - maven-cache:/root/.m2
+      - pnpm-cache:/cache/pnpm
+volumes:
+  maven-cache:
+  pnpm-cache:
+  console-modules:
