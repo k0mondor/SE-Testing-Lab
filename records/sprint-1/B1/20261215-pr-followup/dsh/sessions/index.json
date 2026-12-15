@@ -1,0 +1,57 @@
+{
+  "taskId": "B1-PR10-R1-20261215",
+  "sessions": [
+    {
+      "role": "requirements",
+      "agentPreset": "requirements-analyst",
+      "sessionId": "1303d5b7-a91b-4cf9-b6f9-4a65607fc535",
+      "parentSession": "session-ef83e63e-63e7-4d97-956c-fcbe59fd7d41",
+      "label": "需求对照与整改映射",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "requirements.md",
+      "sourceSha256": "c4dfe415ffc7b9256a82f6fc673ca5eeb75197aa6bfbb6214f8c09640da46f78",
+      "visibleEventCount": 82
+    },
+    {
+      "role": "developer",
+      "agentPreset": "developer",
+      "sessionId": "384d53ac-feae-4b51-b9b3-443b5ed3a3b7",
+      "parentSession": "session-ef83e63e-63e7-4d97-956c-fcbe59fd7d41",
+      "label": "模拟调用代码只读审查",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "developer.md",
+      "sourceSha256": "45035101742ec6edf683710d77e039b4f67daf9420d9f3c9284c040b454766f7",
+      "visibleEventCount": 75
+    },
+    {
+      "role": "tester",
+      "agentPreset": "test-engineer",
+      "sessionId": "96610625-f23e-4f87-81df-250c59c57337",
+      "parentSession": "session-ef83e63e-63e7-4d97-956c-fcbe59fd7d41",
+      "label": "独立复跑聚焦与模块测试",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "tester.md",
+      "sourceSha256": "2f458aa1b520e2415e7f7c7b1b10c7fa6a0137b8ceb4c9bc74f104b6c7febe31",
+      "visibleEventCount": 38
+    },
+    {
+      "role": "project-manager",
+      "agentPreset": "project-manager",
+      "sessionId": "session-ef83e63e-63e7-4d97-956c-fcbe59fd7d41",
+      "parentSession": null,
+      "label": null,
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": null,
+      "export": "project-manager.md",
+      "sourceSha256": "d00b22c38d29804dfbbb16da62adebbc114451bc561a0e3ecc907309de100944",
+      "visibleEventCount": 61
+    }
+  ]
+}

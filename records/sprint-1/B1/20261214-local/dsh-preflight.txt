@@ -1,0 +1,6 @@
+v24.23.0
+0.2.2-rc.5
+developer
+project-manager
+requirements-analyst
+test-engineer

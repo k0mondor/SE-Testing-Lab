@@ -1,0 +1,5 @@
+command: GIT_CONFIG_COUNT=0 bash ../../20261214-local/run-focused.sh
+cwd: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/records/sprint-1/B1/20261215-dsh/tester
+exit_code: 0
+duration_seconds: 3.36
+note: 同义重跑，仅清除格式错误的 GIT_CONFIG_* 环境变量；基线运行见 run-focused-asis.*

@@ -1,0 +1,11 @@
+{
+  "scope": "app/deliverable/core/src/application/target/sc-data/json",
+  "changes": [
+    {
+      "file": "system/widget_types/dashboards.json",
+      "key": "/resources/0",
+      "reason": "invalid base64",
+      "originalSha256": "da4a1f8fca313a354c0d11d79d89c3afc1d22255c487b416ca4cc6cf9bbb65fb"
+    }
+  ]
+}

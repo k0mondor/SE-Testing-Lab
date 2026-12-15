@@ -1,0 +1,2 @@
+PASS engineer login after S1 recovery
+PASS real S1 call recovers without restarting core: HTTP 200, converged=true, 2 buses, 1 line

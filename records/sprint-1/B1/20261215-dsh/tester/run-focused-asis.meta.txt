@@ -1,0 +1,4 @@
+command: bash records/sprint-1/B1/20261214-local/run-focused.sh
+cwd: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab
+exit_code: 0
+duration_seconds: 3.52

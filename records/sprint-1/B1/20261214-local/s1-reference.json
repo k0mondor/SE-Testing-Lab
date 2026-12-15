@@ -1,0 +1,18 @@
+{
+  "caseId": "two-bus-20kv-v1",
+  "python": "3.13.2",
+  "reference": {
+    "converged": true,
+    "buses": {
+      "BUS-SLACK": 1.0,
+      "BUS-LOAD": 0.9991989968543008
+    },
+    "lines": {
+      "LINE-1": 30.162729307766934
+    }
+  },
+  "absoluteTolerances": {
+    "voltagePu": 1e-08,
+    "loadingPercentagePoints": 1e-05
+  }
+}

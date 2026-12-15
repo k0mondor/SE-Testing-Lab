@@ -1,0 +1,57 @@
+PASS sys_admin fixture authority
+PASS sys_admin login
+PASS sys_admin profile
+PASS sys_admin token identity
+PASS tenant_admin fixture authority
+PASS tenant_admin login
+PASS tenant_admin profile
+PASS tenant_admin token identity
+PASS other_tenant_admin fixture authority
+PASS other_tenant_admin login
+PASS other_tenant_admin profile
+PASS other_tenant_admin token identity
+PASS customer fixture authority
+PASS customer login
+PASS customer profile
+PASS customer token identity
+PASS engineer fixture authority
+PASS engineer login
+PASS engineer profile
+PASS engineer token identity
+PASS wrong password
+PASS anonymous run
+PASS invalid token
+PASS tampered token
+PASS tenant_admin run denied
+PASS tenant_admin denial code
+PASS other_tenant_admin run denied
+PASS other_tenant_admin denial code
+PASS customer run denied
+PASS customer denial code
+PASS sys_admin run denied
+PASS sys_admin denial code
+PASS engineer cannot assign roles
+PASS customer engineer assignment denied
+PASS customer assignment code
+PASS sys_admin engineer assignment denied
+PASS sys_admin assignment code
+PASS other_tenant_admin engineer assignment denied
+PASS other_tenant_admin assignment code
+PASS unknown request field
+PASS forged tenant field
+PASS unknown case
+PASS wrong field type
+PASS array request
+PASS null request
+PASS missing request body
+PASS malformed JSON
+PASS non-JSON content type
+PASS empty object
+PASS empty object case
+PASS empty object convergence
+PASS empty object numeric reference
+PASS explicit fixed case
+PASS explicit fixed case case
+PASS explicit fixed case convergence
+PASS explicit fixed case numeric reference
+SUMMARY HTTP role, rejection, input and numeric checks passed

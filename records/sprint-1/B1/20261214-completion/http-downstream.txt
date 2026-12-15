@@ -1,0 +1,7 @@
+PASS engineer login for downstream checks
+PASS not-converged: HTTP 422 NOT_CONVERGED in 0.01s, response sanitized
+PASS http-not-converged: HTTP 422 NOT_CONVERGED in 0.00s, response sanitized
+PASS invalid-result: HTTP 502 INVALID_SIMULATION_RESULT in 0.00s, response sanitized
+PASS service-error: HTTP 502 SIMULATION_UNAVAILABLE in 0.00s, response sanitized
+PASS slow: HTTP 504 SIMULATION_TIMEOUT in 5.01s, response sanitized
+SUMMARY downstream error mapping passed

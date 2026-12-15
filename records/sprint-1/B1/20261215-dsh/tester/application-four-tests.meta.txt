@@ -1,0 +1,4 @@
+command: mvn -B -ntp -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationControllerTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest -Dsurefire.failIfNoSpecifiedTests=false test
+cwd: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab
+exit_code: 0
+duration_seconds: 22.18

@@ -1,0 +1,53 @@
+{
+  "task": "B1-PR10-R1-20261215",
+  "role": "tester",
+  "cwd": "/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab",
+  "runs": [
+    {
+      "id": "focused-attempt1",
+      "command": "bash records/sprint-1/B1/20261215-pr-followup/run-focused.sh",
+      "inner_command": "mvn -B -ntp -f \"$scratch/pom.xml\" -Dtest=SimulationControllerTest,SimulationClientTest test",
+      "exit_code": 0,
+      "seconds": 4,
+      "tests_run": 10, "failures": 0, "errors": 0, "skipped": 0,
+      "per_class": {"SimulationControllerTest": 8, "SimulationClientTest": 2},
+      "result": "BUILD SUCCESS",
+      "git_env_error": false,
+      "stdout": "focused-attempt1.stdout.txt",
+      "stderr": "focused-attempt1.stderr.txt"
+    },
+    {
+      "id": "application-attempt1",
+      "command": "mvn -B -ntp -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationControllerTest,SimulationClientTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest -Dsurefire.failIfNoSpecifiedTests=false test",
+      "exit_code": 0,
+      "seconds": 22,
+      "tests_run": 16, "failures": 0, "errors": 0, "skipped": 0,
+      "per_class": {"SimulationControllerTest": 8, "SimulationClientTest": 2, "SimulationJwtTest": 1, "UserRoleAssignmentTest": 2, "SimulationEngineerValidatorTest": 3},
+      "result": "BUILD SUCCESS",
+      "git_env_error": true,
+      "git_env_note": "git-commit-id:5.0.0 plugin logged WARNING with /usr/bin/git config --system --edit return code 128, 'error: missing config key GIT_CONFIG_KEY_0' (env GIT_CONFIG_COUNT=10 present); build continued and tests passed",
+      "stdout": "application-attempt1.stdout.txt",
+      "stderr": "application-attempt1.stderr.txt"
+    },
+    {
+      "id": "application-attempt2",
+      "command": "GIT_CONFIG_COUNT=0 mvn -B -ntp -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationControllerTest,SimulationClientTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest -Dsurefire.failIfNoSpecifiedTests=false test",
+      "exit_code": 0,
+      "seconds": 22,
+      "tests_run": 16, "failures": 0, "errors": 0, "skipped": 0,
+      "per_class": {"SimulationControllerTest": 8, "SimulationClientTest": 2, "SimulationJwtTest": 1, "UserRoleAssignmentTest": 2, "SimulationEngineerValidatorTest": 3},
+      "result": "BUILD SUCCESS",
+      "git_env_error": false,
+      "stdout": "application-attempt2.stdout.txt",
+      "stderr": "application-attempt2.stderr.txt"
+    }
+  ],
+  "test_locations": {
+    "SimulationControllerTest": "app/deliverable/core/src/application/src/test/java/com/sconnect/server/controller/SimulationControllerTest.java",
+    "SimulationClientTest": "app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationClientTest.java",
+    "SimulationJwtTest": "app/deliverable/core/src/application/src/test/java/com/sconnect/server/controller/SimulationJwtTest.java",
+    "UserRoleAssignmentTest": "app/deliverable/core/src/application/src/test/java/com/sconnect/server/controller/UserRoleAssignmentTest.java",
+    "SimulationEngineerValidatorTest": "app/deliverable/core/src/application/src/test/java/com/sconnect/server/dao/service/validator/SimulationEngineerValidatorTest.java"
+  },
+  "notes": "Audit/regression only; no tests or implementation modified; no runner init/red/green/deliver/finalize invoked; no commit/push. Initial shell env had GIT_CONFIG_COUNT=10 (plus GIT_CONFIG_KEY_*/VALUE_*), which caused the attempt1 git-commit-id warning; clearing only GIT_CONFIG_COUNT in attempt2 removed it."
+}

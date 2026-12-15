@@ -1,0 +1,57 @@
+{
+  "taskId": "B1-DSH-20261215",
+  "sessions": [
+    {
+      "role": "developer",
+      "agentPreset": "developer",
+      "sessionId": "44ff35b1-703d-42fd-9e4d-b77091dbc0c7",
+      "parentSession": "session-9f7ef287-5d8a-4955-b7df-569872bd36d0",
+      "label": "后端实现只读缺陷审查",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "developer.md",
+      "sourceSha256": "6666bd0fb346f3fef516a10b7cb309f69714aa6d26a3878daefd8a204db09adc",
+      "visibleEventCount": 173
+    },
+    {
+      "role": "requirements",
+      "agentPreset": "requirements-analyst",
+      "sessionId": "b7555ec7-6b75-4c54-a1f1-38a8022b409d",
+      "parentSession": "session-9f7ef287-5d8a-4955-b7df-569872bd36d0",
+      "label": "需求验收映射与缺口审计",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "requirements.md",
+      "sourceSha256": "dbbf8d1d847b41c621741e81dbfdcb57aae01da4be65358c931bd360ecb9cd3c",
+      "visibleEventCount": 48
+    },
+    {
+      "role": "tester",
+      "agentPreset": "test-engineer",
+      "sessionId": "beed5363-9b18-4b2a-80f5-eb630eed6e9b",
+      "parentSession": "session-9f7ef287-5d8a-4955-b7df-569872bd36d0",
+      "label": "独立复跑后端测试并留存证据",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "tester.md",
+      "sourceSha256": "db4e87d5df4a4482bdd039746b92df673f414dac31ead1039f7d0be99156f56b",
+      "visibleEventCount": 25
+    },
+    {
+      "role": "project-manager",
+      "agentPreset": "project-manager",
+      "sessionId": "session-9f7ef287-5d8a-4955-b7df-569872bd36d0",
+      "parentSession": null,
+      "label": null,
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": null,
+      "export": "project-manager.md",
+      "sourceSha256": "ae8be7b0490af050d34673b4295bf214ffccbbbb4eeff67daeade3349a4c1698",
+      "visibleEventCount": 63
+    }
+  ]
+}

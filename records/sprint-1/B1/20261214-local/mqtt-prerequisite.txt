@@ -1,0 +1,220 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Detecting the operating system and CPU architecture
+[INFO] ------------------------------------------------------------------------
+[INFO] os.detected.name: osx
+[INFO] os.detected.arch: aarch_64
+[INFO] os.detected.bitness: 64
+[INFO] os.detected.version: 26.7
+[INFO] os.detected.version.major: 26
+[INFO] os.detected.version.minor: 7
+[INFO] os.detected.classifier: osx-aarch_64
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] SConnect                                                           [pom]
+[INFO] SConnect Server Commons                                            [pom]
+[INFO] SConnect Server Common Data                                        [jar]
+[INFO] SConnect Server Common Utils                                       [jar]
+[INFO] 
+[INFO] -----------------------< com.sconnect:sconnect >------------------------
+[INFO] Building SConnect 4.4.1-SNAPSHOT                                   [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] Artifact org.apache.maven:maven-parent:pom:43 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven:maven-parent:pom:43 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ sconnect ---
+[INFO] Artifact org.codehaus.plexus:plexus:pom:17 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus:pom:17 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus-xml:pom:3.0.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus-xml:pom:3.0.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus:pom:18 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus:pom:18 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus-xml:jar:3.0.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Artifact org.codehaus.plexus:plexus-xml:jar:3.0.1 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases), apache.snapshots (https://repository.apache.org/snapshots, default, snapshots)]
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/pom.xml to /Users/chellyma/.m2/repository/com/sconnect/sconnect/4.4.1-SNAPSHOT/sconnect-4.4.1-SNAPSHOT.pom
+[INFO] 
+[INFO] ------------------------< com.sconnect:common >-------------------------
+[INFO] Building SConnect Server Commons 4.4.1-SNAPSHOT                    [2/4]
+[INFO]   from common/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ common ---
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/pom.xml to /Users/chellyma/.m2/repository/com/sconnect/common/4.4.1-SNAPSHOT/common-4.4.1-SNAPSHOT.pom
+[INFO] 
+[INFO] ----------------------< com.sconnect.common:data >----------------------
+[INFO] Building SConnect Server Common Data 4.4.1-SNAPSHOT                [3/4]
+[INFO]   from common/data/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Artifact org.apache.maven.plugins:maven-plugins:pom:45 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven.plugins:maven-plugins:pom:45 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven:maven-parent:pom:45 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.apache.maven:maven-parent:pom:45 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] 
+[INFO] --- build-helper:1.12:add-source (add-source) @ data ---
+[INFO] Source directory: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/target/generated-sources/java added.
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ data ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/templates
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ data ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ data ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ data ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ data ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ data ---
+[INFO] Artifact org.codehaus.plexus:plexus-utils:pom:4.0.2 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.codehaus.plexus:plexus-utils:pom:4.0.2 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.junit:junit-bom:pom:5.13.4 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.junit:junit-bom:pom:5.13.4 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.codehaus.plexus:plexus:pom:24 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.codehaus.plexus:plexus:pom:24 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.codehaus.plexus:plexus-utils:jar:4.0.2 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.codehaus.plexus:plexus-utils:jar:4.0.2 is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public, default, releases+snapshots), gradle-releases (https://repo.gradle.org/artifactory/libs-releases, default, releases+snapshots), central-apache (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Building jar: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/target/data-4.4.1-SNAPSHOT.jar
+[INFO] 
+[INFO] >>> source:3.2.1:jar (attach-sources) > generate-sources @ data >>>
+[INFO] 
+[INFO] --- build-helper:1.12:add-source (add-source) @ data ---
+[INFO] Source directory: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/target/generated-sources/java added.
+[INFO] 
+[INFO] <<< source:3.2.1:jar (attach-sources) < generate-sources @ data <<<
+[INFO] 
+[INFO] 
+[INFO] --- source:3.2.1:jar (attach-sources) @ data ---
+[INFO] Skipping source per configuration.
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ data ---
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/pom.xml to /Users/chellyma/.m2/repository/com/sconnect/common/data/4.4.1-SNAPSHOT/data-4.4.1-SNAPSHOT.pom
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/target/data-4.4.1-SNAPSHOT.jar to /Users/chellyma/.m2/repository/com/sconnect/common/data/4.4.1-SNAPSHOT/data-4.4.1-SNAPSHOT.jar
+[INFO] 
+[INFO] ----------------------< com.sconnect.common:util >----------------------
+[INFO] Building SConnect Server Common Utils 4.4.1-SNAPSHOT               [4/4]
+[INFO]   from common/util/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ util ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ util ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 45 source files with javac [debug release 25] to target/classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/SystemUtil.java:[19,1] Field 'log' already exists.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/ExceptionUtil.java:[16,1] Field 'log' already exists.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/SconnectScheduledThreadPoolExecutor.java:[14,1] Field 'log' already exists.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/JacksonUtil.java:[57,1] Field 'log' already exists.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/SslUtil.java:[36,1] Field 'log' already exists.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/SsrfProtectionValidator.java:[20,1] Field 'log' already exists.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/AzureIotHubUtil.java:[21,1] Field 'log' already exists.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/JacksonUtil.java:[89,13] com.fasterxml.jackson.databind.cfg.MapperBuilder中的serializationInclusion(com.fasterxml.jackson.annotation.JsonInclude.Include)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/JacksonUtil.java:[92,13] com.fasterxml.jackson.databind.cfg.MapperBuilder中的serializationInclusion(com.fasterxml.jackson.annotation.JsonInclude.Include)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/JacksonUtil.java:[464,70] 方法调用未经过检查: 将类 com.fasterxml.jackson.databind.type.TypeFactory中的方法 constructCollectionType应用到给定的类型
+  需要: java.lang.Class<? extends java.util.Collection>,java.lang.Class<?>
+  找到:    java.lang.Class,java.lang.Class<capture#1, 共 ?>
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/src/main/java/com/sconnect/common/util/JacksonUtil.java:[464,71] 未经检查的转换
+  需要: java.lang.Class<? extends java.util.Collection>
+  找到:    java.lang.Class
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ util ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ util ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ util ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ util ---
+[INFO] Building jar: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/target/util-4.4.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ util ---
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/pom.xml to /Users/chellyma/.m2/repository/com/sconnect/common/util/4.4.1-SNAPSHOT/util-4.4.1-SNAPSHOT.pom
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/util/target/util-4.4.1-SNAPSHOT.jar to /Users/chellyma/.m2/repository/com/sconnect/common/util/4.4.1-SNAPSHOT/util-4.4.1-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for SConnect 4.4.1-SNAPSHOT:
+[INFO] 
+[INFO] SConnect ........................................... SUCCESS [ 33.692 s]
+[INFO] SConnect Server Commons ............................ SUCCESS [  0.003 s]
+[INFO] SConnect Server Common Data ........................ SUCCESS [01:56 min]
+[INFO] SConnect Server Common Utils ....................... SUCCESS [  1.183 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:31 min
+[INFO] Finished at: 2026-12-14T20:54:42+08:00
+[INFO] ------------------------------------------------------------------------
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sconnect:netty-mqtt:jar:4.4.1-SNAPSHOT
+[WARNING] 'parent.relativePath' of POM com.sconnect:netty-mqtt:4.4.1-SNAPSHOT (/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/connectivity/src/netty-mqtt/pom.xml) points at com.sconnect.connectivity:connectivity instead of com.sconnect:sconnect, please verify your project structure @ line 10, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Detecting the operating system and CPU architecture
+[INFO] ------------------------------------------------------------------------
+[INFO] os.detected.name: osx
+[INFO] os.detected.arch: aarch_64
+[INFO] os.detected.bitness: 64
+[INFO] os.detected.version: 26.7
+[INFO] os.detected.version.major: 26
+[INFO] os.detected.version.minor: 7
+[INFO] os.detected.classifier: osx-aarch_64
+[INFO] 
+[INFO] ----------------------< com.sconnect:netty-mqtt >-----------------------
+[INFO] Building Netty MQTT Client 4.4.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ netty-mqtt ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/connectivity/src/netty-mqtt/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ netty-mqtt ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 21 source files with javac [debug release 25] to target/classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ netty-mqtt ---
+[INFO] Not copying test resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ netty-mqtt ---
+[INFO] Not compiling test sources
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ netty-mqtt ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ netty-mqtt ---
+[INFO] Building jar: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/connectivity/src/netty-mqtt/target/netty-mqtt-4.4.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ netty-mqtt ---
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/connectivity/src/netty-mqtt/pom.xml to /Users/chellyma/.m2/repository/com/sconnect/netty-mqtt/4.4.1-SNAPSHOT/netty-mqtt-4.4.1-SNAPSHOT.pom
+[INFO] Installing /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/connectivity/src/netty-mqtt/target/netty-mqtt-4.4.1-SNAPSHOT.jar to /Users/chellyma/.m2/repository/com/sconnect/netty-mqtt/4.4.1-SNAPSHOT/netty-mqtt-4.4.1-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:22 min
+[INFO] Finished at: 2026-12-14T20:56:05+08:00
+[INFO] ------------------------------------------------------------------------

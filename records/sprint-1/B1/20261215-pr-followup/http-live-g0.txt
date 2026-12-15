@@ -1,0 +1,45 @@
+PASS real engineer password login
+PASS sys_admin real login
+PASS sys_admin run denied
+PASS tenant_admin real login
+PASS tenant_admin run denied
+PASS customer real login
+PASS customer run denied
+PASS anonymous run denied
+PASS first real solve
+PASS first real solve convergence
+PASS first real solve case
+PASS first real solve bus set
+PASS first real solve line set
+PASS second real solve
+PASS second real solve convergence
+PASS second real solve case
+PASS second real solve bus set
+PASS second real solve line set
+PASS distinct runIds
+PASS empty object rejected
+PASS empty object rejected code
+PASS empty object rejected message
+PASS extra tenant field rejected
+PASS extra tenant field rejected code
+PASS extra tenant field rejected message
+PASS duplicate field rejected
+PASS duplicate field rejected code
+PASS duplicate field rejected message
+PASS malformed JSON rejected
+PASS malformed JSON rejected code
+PASS malformed JSON rejected message
+PASS empty body rejected
+PASS empty body rejected code
+PASS empty body rejected message
+PASS unknown case
+PASS unknown case code
+PASS unknown case message
+PASS non-JSON media type
+PASS non-JSON media type code
+PASS non-JSON media type message
+PASS 4096-byte request accepted
+PASS 4097-byte request rejected
+PASS 4097-byte request rejected code
+PASS 4097-byte request rejected message
+SUMMARY confirmed G0 HTTP contract passed

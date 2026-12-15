@@ -1,0 +1,6 @@
+PASS resume local sys_admin session from private file
+PASS provision and login tenant-admin as TENANT_ADMIN
+PASS provision and login other-tenant-admin as TENANT_ADMIN
+PASS provision and login customer-user as CUSTOMER_USER
+PASS provision and login simulation-engineer as SIMULATION_ENGINEER
+PASS account fixture saved to private local file

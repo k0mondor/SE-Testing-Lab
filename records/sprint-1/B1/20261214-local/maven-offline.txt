@@ -1,0 +1,41 @@
+[INFO] Scanning for projects...
+[WARNING] The POM for kr.motd.maven:os-maven-plugin:jar:1.7.1 is missing, no dependency information available
+[ERROR] [ERROR] Some problems were encountered while processing the POMs:
+[ERROR] Unresolveable build extension: Plugin kr.motd.maven:os-maven-plugin:1.7.1 or one of its dependencies could not be resolved:
+	Cannot access sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public) in offline mode and the artifact kr.motd.maven:os-maven-plugin:jar:1.7.1 has not been downloaded from it before.
+	Cannot access gradle-releases (https://repo.gradle.org/artifactory/libs-releases) in offline mode and the artifact kr.motd.maven:os-maven-plugin:jar:1.7.1 has not been downloaded from it before.
+	Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact kr.motd.maven:os-maven-plugin:jar:1.7.1 has not been downloaded from it before.
+ @ 
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: io.netty:netty-bom:pom:4.1.138.Final (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact io.netty:netty-bom:pom:4.1.138.Final has not been downloaded from it before. @ line 971, column 25
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: com.fasterxml.jackson:jackson-bom:pom:2.21.7 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact com.fasterxml.jackson:jackson-bom:pom:2.21.7 has not been downloaded from it before. @ line 1021, column 25
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: org.apache.pulsar:pulsar-bom:pom:4.0.1 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact org.apache.pulsar:pulsar-bom:pom:4.0.1 has not been downloaded from it before. @ line 1074, column 25
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: io.opentelemetry:opentelemetry-bom:pom:1.62.0 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact io.opentelemetry:opentelemetry-bom:pom:1.62.0 has not been downloaded from it before. @ line 1082, column 25
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.boot:spring-boot-dependencies:pom:3.5.15 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact org.springframework.boot:spring-boot-dependencies:pom:3.5.15 has not been downloaded from it before. @ line 1109, column 25
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: org.thingsboard.langchain4j:langchain4j-bom:pom:1.16.1-TB1 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact org.thingsboard.langchain4j:langchain4j-bom:pom:1.16.1-TB1 has not been downloaded from it before. @ line 1126, column 25
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: software.amazon.awssdk:bom:pom:2.31.62 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact software.amazon.awssdk:bom:pom:2.31.62 has not been downloaded from it before. @ line 1133, column 25
+[ERROR] Non-resolvable import POM: The following artifacts could not be resolved: com.azure:azure-sdk-bom:pom:1.2.33 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact com.azure:azure-sdk-bom:pom:1.2.33 has not been downloaded from it before. @ line 1140, column 25
+ @ 
+[ERROR] The build could not read 1 project -> [Help 1]
+[ERROR]   
+[ERROR]   The project com.sconnect:sconnect:4.4.1-SNAPSHOT (/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/pom.xml) has 9 errors
+[ERROR]     Unresolveable build extension: Plugin kr.motd.maven:os-maven-plugin:1.7.1 or one of its dependencies could not be resolved:
+[ERROR]     	Cannot access sconnect-repo (https://repo.thingsboard.io/artifactory/libs-release-public) in offline mode and the artifact kr.motd.maven:os-maven-plugin:jar:1.7.1 has not been downloaded from it before.
+[ERROR]     	Cannot access gradle-releases (https://repo.gradle.org/artifactory/libs-releases) in offline mode and the artifact kr.motd.maven:os-maven-plugin:jar:1.7.1 has not been downloaded from it before.
+[ERROR]     	Cannot access central (https://repo.maven.apache.org/maven2) in offline mode and the artifact kr.motd.maven:os-maven-plugin:jar:1.7.1 has not been downloaded from it before.
+[ERROR]     -> [Help 2]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: io.netty:netty-bom:pom:4.1.138.Final (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact io.netty:netty-bom:pom:4.1.138.Final has not been downloaded from it before. @ line 971, column 25 -> [Help 3]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: com.fasterxml.jackson:jackson-bom:pom:2.21.7 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact com.fasterxml.jackson:jackson-bom:pom:2.21.7 has not been downloaded from it before. @ line 1021, column 25 -> [Help 3]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: org.apache.pulsar:pulsar-bom:pom:4.0.1 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact org.apache.pulsar:pulsar-bom:pom:4.0.1 has not been downloaded from it before. @ line 1074, column 25 -> [Help 3]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: io.opentelemetry:opentelemetry-bom:pom:1.62.0 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact io.opentelemetry:opentelemetry-bom:pom:1.62.0 has not been downloaded from it before. @ line 1082, column 25 -> [Help 3]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: org.springframework.boot:spring-boot-dependencies:pom:3.5.15 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact org.springframework.boot:spring-boot-dependencies:pom:3.5.15 has not been downloaded from it before. @ line 1109, column 25 -> [Help 3]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: org.thingsboard.langchain4j:langchain4j-bom:pom:1.16.1-TB1 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact org.thingsboard.langchain4j:langchain4j-bom:pom:1.16.1-TB1 has not been downloaded from it before. @ line 1126, column 25 -> [Help 3]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: software.amazon.awssdk:bom:pom:2.31.62 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact software.amazon.awssdk:bom:pom:2.31.62 has not been downloaded from it before. @ line 1133, column 25 -> [Help 3]
+[ERROR]     Non-resolvable import POM: The following artifacts could not be resolved: com.azure:azure-sdk-bom:pom:1.2.33 (absent): Cannot access central (https://repo1.maven.org/maven2/) in offline mode and the artifact com.azure:azure-sdk-bom:pom:1.2.33 has not been downloaded from it before. @ line 1140, column 25 -> [Help 3]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/ProjectBuildingException
+[ERROR] [Help 2] http://cwiki.apache.org/confluence/display/MAVEN/PluginManagerException
+[ERROR] [Help 3] http://cwiki.apache.org/confluence/display/MAVEN/UnresolvableModelException

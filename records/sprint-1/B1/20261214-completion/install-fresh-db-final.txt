@@ -1,0 +1,48 @@
+  _____ _     _                 ____                      _
+ |_   _| |__ (_)_ __   __ _ ___| __ )  ___   __ _ _ __ __| |
+   | | | '_ \| | '_ \ / _` / __|  _ \ / _ \ / _` | '__/ _` |
+   | | | | | | | | | | (_| \__ \ |_) | (_) | (_| | | | (_| |
+   |_| |_| |_|_|_| |_|\__, |___/____/ \___/ \__,_|_|  \__,_|
+                      |___/
+
+ ===========================================================
+ ::  ::      
+ ===========================================================
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::allocateMemory has been called by io.netty.util.internal.PlatformDependent0$2 (file:/Users/chellyma/.m2/repository/io/netty/netty-common/4.1.138.Final/netty-common-4.1.138.Final.jar)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$2
+WARNING: sun.misc.Unsafe::allocateMemory will be removed in a future release
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.kenai.jffi.internal.StubLoader in an unnamed module (file:/Users/chellyma/.m2/repository/com/github/jnr/jffi/1.2.16/jffi-1.2.16.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-12-15 00:34:14,444 [main] WARN  org.owasp.validator.html.Policy - The directive "noopenerAndNoreferrerAnchors" is enabled by default, but disabled in this policy. It is recommended to leave it enabled to prevent reverse tabnabbing attacks.
+2026-12-15 00:34:15,156 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:15,422 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:15,699 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:16,160 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:16,301 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:16,444 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:16,628 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:17,029 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:17,131 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:17,547 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:17,576 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:17,789 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:17,844 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:17,853 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:18,129 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:18,161 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:18,184 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:18,450 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:18,554 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:18,589 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:18,650 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:19,303 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:20,178 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:20,206 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:20,594 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:20,897 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image
+2026-12-15 00:34:21,689 [main] WARN  c.s.server.dao.util.ImageUtils - Couldn't process image/png (PNG-IHDR) with ImageIO, leaving preview as original image

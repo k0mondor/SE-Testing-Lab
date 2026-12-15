@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.AssertionError: Engineer role missing
+	at AuthorityCheck.main(AuthorityCheck.java:6)

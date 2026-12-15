@@ -1,0 +1,6 @@
+PASS provision and login sys_admin as SYS_ADMIN
+PASS provision and login tenant-admin as TENANT_ADMIN
+PASS provision and login other-tenant-admin as TENANT_ADMIN
+PASS provision and login customer-user as CUSTOMER_USER
+PASS provision and login simulation-engineer as SIMULATION_ENGINEER
+PASS account fixture saved to private local file

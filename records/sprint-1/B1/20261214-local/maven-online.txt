@@ -1,0 +1,318 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Detecting the operating system and CPU architecture
+[INFO] ------------------------------------------------------------------------
+[INFO] os.detected.name: osx
+[INFO] os.detected.arch: aarch_64
+[INFO] os.detected.bitness: 64
+[INFO] os.detected.version: 26.7
+[INFO] os.detected.version.major: 26
+[INFO] os.detected.version.minor: 7
+[INFO] os.detected.classifier: osx-aarch_64
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] SConnect                                                           [pom]
+[INFO] SConnect Server Commons                                            [pom]
+[INFO] SConnect Server Common Data                                        [jar]
+[INFO] SConnect Server Common Messages                                    [jar]
+[INFO] SConnect Server Common Utils                                       [jar]
+[INFO] SConnect Server Common Protobuf and gRPC structures                [jar]
+[INFO] SConnect Actor system                                              [jar]
+[INFO] SConnect Server Stats                                              [jar]
+[INFO] SConnect Server Common Cluster API                                 [jar]
+[INFO] SConnect Server Service Info Provider API                          [jar]
+[INFO] SConnect Server Queue components                                   [jar]
+[INFO] SConnect Server Common Cache                                       [jar]
+[INFO] SConnect Server Commons                                            [pom]
+[INFO] SConnect Server Common Transport components                        [jar]
+[INFO] SConnect MQTT Transport Common                                     [jar]
+[INFO] SConnect HTTP Transport Common                                     [jar]
+[INFO] SConnect CoAP server                                               [jar]
+[INFO] SConnect CoAP Transport Common                                     [jar]
+[INFO] SConnect LwM2M Transport Common                                    [jar]
+[INFO] SConnect SNMP Transport Common                                     [jar]
+[INFO] SConnect Script Invoke Commons                                     [pom]
+[INFO] SConnect Server Script invoke API                                  [jar]
+[INFO] SConnect Integration Commons                                       [pom]
+[INFO] SConnect Server Common Integration components                      [jar]
+[INFO] SConnect Server HTTP Integrations                                  [jar]
+[INFO] SConnect Server MQTT Integrations                                  [jar]
+[INFO] SConnect Server Google Cloud Integrations                          [jar]
+[INFO] SConnect Server AWS Integrations                                   [jar]
+[INFO] SConnect Server OPC UA Integrations                                [jar]
+[INFO] SConnect Server Kafka Integrations                                 [jar]
+[INFO] SConnect Server RabbitMQ Integrations                              [jar]
+[INFO] SConnect Server Apache Pulsar Integrations                         [jar]
+[INFO] SConnect Server Tuya Integrations                                  [jar]
+[INFO] SConnect Server CoAP Integrations                                  [jar]
+[INFO] SConnect Server Azure Integrations                                 [jar]
+[INFO] SConnect Server Cluster Integration API                            [jar]
+[INFO] SConnect Server Common DAO API                                     [jar]
+[INFO] SConnect Server Remote Edge wrapper                                [jar]
+[INFO] SConnect Server Remote Agent wrapper                               [jar]
+[INFO] SConnect Server Version Control API                                [jar]
+[INFO] SConnect Rest Client                                               [jar]
+[INFO] SConnect Report Common                                             [jar]
+[INFO] SConnect Extensions                                                [pom]
+[INFO] SConnect Rule Engine API                                           [jar]
+[INFO] SConnect Server JS Client for remote JS execution                  [jar]
+[INFO] SConnect EDGEQUERY API                                             [jar]
+[INFO] SConnect Server DAO Layer                                          [jar]
+[INFO] SConnect Rule Engine Components                                    [jar]
+[INFO] SConnect Server Application                                        [jar]
+[INFO] 
+[INFO] -----------------------< com.sconnect:sconnect >------------------------
+[INFO] Building SConnect 4.4.1-SNAPSHOT                                  [1/49]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] ------------------------< com.sconnect:common >-------------------------
+[INFO] Building SConnect Server Commons 4.4.1-SNAPSHOT                   [2/49]
+[INFO]   from common/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] ----------------------< com.sconnect.common:data >----------------------
+[INFO] Building SConnect Server Common Data 4.4.1-SNAPSHOT               [3/49]
+[INFO]   from common/data/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- build-helper:1.12:add-source (add-source) @ data ---
+[INFO] Source directory: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/target/generated-sources/java added.
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ data ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/templates
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ data ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 1327 source files with javac [debug release 25] to target/classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/tenant/profile/DefaultTenantProfileConfiguration.java:[198,17] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/tenant/profile/DefaultTenantProfileConfiguration.java:[218,18] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/tenant/profile/DefaultTenantProfileConfiguration.java:[220,18] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/blob/BlobEntityWithCustomerInfo.java:[9,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/style/BorderType.java:[13,5] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/SubReportComponent.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/TimeSeriesChartThreshold.java:[11,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/configuration/aggregation/single/interval/YearInterval.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/BarWithLabelsSeriesSettings.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/AbstractImageComponent.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/TimeSeriesChartYAxisSettings.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/edgequery/fields/IntegrationFields.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/TimeseriesTableComponent.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/configuration/aggregation/single/interval/WeekSunSatInterval.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/scheduler/YearlyRepeat.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/configuration/aggregation/single/interval/WeekInterval.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/edgequery/fields/ReportFields.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/image/ImageAlignment.java:[15,5] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/ReportBarChartSettings.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/configuration/aggregation/single/interval/DayInterval.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/permission/QueryContext.java:[42,28] Not generating setter for this field: Setters cannot be generated for final fields.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/permission/QueryContext.java:[46,30] Not generating setter for this field: Setters cannot be generated for final fields.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/DividerComponent.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/style/FontStyle.java:[13,5] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/scheduler/DailyRepeat.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/PdfReportTemplateConfig.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/ReportBarChartWithLabelsSettings.java:[11,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/image/ImageSourceType.java:[14,5] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/event/DebugIntegrationEventFilter.java:[8,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/TimeSeriesChartXAxisSettings.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/image/ImageWidthType.java:[15,5] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/RichTextComponent.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/AbstractLayoutReportComponent.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/edgequery/fields/ConverterFields.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/scheduler/MonthlyRepeat.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/style/TextAlignment.java:[12,5] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/ErrorComponent.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/EntityTableComponent.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/AbstractChartComponent.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/configuration/aggregation/single/interval/MonthInterval.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/AbstractDataWithLayoutReportComponent.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/edgequery/fields/SchedulerEventFields.java:[17,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/ReportPieChartSettings.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/TimeseriesChartComponent.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/ReportDoughnutChartSettings.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/edgequery/fields/RoleFields.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/permission/GroupPermissionInfo.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/style/FontWeight.java:[15,6] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/AbstractDataReportComponent.java:[16,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/style/VerticalAlignment.java:[13,5] Not generating getValue(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/DashboardComponent.java:[16,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/AlarmTableComponent.java:[17,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/configuration/aggregation/single/interval/QuarterInterval.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/scheduler/ScheduledReportInfo.java:[9,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/event/DebugConverterEventFilter.java:[8,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/LatestChartComponent.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/edgequery/fields/ReportTemplateFields.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/PageBreakComponent.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/chart/ReportRangeChartSettings.java:[11,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/ReportInfo.java:[9,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/edgequery/fields/BlobEntityFields.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/CsvReportTemplateConfig.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/ImageComponent.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/SplitViewComponent.java:[13,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/report/configuration/components/HeadingComponent.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/integration/AbstractIntegration.java:[110,20] com.sconnect.server.common.data.HasDebugSettings中的isDebugMode()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/notification/template/TemplatableValue.java:[31,27] org.apache.commons.lang3.StringUtils中的containsAny(java.lang.CharSequence,java.lang.CharSequence...)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/notification/targets/slack/SlackConversation.java:[49,39] org.apache.commons.lang3.StringUtils中的contains(java.lang.CharSequence,java.lang.CharSequence)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/notification/targets/slack/SlackConversation.java:[59,27] org.apache.commons.lang3.StringUtils中的contains(java.lang.CharSequence,java.lang.CharSequence)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/rule/RuleNode.java:[114,17] com.sconnect.server.common.data.HasDebugSettings中的setDebugMode(boolean)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/rule/RuleNode.java:[108,20] com.sconnect.server.common.data.HasDebugSettings中的isDebugMode()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/converter/Converter.java:[133,20] com.sconnect.server.common.data.HasDebugSettings中的isDebugMode()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,18] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,18] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,18] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,18] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,18] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,38] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,38] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,38] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,38] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[27,38] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[13,1] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[13,1] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[13,1] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[13,1] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/device/profile/DeviceProfileData.java:[13,1] com.sconnect.server.common.data.device.profile中的com.sconnect.server.common.data.device.profile.DeviceProfileAlarm已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/CalculatedField.java:[122,17] com.sconnect.server.common.data.HasDebugSettings中的setDebugMode(boolean)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/CalculatedField.java:[116,20] com.sconnect.server.common.data.HasDebugSettings中的isDebugMode()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/AlarmRuleDefinition.java:[99,17] com.sconnect.server.common.data.HasDebugSettings中的setDebugMode(boolean)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/cf/AlarmRuleDefinition.java:[93,20] com.sconnect.server.common.data.HasDebugSettings中的isDebugMode()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/agent/config/AgentComposeRefUtils.java:[83,60] com.fasterxml.jackson.databind.JsonNode中的fields()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/EntityFieldsData.java:[33,15] com.fasterxml.jackson.databind.ObjectMapper中的disable(com.fasterxml.jackson.databind.MapperFeature...)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/sync/versioncontrol/VcUtils.java:[15,28] org.apache.commons.lang3.StringUtils中的containsAny(java.lang.CharSequence,java.lang.CharSequence...)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/sync/versioncontrol/VcUtils.java:[16,28] org.apache.commons.lang3.StringUtils中的endsWithAny(java.lang.CharSequence,java.lang.CharSequence...)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/agent/config/DockerComposeUtils.java:[36,60] com.fasterxml.jackson.databind.JsonNode中的fields()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/agent/config/DockerComposeUtils.java:[131,60] com.fasterxml.jackson.databind.JsonNode中的fields()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/agent/config/DockerComposeUtils.java:[306,60] com.fasterxml.jackson.databind.JsonNode中的fields()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/agent/config/DockerComposeUtils.java:[330,63] com.fasterxml.jackson.databind.JsonNode中的fields()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/data/src/main/java/com/sconnect/server/common/data/agent/config/DockerComposeUtils.java:[348,59] com.fasterxml.jackson.databind.JsonNode中的fields()已过时
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ data ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ data ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 2 source files with javac [debug release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ data ---
+[INFO] 
+[INFO] --------------------< com.sconnect.common:message >---------------------
+[INFO] Building SConnect Server Common Messages 4.4.1-SNAPSHOT           [4/49]
+[INFO]   from common/message/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile (default) @ message ---
+[INFO] Compiling 1 proto file(s) to /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/message/target/generated-sources/protobuf/java
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile-custom (default) @ message ---
+[INFO] Compiling 1 proto file(s) to /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/message/target/generated-sources/protobuf/grpc-java
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ message ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/message/src/main/resources
+[INFO] Copying 1 resource
+[INFO] Copying 1 resource
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ message ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 72 source files with javac [debug release 25] to target/classes
+[INFO] 
+[INFO] --- protobuf:0.6.1:test-compile (default) @ message ---
+[INFO] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/common/message/src/test/proto does not exist. Review the configuration or consider disabling the plugin.
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ message ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ message ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 9 source files with javac [debug release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ message ---
+[INFO] 
+[INFO] ----------------------< com.sconnect.common:util >----------------------
+[INFO] Building SConnect Server Common Utils 4.4.1-SNAPSHOT              [5/49]
+[INFO]   from common/util/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for SConnect 4.4.1-SNAPSHOT:
+[INFO] 
+[INFO] SConnect ........................................... SUCCESS [  0.001 s]
+[INFO] SConnect Server Commons ............................ SUCCESS [  0.000 s]
+[INFO] SConnect Server Common Data ........................ SUCCESS [07:13 min]
+[INFO] SConnect Server Common Messages .................... SUCCESS [01:03 min]
+[INFO] SConnect Server Common Utils ....................... FAILURE [ 32.379 s]
+[INFO] SConnect Server Common Protobuf and gRPC structures  SKIPPED
+[INFO] SConnect Actor system .............................. SKIPPED
+[INFO] SConnect Server Stats .............................. SKIPPED
+[INFO] SConnect Server Common Cluster API ................. SKIPPED
+[INFO] SConnect Server Service Info Provider API .......... SKIPPED
+[INFO] SConnect Server Queue components ................... SKIPPED
+[INFO] SConnect Server Common Cache ....................... SKIPPED
+[INFO] SConnect Server Commons ............................ SKIPPED
+[INFO] SConnect Server Common Transport components ........ SKIPPED
+[INFO] SConnect MQTT Transport Common ..................... SKIPPED
+[INFO] SConnect HTTP Transport Common ..................... SKIPPED
+[INFO] SConnect CoAP server ............................... SKIPPED
+[INFO] SConnect CoAP Transport Common ..................... SKIPPED
+[INFO] SConnect LwM2M Transport Common .................... SKIPPED
+[INFO] SConnect SNMP Transport Common ..................... SKIPPED
+[INFO] SConnect Script Invoke Commons ..................... SKIPPED
+[INFO] SConnect Server Script invoke API .................. SKIPPED
+[INFO] SConnect Integration Commons ....................... SKIPPED
+[INFO] SConnect Server Common Integration components ...... SKIPPED
+[INFO] SConnect Server HTTP Integrations .................. SKIPPED
+[INFO] SConnect Server MQTT Integrations .................. SKIPPED
+[INFO] SConnect Server Google Cloud Integrations .......... SKIPPED
+[INFO] SConnect Server AWS Integrations ................... SKIPPED
+[INFO] SConnect Server OPC UA Integrations ................ SKIPPED
+[INFO] SConnect Server Kafka Integrations ................. SKIPPED
+[INFO] SConnect Server RabbitMQ Integrations .............. SKIPPED
+[INFO] SConnect Server Apache Pulsar Integrations ......... SKIPPED
+[INFO] SConnect Server Tuya Integrations .................. SKIPPED
+[INFO] SConnect Server CoAP Integrations .................. SKIPPED
+[INFO] SConnect Server Azure Integrations ................. SKIPPED
+[INFO] SConnect Server Cluster Integration API ............ SKIPPED
+[INFO] SConnect Server Common DAO API ..................... SKIPPED
+[INFO] SConnect Server Remote Edge wrapper ................ SKIPPED
+[INFO] SConnect Server Remote Agent wrapper ............... SKIPPED
+[INFO] SConnect Server Version Control API ................ SKIPPED
+[INFO] SConnect Rest Client ............................... SKIPPED
+[INFO] SConnect Report Common ............................. SKIPPED
+[INFO] SConnect Extensions ................................ SKIPPED
+[INFO] SConnect Rule Engine API ........................... SKIPPED
+[INFO] SConnect Server JS Client for remote JS execution .. SKIPPED
+[INFO] SConnect EDGEQUERY API ............................. SKIPPED
+[INFO] SConnect Server DAO Layer .......................... SKIPPED
+[INFO] SConnect Rule Engine Components .................... SKIPPED
+[INFO] SConnect Server Application ........................ SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10:38 min
+[INFO] Finished at: 2026-12-14T18:24:54+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project util: Could not resolve dependencies for project com.sconnect.common:util:jar:4.4.1-SNAPSHOT
+[ERROR] dependency: org.bouncycastle:bcutil-jdk18on:jar:1.86 (compile)
+[ERROR] 	Could not transfer artifact org.bouncycastle:bcutil-jdk18on:jar:1.86 from/to central (https://repo1.maven.org/maven2/): Remote host terminated the handshake
+[ERROR] 	Could not find artifact org.bouncycastle:bcutil-jdk18on:jar:1.86 in sconnect-public-repo (https://repo.thingsboard.io/artifactory/libs-release-public)
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :util
