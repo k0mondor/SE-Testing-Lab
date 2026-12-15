@@ -222,7 +222,8 @@ public class UserServiceImpl extends AbstractCachedEntityService<UserCacheKey, U
         log.trace("Executing saveUser [{}]", user);
         User oldUser = null;
         if (doValidate) {
-            oldUser = userValidator.validate(user, User::getTenantId);
+            oldUser = userValidator.validate(user, candidate -> candidate.getAuthority() == Authority.SIMULATION_ENGINEER
+                    ? tenantId : candidate.getTenantId());
         } else if (user.getId() != null) {
             oldUser = findUserById(tenantId, user.getId());
         }

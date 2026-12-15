@@ -39,6 +39,11 @@ browser — stays where it was: `script/deploy/scenarios.py` (`dashboard`, `alar
 | `common/transport/lwm2m` | `LwM2MTopicParsingTest` | versioned paths (`/3_1.0/0/1`), version fallback, the bootstrap/registration trigger paths |
 | `application` | `ReportStoreContractTest` | `POST /api/v2/report` takes tenant and author from the session *before* the permission check, ignores them in the request body, stores the document byte for byte |
 | `application` | `CustomerAssignmentRoutesTest` | the four dashboard assignment routes exist, are tenant-admin only, and call the DAO with the dashboard tenant; un-publishing without a public customer is a no-op |
+| `application` | `SimulationControllerTest` | only a tenant-bound simulation engineer reaches the internal solver; the G0 request limit, run ID, strict success envelope and every downstream response mapping produce the confirmed safe response |
+| `application` | `SimulationClientTest` | the HTTP client preserves every downstream status and body, and distinguishes request timeout from other connection failures |
+| `application` | `SimulationJwtTest` | the existing JWT factory round-trips user, tenant and authority for the simulation engineer without weakening the three existing roles |
+| `application` | `UserRoleAssignmentTest` | ordinary users, system administrators and other-tenant administrators cannot assign the simulation engineer role |
+| `application` | `SimulationEngineerValidatorTest` | a simulation engineer belongs to the current tenant without a customer, while existing role validation remains available |
 
 Add a module test next to the module (`src/test/java/...`) and register it in
 `script/test/run.sh` under `module_tests` so the runner picks it up. `script/test/run.sh

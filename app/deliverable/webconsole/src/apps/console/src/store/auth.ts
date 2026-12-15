@@ -70,7 +70,7 @@ export const useAuthStore = defineStore('auth', () => {
       (pair.scope && pair.scope !== scope) ||
       (!restricted &&
         (!pair.refreshToken ||
-          !['CUSTOMER_USER', 'SYS_ADMIN', 'TENANT_ADMIN'].includes(scope)))
+          !['CUSTOMER_USER', 'SIMULATION_ENGINEER', 'SYS_ADMIN', 'TENANT_ADMIN'].includes(scope)))
     )
       throw new Error($t('authentication.session.invalid'));
     resetRoutes();

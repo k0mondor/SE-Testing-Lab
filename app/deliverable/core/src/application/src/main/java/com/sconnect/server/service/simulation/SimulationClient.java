@@ -10,6 +10,15 @@ import java.time.Duration;
 
 /** The endpoint comes from service configuration. Callers supply validated JSON. */
 public final class SimulationClient {
+    public record Response(int statusCode, String body) {
+    }
+
+    public static final class UnavailableException extends IOException {
+        public UnavailableException() {
+            super("Simulation service unavailable");
+        }
+    }
+
     private final HttpClient client;
     private final URI endpoint;
     private final Duration requestTimeout;
@@ -20,7 +29,7 @@ public final class SimulationClient {
         this.requestTimeout = requestTimeout;
     }
 
-    public String run(String json) throws IOException, InterruptedException {
+    public Response run(String json) throws IOException, InterruptedException {
         HttpRequest request = HttpRequest.newBuilder(endpoint)
                 .timeout(requestTimeout)
                 .header("Content-Type", "application/json")
@@ -31,13 +40,10 @@ public final class SimulationClient {
         try {
             response = client.send(request, HttpResponse.BodyHandlers.ofString());
         } catch (HttpTimeoutException e) {
-            throw new HttpTimeoutException("Simulation service timed out");
+            throw e;
         } catch (IOException e) {
-            throw new IOException("Simulation service unavailable");
+            throw new UnavailableException();
         }
-        if (response.statusCode() != 200) {
-            throw new IOException("Simulation service returned an unsuccessful response");
-        }
-        return response.body();
+        return new Response(response.statusCode(), response.body());
     }
 }

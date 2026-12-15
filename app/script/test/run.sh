@@ -21,7 +21,7 @@ module_tests=(
   "common/data:PermissionModelTest,SchedulerScheduleTest"
   "common/transport/mqtt:MqttTopicMatchingTest"
   "common/transport/lwm2m:LwM2MTopicParsingTest"
-  "application:ReportStoreContractTest,CustomerAssignmentRoutesTest"
+  "application:ReportStoreContractTest,CustomerAssignmentRoutesTest,SimulationControllerTest,SimulationClientTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest"
   "common/queue:PropertyUtilsTest,QueueKeyTest,PartitionChangeEventTest"
 )
 

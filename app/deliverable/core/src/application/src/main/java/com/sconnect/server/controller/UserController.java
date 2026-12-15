@@ -219,6 +219,12 @@ public class UserController extends BaseController {
             @Parameter(description = "A list of entity group ids, separated by comma ','", array = @ArraySchema(schema = @Schema(type = "string")))
             @RequestParam(name = "entityGroupIds", required = false) String[] strEntityGroupIds,
             HttpServletRequest request) throws SconnectException {
+        if (user.getAuthority() == Authority.SIMULATION_ENGINEER &&
+                (getCurrentUser().getAuthority() != Authority.TENANT_ADMIN ||
+                 (user.getTenantId() != null && !user.getTenantId().equals(getCurrentUser().getTenantId())))) {
+            throw new SconnectException("Only the owning tenant administrator can manage simulation engineers",
+                    SconnectErrorCode.PERMISSION_DENIED);
+        }
         if (!Authority.SYS_ADMIN.equals(getCurrentUser().getAuthority())) {
             user.setTenantId(getCurrentUser().getTenantId());
         }

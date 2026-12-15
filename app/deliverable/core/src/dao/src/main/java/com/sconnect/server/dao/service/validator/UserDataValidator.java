@@ -93,6 +93,11 @@ public class UserDataValidator extends DataValidator<User> {
                     throw new DataValidationException("System administrator can't be assigned neither to tenant nor to customer!");
                 }
                 break;
+            case SIMULATION_ENGINEER:
+                if (tenantId.isNullUid() || !customerId.isNullUid() || !tenantId.equals(requestTenantId)) {
+                    throw new DataValidationException("Simulation engineer requires the current tenant and no customer!");
+                }
+                break;
             case TENANT_ADMIN:
                 if (tenantId.getId().equals(ModelConstants.NULL_UUID)) {
                     throw new DataValidationException("Tenant administrator should be assigned to tenant!");
