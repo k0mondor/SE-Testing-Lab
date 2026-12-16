@@ -63,3 +63,51 @@ core 校验 JSON、caseId 与请求相同、converged 为布尔真、对象集�
 - 增加可选有限 JSON 数值 loadFactor，默认 1.0，闭区间 [0.5, 1.5]。同时缩放有功与无功，线路和电压基准不变。越界返回 400 INVALID_INPUT。
 - core 保存记录，以 runId 为记录主键，记录 UTC 时间 createdAt、可信 tenantId/userId、算例、倍率、状态、结果或安全错误码。拒绝请求不写入仿真历史。
 - GET /api/simulation/history?page=0&pageSize=20，从第 0 页起，pageSize 为 1–100。按 createdAt 降序、runId 降序稳定排序，返回 data、totalElements、totalPages、hasNext。GET /api/simulation/history/{runId} 获取详情。列表和详情都先按当前租户及用户过滤，不可见记录与不存在记录统一返回 404。
+
+## 为什么采用课堂方案 B
+
+集成的判断依据是用户从哪里进入、谁决定能否运行、谁处理计算结果，以及运维能否发现和恢复故障。只在菜单挂一个外部工具链接（方案 A）无法证明平台控制了这些行为。方案 B 将仿真纳入平台业务，允许求解器独立部署。独立容器是否满足课堂边界、稳态潮流与倍率是否覆盖课程所指的电路仿真，仍由组长向老师确认。
+
+### 4.4.1 原平台职责
+
+依据 [原平台架构](../app/doc/architecture.md) 简化。规则引擎属于 core，协议网关和边缘端有各自入口。
+
+```mermaid
+flowchart LR
+  Web[webconsole] -->|REST / WS| Core[core 含规则引擎]
+  Gateway[connectivity 协议网关] --> Kafka --> Core
+  Edge[edgeruntime] <-->|gRPC| Core
+  Core --> DB[(平台存储)]
+  Core -->|REST| PS[productservices]
+```
+
+### 集成后的业务职责
+
+```mermaid
+flowchart LR
+  U[工程师] --> W[控制台仿真菜单]
+  W --> C[core 校验身份和输入]
+  C -->|拒绝| E[页面显示错误]
+  C -->|受理| S[productservices 仿真适配]
+  S --> P[pandapower]
+  P --> S
+  S --> V[core 校验响应和转换错误]
+  V --> W
+```
+
+第一轮固定算例不需要设备遥测触发。协议网关和规则引擎由 X 线做原功能回归。Y 线核对求解前后的数值，INT 线核对跨模块行为。仅凭健康检查成功不能证明三条线均通过。
+
+### 单机 Compose 部署与核验
+
+下图按 [核心配置](../deploy/compose.core.yml) 和 [仿真叠加配置](../deploy/compose.simulation.yml) 绘制，端口为仓库默认值。每次验收保存合并后的脱敏配置、运行容器和实际端口。
+
+```mermaid
+flowchart LR
+  B[浏览器] -->|127.0.0.1:28100| W[控制台开发服务器]
+  W -->|default 网络代理| C[core:28280]
+  H[宿主机接口复测] -->|127.0.0.1:28280| C
+  C -->|infra 网络| S[simulation:8080 内含 pandapower]
+  C --> I[平台基础设施]
+```
+
+simulation 未配置宿主端口映射，不能由此推断同网其他容器无法访问。核对控制台网络请求、core 调用记录、实际端口及服务恢复，见[测试说明](testing.md)。内部请求不带 runId，按受控时间窗、输入和调用次数关联。
