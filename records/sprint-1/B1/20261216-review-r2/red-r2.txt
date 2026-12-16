@@ -1,0 +1,102 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< course:b1-g0-verification >----------------------
+[INFO] Building b1-g0-verification 1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ b1-g0-verification ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory /var/folders/yp/_5z_93j131l1_ygj3gr79np80000gn/T/tmp.dcW7rkTjoA/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ b1-g0-verification ---
+[INFO] Recompiling the module because of changed source code.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 2 source files with javac [debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ b1-g0-verification ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory /var/folders/yp/_5z_93j131l1_ygj3gr79np80000gn/T/tmp.dcW7rkTjoA/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ b1-g0-verification ---
+[INFO] Recompiling the module because of changed dependency.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 2 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ b1-g0-verification ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.sconnect.server.controller.SimulationControllerTest
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+[ERROR] Tests run: 9, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 1.467 s <<< FAILURE! -- in com.sconnect.server.controller.SimulationControllerTest
+[ERROR] com.sconnect.server.controller.SimulationControllerTest.requestAcceptsOnlyTheExactKnownCaseObject -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <400> but was: <404>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at com.sconnect.server.controller.SimulationControllerTest.assertError(SimulationControllerTest.java:116)
+	at com.sconnect.server.controller.SimulationControllerTest.requestAcceptsOnlyTheExactKnownCaseObject(SimulationControllerTest.java:196)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.sconnect.server.controller.SimulationControllerTest.delayedResponseBodyStillHonorsTheTotalRequestTimeout -- Time elapsed: 0.522 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: controller waited for the delayed body: 512 ms ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.sconnect.server.controller.SimulationControllerTest.delayedResponseBodyStillHonorsTheTotalRequestTimeout(SimulationControllerTest.java:328)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.sconnect.server.service.simulation.SimulationClientTest
+[ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.265 s <<< FAILURE! -- in com.sconnect.server.service.simulation.SimulationClientTest
+[ERROR] com.sconnect.server.service.simulation.SimulationClientTest.totalTimeoutIncludesTheWholeResponseBodyRead -- Time elapsed: 0.715 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.net.http.HttpTimeoutException to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3128)
+	at com.sconnect.server.service.simulation.SimulationClientTest.totalTimeoutIncludesTheWholeResponseBodyRead(SimulationClientTest.java:108)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   SimulationControllerTest.delayedResponseBodyStillHonorsTheTotalRequestTimeout:328 controller waited for the delayed body: 512 ms ==> expected: <true> but was: <false>
+[ERROR]   SimulationControllerTest.requestAcceptsOnlyTheExactKnownCaseObject:196->assertError:116 expected: <400> but was: <404>
+[ERROR]   SimulationClientTest.totalTimeoutIncludesTheWholeResponseBodyRead:108 Expected java.net.http.HttpTimeoutException to be thrown, but nothing was thrown.
+[INFO] 
+[ERROR] Tests run: 12, Failures: 3, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.276 s
+[INFO] Finished at: 2026-12-16T10:36:10+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.3:test (default-test) on project b1-g0-verification: There are test failures.
+[ERROR] 
+[ERROR] See /var/folders/yp/_5z_93j131l1_ygj3gr79np80000gn/T/tmp.dcW7rkTjoA/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

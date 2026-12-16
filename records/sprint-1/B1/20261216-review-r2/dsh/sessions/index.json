@@ -1,0 +1,57 @@
+{
+  "taskId": "B1-PR10-R2-20261216",
+  "sessions": [
+    {
+      "role": "developer",
+      "agentPreset": "developer",
+      "sessionId": "723e9a1d-da44-4135-8f3b-2d9cd6fcdf5c",
+      "parentSession": "session-c646ef19-09e2-4d4d-b6df-1a8632101c1c",
+      "label": "只读审查两处修复",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "developer.md",
+      "sourceSha256": "33a3d292a1f5a1e406ce2530dcc22914e1fdc143981f46ba7212a7f1cd231d0e",
+      "visibleEventCount": 12
+    },
+    {
+      "role": "requirements",
+      "agentPreset": "requirements-analyst",
+      "sessionId": "94368eac-8561-4ad9-bdff-318057b52d18",
+      "parentSession": "session-c646ef19-09e2-4d4d-b6df-1a8632101c1c",
+      "label": "核对两轮整改映射",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "requirements.md",
+      "sourceSha256": "a62b74e2ac90932ad9cf5fd402f8306d912616866fd4358f6aeea15701ec0440",
+      "visibleEventCount": 36
+    },
+    {
+      "role": "tester",
+      "agentPreset": "test-engineer",
+      "sessionId": "e5603fa3-bb1a-42c5-b22e-517171da999e",
+      "parentSession": "session-c646ef19-09e2-4d4d-b6df-1a8632101c1c",
+      "label": "独立复跑两组测试",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "tester.md",
+      "sourceSha256": "47a5b6b12d073b67c73e33cb1d83080136a1b7771d59c37af10259a5279adff2",
+      "visibleEventCount": 36
+    },
+    {
+      "role": "project-manager",
+      "agentPreset": "project-manager",
+      "sessionId": "session-c646ef19-09e2-4d4d-b6df-1a8632101c1c",
+      "parentSession": null,
+      "label": null,
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": null,
+      "export": "project-manager.md",
+      "sourceSha256": "1f9ef8b529351f028cd45e3fc4cbc55f8a82b63e423cf71d161f216f70148832",
+      "visibleEventCount": 81
+    }
+  ]
+}

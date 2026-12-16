@@ -1,0 +1,195 @@
+{
+  "task": "B1-PR10-R2-20261216",
+  "tester": "tester",
+  "generated_at": "2026-12-16T10:39:20.178+08:00",
+  "cwd": "/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab",
+  "note": "focused、application、application-retry 均为本次独立实测；原始 stdout/stderr 分别保存在同目录对应文件",
+  "executions": [
+    {
+      "id": "focused",
+      "command": "bash records/sprint-1/B1/20261215-pr-followup/run-focused.sh",
+      "cwd": "/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab",
+      "started_at": "2026-12-16T10:38:31.063+08:00",
+      "ended_at": "2026-12-16T10:38:37.367+08:00",
+      "duration_seconds": 6.337,
+      "exit_code": 0,
+      "stdout_file": "focused.stdout.txt",
+      "stderr_file": "focused.stderr.txt",
+      "result": "pass",
+      "expected": {
+        "total": 12,
+        "classes": {
+          "SimulationControllerTest": 9,
+          "SimulationClientTest": 3
+        }
+      },
+      "observed": {
+        "total": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "classes": [
+          {
+            "class": "com.sconnect.server.controller.SimulationControllerTest",
+            "tests_run": 9,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "class": "com.sconnect.server.service.simulation.SimulationClientTest",
+            "tests_run": 3,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ],
+        "build": "BUILD SUCCESS"
+      },
+      "anomalies": [
+        "Maven WARNING: Using platform encoding (UTF-8 actually) to copy filtered resources / File encoding has not been set (non-fatal)",
+        "stderr: SLF4J(W): No SLF4J providers were found (non-fatal)"
+      ],
+      "difference_from_expected": "无，12/12 与预期一致"
+    },
+    {
+      "id": "application",
+      "command": "mvn -B -ntp -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationControllerTest,SimulationClientTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest -Dsurefire.failIfNoSpecifiedTests=false test",
+      "cwd": "/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab",
+      "started_at": "2026-12-16T10:38:40.195+08:00",
+      "ended_at": "2026-12-16T10:38:44.307+08:00",
+      "duration_seconds": 4.113,
+      "exit_code": 1,
+      "stdout_file": "application.stdout.txt",
+      "stderr_file": "application.stderr.txt",
+      "result": "environment_failure",
+      "expected": {
+        "total": 18,
+        "classes": [
+          "SimulationControllerTest",
+          "SimulationClientTest",
+          "SimulationJwtTest",
+          "UserRoleAssignmentTest",
+          "SimulationEngineerValidatorTest"
+        ]
+      },
+      "observed": {
+        "tests_run": null,
+        "note": "Maven 在依赖解析阶段 BUILD FAILURE 退出，未进入 surefire 测试执行；原始输出中无 Tests run 行，5 个测试类均未执行"
+      },
+      "anomalies": [
+        "WARNING/ERROR: Failed to write tracking file '/Users/chellyma/.m2/repository/com/sconnect/common/actor/4.4.1-SNAPSHOT/resolver-status.properties': Operation not permitted",
+        "环境性失败：当前执行沙箱禁止写入 ~/.m2（该目录对用户本身可写，目标 tracking 文件不存在）；非测试断言失败",
+        "stderr 为空"
+      ],
+      "difference_from_expected": "预期 18/18 通过；实际 0 个测试执行，18/18 未验证（环境失败）"
+    },
+    {
+      "id": "application-retry",
+      "command": "mvn -B -ntp -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationControllerTest,SimulationClientTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest -Dsurefire.failIfNoSpecifiedTests=false test",
+      "cwd": "/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab",
+      "started_at": "2026-12-16T10:39:07.398+08:00",
+      "ended_at": "2026-12-16T10:39:10.528+08:00",
+      "duration_seconds": 3.128,
+      "exit_code": 1,
+      "stdout_file": "application-retry.stdout.txt",
+      "stderr_file": "application-retry.stderr.txt",
+      "retry_reason": "首次 application 定向测试因沙箱禁止写入 ~/.m2 的 resolver-status.properties 环境性失败，复跑一次确认是否偶发",
+      "result": "environment_failure",
+      "expected": {
+        "total": 18,
+        "classes": [
+          "SimulationControllerTest",
+          "SimulationClientTest",
+          "SimulationJwtTest",
+          "UserRoleAssignmentTest",
+          "SimulationEngineerValidatorTest"
+        ]
+      },
+      "observed": {
+        "tests_run": null,
+        "note": "Maven 在依赖解析阶段 BUILD FAILURE 退出，未进入 surefire 测试执行；原始输出中无 Tests run 行，5 个测试类均未执行"
+      },
+      "anomalies": [
+        "WARNING/ERROR: Failed to write tracking file '/Users/chellyma/.m2/repository/com/sconnect/common/actor/4.4.1-SNAPSHOT/resolver-status.properties': Operation not permitted",
+        "环境性失败：当前执行沙箱禁止写入 ~/.m2（该目录对用户本身可写，目标 tracking 文件不存在）；非测试断言失败",
+        "stderr 为空"
+      ],
+      "difference_from_expected": "预期 18/18 通过；实际 0 个测试执行，18/18 未验证（环境失败）"
+    },
+    {
+      "id": "application-offline",
+      "command": "mvn -o -B -ntp -nsu -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationControllerTest,SimulationClientTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest -Dsurefire.failIfNoSpecifiedTests=false test",
+      "cwd": "/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab",
+      "started_at": "2026-12-16T10:39:51.707+08:00",
+      "ended_at": "2026-12-16T10:40:16.017+08:00",
+      "duration_seconds": 24.31,
+      "exit_code": 0,
+      "stdout_file": "application-offline.stdout.txt",
+      "stderr_file": "application-offline.stderr.txt",
+      "deviation_from_standard_command": "在标准命令基础上增加 -o（离线）与 -nsu（不查 SNAPSHOT 更新），以避免写 ~/.m2",
+      "result": "pass",
+      "expected": {
+        "total": 18,
+        "classes": [
+          "SimulationControllerTest",
+          "SimulationClientTest",
+          "SimulationJwtTest",
+          "UserRoleAssignmentTest",
+          "SimulationEngineerValidatorTest"
+        ]
+      },
+      "observed": {
+        "total": 18,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "classes": [
+          {
+            "class": "com.sconnect.server.dao.service.validator.SimulationEngineerValidatorTest",
+            "tests_run": 3,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "class": "com.sconnect.server.controller.UserRoleAssignmentTest",
+            "tests_run": 2,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "class": "com.sconnect.server.controller.SimulationJwtTest",
+            "tests_run": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "class": "com.sconnect.server.controller.SimulationControllerTest",
+            "tests_run": 9,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          {
+            "class": "com.sconnect.server.service.simulation.SimulationClientTest",
+            "tests_run": 3,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
+        ],
+        "build": "BUILD SUCCESS"
+      },
+      "anomalies": [
+        "stdout: Git 配置告警（非致命）：Exception caught during execution of command '[/usr/bin/git, config, --system, --edit]' ... return code '128', error message 'error: missing config key GIT_CONFIG_KEY_0'",
+        "stdout: 大量编译告警（Lombok equals/hashCode 未调用 superclass、unchecked/过时 API 等，非致命）",
+        "stderr: JDK Unsafe/lombok 弃用告警及 CDS 共享告警（非致命，5 行）"
+      ],
+      "difference_from_expected": "无，18/18 与预期一致；命令差异见 deviation_from_standard_command"
+    }
+  ],
+  "resolution": "application 标准命令两次环境失败记录仍保留；追加的 application-offline 绕行复跑 18/18 通过（命令差异：增加 -o -nsu）；因离线绕行已成功，未尝试 -Dmaven.repo.local/-Dmaven.repo.local.tail 方案"
+}

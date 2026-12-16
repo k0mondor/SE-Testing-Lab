@@ -49,6 +49,7 @@ class SimulationControllerTest {
     private volatile int calls;
     private volatile int status;
     private volatile long delayMs;
+    private volatile long bodyDelayMs;
 
     @BeforeEach
     void setup() throws Exception {
@@ -67,12 +68,27 @@ class SimulationControllerTest {
                 exchange.getRequestBody().readAllBytes();
                 byte[] bytes = response.getBytes(StandardCharsets.UTF_8);
                 exchange.sendResponseHeaders(status, bytes.length);
-                exchange.getResponseBody().write(bytes);
+                var output = exchange.getResponseBody();
+                if (bodyDelayMs > 0 && bytes.length > 0) {
+                    output.write(bytes, 0, 1);
+                    output.flush();
+                    try {
+                        Thread.sleep(bodyDelayMs);
+                    } catch (InterruptedException e) {
+                        Thread.currentThread().interrupt();
+                        return;
+                    }
+                    output.write(bytes, 1, bytes.length - 1);
+                } else {
+                    output.write(bytes);
+                }
+                output.flush();
             }
         });
         downstream.start();
         status = 200;
         response = VALID;
+        bodyDelayMs = 0;
         controller = controllerFor(1000, 2000);
     }
 
@@ -168,6 +184,7 @@ class SimulationControllerTest {
         for (String invalid : new String[]{
                 "", " ", "null", "[]", "1", "\"two-bus-20kv-v1\"", "{}",
                 "{\"caseId\":null}", "{\"caseId\":1}", "{\"caseId\":true}", "{\"caseId\":\"\"}",
+                "{\"caseId\":\"   \"}",
                 "{\"caseId\":\"" + CASE + "\",\"tenantId\":\"forged\"}",
                 "{\"caseId\":\"" + CASE + "\",\"userId\":\"forged\"}",
                 "{\"caseId\":\"" + CASE + "\",\"loadMultiplier\":1}",
@@ -300,5 +317,16 @@ class SimulationControllerTest {
         assertError(interrupted, 503, "SIMULATION_UNAVAILABLE", "仿真服务不可用");
         assertTrue(Thread.currentThread().isInterrupted());
         Thread.interrupted();
+    }
+
+    @Test
+    void delayedResponseBodyStillHonorsTheTotalRequestTimeout() {
+        bodyDelayMs = 500;
+        long started = System.nanoTime();
+        var actual = controllerFor(1000, 100).handle(REQUEST.getBytes(StandardCharsets.UTF_8));
+        long elapsedMs = java.time.Duration.ofNanos(System.nanoTime() - started).toMillis();
+        assertTrue(elapsedMs < 450, "controller waited for the delayed body: " + elapsedMs + " ms");
+        System.out.println("PASS total response timeout returned in " + elapsedMs + " ms");
+        assertError(actual, 504, "SIMULATION_TIMEOUT", "请求超时");
     }
 }

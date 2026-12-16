@@ -108,7 +108,7 @@ public class SimulationController {
             return error(INVALID_INPUT);
         }
         JsonNode caseNode = request.get("caseId");
-        if (!caseNode.isTextual() || caseNode.textValue().isEmpty()) {
+        if (!caseNode.isTextual() || caseNode.textValue().isBlank()) {
             return error(INVALID_INPUT);
         }
         if (!CASE_ID.equals(caseNode.textValue())) {

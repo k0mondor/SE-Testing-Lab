@@ -82,6 +82,35 @@ class SimulationClientTest {
         assertThrows(SimulationClient.UnavailableException.class, () -> unreachable.run("{}"));
     }
 
+    @Test
+    void totalTimeoutIncludesTheWholeResponseBodyRead() throws Exception {
+        byte[] result = "{\"caseId\":\"two-bus-20kv-v1\",\"converged\":true}".getBytes(StandardCharsets.UTF_8);
+        server.createContext("/slow-body", exchange -> {
+            try (exchange) {
+                exchange.getRequestBody().readAllBytes();
+                exchange.sendResponseHeaders(200, result.length);
+                var output = exchange.getResponseBody();
+                output.write(result, 0, 1);
+                output.flush();
+                try {
+                    Thread.sleep(700);
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                    return;
+                }
+                output.write(result, 1, result.length - 1);
+                output.flush();
+            }
+        });
+        var uri = URI.create("http://127.0.0.1:" + server.getAddress().getPort() + "/slow-body");
+        var slowBodyClient = new SimulationClient(uri, Duration.ofMillis(1000), Duration.ofMillis(100));
+        long started = System.nanoTime();
+        assertThrows(HttpTimeoutException.class, () -> slowBodyClient.run("{}"));
+        long elapsedMs = Duration.ofNanos(System.nanoTime() - started).toMillis();
+        assertTrue(elapsedMs < 450, "request timeout waited for the delayed body: " + elapsedMs + " ms");
+        System.out.println("PASS total response timeout returned in " + elapsedMs + " ms");
+    }
+
     private SimulationClient client(int connectMs, int requestMs) {
         URI uri = URI.create("http://127.0.0.1:" + server.getAddress().getPort() + "/simulate");
         return new SimulationClient(uri, Duration.ofMillis(connectMs), Duration.ofMillis(requestMs));

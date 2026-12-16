@@ -1,0 +1,12 @@
+{
+  "id": "application-retry",
+  "command": "mvn -B -ntp -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationControllerTest,SimulationClientTest,SimulationJwtTest,UserRoleAssignmentTest,SimulationEngineerValidatorTest -Dsurefire.failIfNoSpecifiedTests=false test",
+  "cwd": "/Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab",
+  "started_at": "2026-12-16T10:39:07.398+08:00",
+  "ended_at": "2026-12-16T10:39:10.528+08:00",
+  "duration_seconds": 3.128,
+  "exit_code": 1,
+  "stdout_file": "application-retry.stdout.txt",
+  "stderr_file": "application-retry.stderr.txt",
+  "retry_reason": "首次 application 定向测试因沙箱禁止写入 ~/.m2 的 resolver-status.properties 环境性失败，复跑一次确认是否偶发"
+}
