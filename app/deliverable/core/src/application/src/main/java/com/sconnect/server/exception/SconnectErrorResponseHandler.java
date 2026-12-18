@@ -29,6 +29,7 @@ import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.security.web.access.AccessDeniedHandler;
 import org.springframework.stereotype.Controller;
+import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
@@ -132,7 +133,14 @@ public class SconnectErrorResponseHandler extends ResponseEntityExceptionHandler
             try {
                 response.setContentType(MediaType.APPLICATION_JSON_VALUE);
 
-                if (exception instanceof SconnectException sconnectException) {
+                if (hasCause(exception, HttpMessageNotReadableException.class)) {
+                    // Message conversion runs before controller authorization/business checks. Do not expose Jackson
+                    // class names or parser locations and do not misclassify the client's malformed body as a 500.
+                    log.debug("Unreadable request body: {}", exception.getClass().getSimpleName());
+                    response.setStatus(HttpStatus.BAD_REQUEST.value());
+                    JacksonUtil.writeValue(response.getWriter(), SconnectErrorResponse.of("Invalid request body",
+                            SconnectErrorCode.BAD_REQUEST_PARAMS, HttpStatus.BAD_REQUEST));
+                } else if (exception instanceof SconnectException sconnectException) {
                     if (sconnectException.getErrorCode() == SconnectErrorCode.DATABASE) {
                         handleDatabaseException(sconnectException.getCause(), response);
                     } else if (sconnectException.getErrorCode() == SconnectErrorCode.ENTITIES_LIMIT_EXCEEDED) {
@@ -169,6 +177,18 @@ public class SconnectErrorResponseHandler extends ResponseEntityExceptionHandler
         }
     }
 
+    private static boolean hasCause(Throwable failure, Class<? extends Throwable> type) {
+        for (Throwable current = failure; current != null; current = current.getCause()) {
+            if (type.isInstance(current)) {
+                return true;
+            }
+            if (current.getCause() == current) {
+                break;
+            }
+        }
+        return false;
+    }
+
     @Override
     protected ResponseEntity<Object> handleExceptionInternal(
             Exception ex, @Nullable Object body,
@@ -179,6 +199,15 @@ public class SconnectErrorResponseHandler extends ResponseEntityExceptionHandler
         }
         SconnectErrorCode errorCode = statusToErrorCode((HttpStatus) statusCode);
         return new ResponseEntity<>(SconnectErrorResponse.of(ex.getMessage(), errorCode, (HttpStatus) statusCode), headers, statusCode);
+    }
+
+    @Override
+    protected ResponseEntity<Object> handleHttpMessageNotReadable(HttpMessageNotReadableException ex,
+                                                                  HttpHeaders headers, HttpStatusCode status,
+                                                                  WebRequest request) {
+        log.debug("Unreadable request body: {}", ex.getClass().getSimpleName());
+        return new ResponseEntity<>(SconnectErrorResponse.of("Invalid request body",
+                SconnectErrorCode.BAD_REQUEST_PARAMS, HttpStatus.BAD_REQUEST), headers, HttpStatus.BAD_REQUEST);
     }
 
     private void handleSconnectException(SconnectException sconnectException, HttpServletResponse response) throws IOException {

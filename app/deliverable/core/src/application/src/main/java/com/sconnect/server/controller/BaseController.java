@@ -19,6 +19,7 @@ import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
+import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
@@ -613,6 +614,8 @@ public abstract class BaseController {
         }
         if (exception instanceof SconnectException) {
             return (SconnectException) exception;
+        } else if (hasCause(exception, HttpMessageNotReadableException.class)) {
+            return new SconnectException("Invalid request body", SconnectErrorCode.BAD_REQUEST_PARAMS);
         } else if (exception instanceof EntitiesLimitExceededException) {
             return new SconnectException(exception, SconnectErrorCode.ENTITIES_LIMIT_EXCEEDED);
         } else if (exception instanceof IllegalArgumentException || exception instanceof IncorrectParameterException
@@ -630,6 +633,18 @@ public abstract class BaseController {
             return new SconnectException(exception.getMessage(), exception, SconnectErrorCode.BAD_REQUEST_PARAMS);
         }
         return new SconnectException(exception.getMessage(), exception, SconnectErrorCode.GENERAL);
+    }
+
+    private static boolean hasCause(Throwable failure, Class<? extends Throwable> type) {
+        for (Throwable current = failure; current != null; current = current.getCause()) {
+            if (type.isInstance(current)) {
+                return true;
+            }
+            if (current.getCause() == current) {
+                break;
+            }
+        }
+        return false;
     }
 
     /**
