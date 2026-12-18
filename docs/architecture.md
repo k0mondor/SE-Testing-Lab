@@ -58,7 +58,7 @@ core 校验 JSON、caseId 与请求相同、converged 为布尔真、对象集�
 
 ## 第二轮设计边界
 
-以下为小组规划值，实施前用边界算例和现有分页组件复核。第一轮仍拒绝 loadFactor 字段。
+第二轮以 [G0 v2 仿真接口契约](simulation-contract-v2.md) 为联调与验收依据。第一轮仍拒绝 loadFactor 字段。
 
 - 增加可选有限 JSON 数值 loadFactor，默认 1.0，闭区间 [0.5, 1.5]。同时缩放有功与无功，线路和电压基准不变。越界返回 400 INVALID_INPUT。
 - core 保存记录，以 runId 为记录主键，记录 UTC 时间 createdAt、可信 tenantId/userId、算例、倍率、状态、结果或安全错误码。拒绝请求不写入仿真历史。
