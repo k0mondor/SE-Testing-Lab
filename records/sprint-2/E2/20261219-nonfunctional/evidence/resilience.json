@@ -1,0 +1,114 @@
+{
+  "rec01": {
+    "targetContainer": "deploy-simulation-1",
+    "baselineRunId": "bce3f405-1b89-427c-b90b-0d1e99854e4f",
+    "baselineLatencyMs": 255.8,
+    "historyBefore": 506,
+    "stopUtc": "2026-12-19T08:32:41.746Z",
+    "faultProbes": [
+      {
+        "attempt": 1,
+        "timestamp": "2026-12-19T08:32:47.798Z",
+        "httpStatus": 504,
+        "errorCode": "SIMULATION_TIMEOUT",
+        "latencyMs": 2032.2,
+        "clientError": null
+      },
+      {
+        "attempt": 2,
+        "timestamp": "2026-12-19T08:32:49.855Z",
+        "httpStatus": 504,
+        "errorCode": "SIMULATION_TIMEOUT",
+        "latencyMs": 2024.8,
+        "clientError": null
+      },
+      {
+        "attempt": 3,
+        "timestamp": "2026-12-19T08:32:51.924Z",
+        "httpStatus": 504,
+        "errorCode": "SIMULATION_TIMEOUT",
+        "latencyMs": 2032.1,
+        "clientError": null
+      }
+    ],
+    "duringOutage": {
+      "authUserHttp": 200,
+      "authUserLatencyMs": 54.1,
+      "baselineHistoryDetailHttp": 200,
+      "baselineHistoryDetailLatencyMs": 185.1,
+      "historyTotalDuringOutage": 509
+    },
+    "startUtc": "2026-12-19T08:32:52.318Z",
+    "healthyUtc": "2026-12-19T08:32:58.376Z",
+    "healthySecFromStart": 6.06,
+    "firstSuccessUtc": "2026-12-19T08:32:56.920Z",
+    "firstSuccessSecFromStart": 4.6,
+    "threeConsecutiveSuccessUtc": "2026-12-19T08:32:59.767Z",
+    "threeConsecutiveSuccessSecFromStart": 7.45,
+    "totalOutageSec": 18.17,
+    "recoveryProbes": [
+      {
+        "timestamp": "2026-12-19T08:32:53.722Z",
+        "httpStatus": 503,
+        "errorCode": "SIMULATION_UNAVAILABLE",
+        "latencyMs": 65.1,
+        "clientError": null
+      },
+      {
+        "timestamp": "2026-12-19T08:32:55.236Z",
+        "httpStatus": 503,
+        "errorCode": "SIMULATION_UNAVAILABLE",
+        "latencyMs": 27.2,
+        "clientError": null
+      },
+      {
+        "timestamp": "2026-12-19T08:32:56.920Z",
+        "httpStatus": 200,
+        "errorCode": null,
+        "latencyMs": 198.0,
+        "clientError": null
+      },
+      {
+        "timestamp": "2026-12-19T08:32:58.580Z",
+        "httpStatus": 200,
+        "errorCode": null,
+        "latencyMs": 171.5,
+        "clientError": null
+      },
+      {
+        "timestamp": "2026-12-19T08:32:59.767Z",
+        "httpStatus": 200,
+        "errorCode": null,
+        "latencyMs": 156.7,
+        "clientError": null
+      }
+    ],
+    "historyAfter": 514,
+    "baselineDetailAfterHttp": 200,
+    "passed": true
+  },
+  "rec02": {
+    "targetContainer": "deploy-core-1",
+    "restartUtc": "2026-12-19T08:33:00.146Z",
+    "setupReadyUtc": "2026-12-19T08:33:53.961Z",
+    "setupReadySec": 53.82,
+    "downtimeProbeCount": 23,
+    "historyBefore": 514,
+    "historyAfterRestart": 514,
+    "latestRunIdChecked": "71633ad9-f23f-4cb8-824f-3fc5134ea635",
+    "latestRunDetailAfterHttp": 200,
+    "postRestartRunHttp": 200,
+    "postRestartRunLatencyMs": 410.3,
+    "historyAfterPostRestartRun": 515,
+    "passed": true
+  },
+  "ha01": {
+    "status": "BLOCKED",
+    "simulationReplicas": [
+      "deploy-simulation-1"
+    ],
+    "reason": "Current Compose deployment runs a single simulation container and a single core container without an active multi-replica load balancer.",
+    "nextStep": "Single-host dual-instance simulation failover requires leader confirmation of an internal reverse-proxy/DNS routing config (e.g. nginx upstream with health checks over sconnect_net)."
+  },
+  "allNonBlockedPassed": true
+}

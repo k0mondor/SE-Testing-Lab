@@ -27,6 +27,8 @@ class SimulationDeploymentTests(unittest.TestCase):
         self.assertEqual(config["networks"]["infra"]["name"], "sconnect_net")
         self.assertFalse(simulation.get("ports"))
         self.assertFalse(simulation.get("network_mode"))
+        core_cmd = " ".join(services["core"].get("command", []))
+        self.assertIn("--install.data_dir=/workspace/deliverable/core/src/application/src/main/data", core_cmd)
 
 
 class SimulationResultTests(unittest.TestCase):

@@ -23,7 +23,7 @@ services:
     volumes:
       - backend-source:/workspace:ro
     networks: [default, infra]
-    command: [bash, -lc, "exec java -jar deliverable/core/src/application/target/*-boot.jar"]
+    command: [bash, -lc, "exec java -jar deliverable/core/src/application/target/*-boot.jar --install.data_dir=/workspace/deliverable/core/src/application/src/main/data"]
   console:
     image: se-testing-lab/builder:jdk25-node22
     working_dir: /workspace/deliverable/webconsole/src

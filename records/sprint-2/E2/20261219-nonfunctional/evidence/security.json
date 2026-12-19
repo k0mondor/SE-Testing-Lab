@@ -1,0 +1,445 @@
+{
+  "sec01": {
+    "passed": true,
+    "containers": [
+      {
+        "name": "deploy-simulation-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": []
+      },
+      {
+        "name": "deploy-core-1",
+        "state": "running",
+        "networks": [
+          "deploy_default",
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:28280->28280/tcp"
+        ]
+      },
+      {
+        "name": "deploy-console-1",
+        "state": "running",
+        "networks": [
+          "deploy_default"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:28100->3001/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-postgres-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:5432->5432/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-redis-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:6379->6379/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-zookeeper-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:2181->2181/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-cassandra-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:9042->9042/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-kafka-1-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:9092->9092/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-kafka-2-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:9093->9093/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-kafka-3-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:9094->9094/tcp"
+        ]
+      },
+      {
+        "name": "sconnect-mailpit-1",
+        "state": "running",
+        "networks": [
+          "sconnect_net"
+        ],
+        "publishedPorts": [
+          "127.0.0.1:1025->1025/tcp",
+          "127.0.0.1:8025->8025/tcp"
+        ]
+      }
+    ],
+    "internalHealthFromCore": {
+      "rc": 0,
+      "output": "{\"status\":\"ok\"}\n\n200",
+      "error": ""
+    },
+    "violations": []
+  },
+  "sec02Inventory": {
+    "simulationImage": "se-testing-lab/simulation:sprint2-2e1db8d | sha256:bd9aef045aca1cd1d4ffdfebc9fd5336e4bea61385bc427437b22ef0af755395 | User=10001:10001",
+    "pipCheckPassed": true,
+    "pipCheckOutput": "No broken requirements found.",
+    "packageCount": 32,
+    "packages": [
+      {
+        "name": "annotated-types",
+        "version": "0.8.0"
+      },
+      {
+        "name": "blinker",
+        "version": "1.9.0"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1"
+      },
+      {
+        "name": "colorama",
+        "version": "0.4.6"
+      },
+      {
+        "name": "deepdiff",
+        "version": "9.3.0"
+      },
+      {
+        "name": "Flask",
+        "version": "3.1.3"
+      },
+      {
+        "name": "geojson",
+        "version": "3.3.0"
+      },
+      {
+        "name": "itsdangerous",
+        "version": "2.2.0"
+      },
+      {
+        "name": "Jinja2",
+        "version": "3.1.6"
+      },
+      {
+        "name": "MarkupSafe",
+        "version": "3.0.4"
+      },
+      {
+        "name": "mypy_extensions",
+        "version": "1.2.0"
+      },
+      {
+        "name": "networkx",
+        "version": "3.7"
+      },
+      {
+        "name": "numpy",
+        "version": "2.4.6"
+      },
+      {
+        "name": "orderly-set",
+        "version": "5.5.0"
+      },
+      {
+        "name": "packaging",
+        "version": "26.4"
+      },
+      {
+        "name": "pandapower",
+        "version": "3.5.6"
+      },
+      {
+        "name": "pandas",
+        "version": "2.3.3"
+      },
+      {
+        "name": "pandera",
+        "version": "0.36.0"
+      },
+      {
+        "name": "pip",
+        "version": "24.3.1"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4"
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0"
+      },
+      {
+        "name": "pytz",
+        "version": "2026.6"
+      },
+      {
+        "name": "scipy",
+        "version": "1.18.1"
+      },
+      {
+        "name": "tqdm",
+        "version": "4.70.1"
+      },
+      {
+        "name": "typeguard",
+        "version": "4.7.0"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "typing-inspect",
+        "version": "0.9.0"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5"
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6"
+      },
+      {
+        "name": "waitress",
+        "version": "3.0.2"
+      },
+      {
+        "name": "Werkzeug",
+        "version": "3.1.9"
+      }
+    ]
+  },
+  "sec03": {
+    "passed": true,
+    "historyBefore": 1,
+    "historyAfter": 1,
+    "historyUnchanged": true,
+    "cases": [
+      {
+        "id": "SEC-03-anon-run",
+        "expectedStatus": [
+          401
+        ],
+        "actualStatus": 401,
+        "expectedCode": null,
+        "actualCode": null,
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-anon-history",
+        "expectedStatus": [
+          401
+        ],
+        "actualStatus": 401,
+        "expectedCode": null,
+        "actualCode": null,
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-oversized-413",
+        "expectedStatus": [
+          413
+        ],
+        "actualStatus": 413,
+        "expectedCode": "PAYLOAD_TOO_LARGE",
+        "actualCode": "PAYLOAD_TOO_LARGE",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-wrong-media-415",
+        "expectedStatus": [
+          415
+        ],
+        "actualStatus": 415,
+        "expectedCode": "UNSUPPORTED_MEDIA_TYPE",
+        "actualCode": "UNSUPPORTED_MEDIA_TYPE",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-unknown-case-404",
+        "expectedStatus": [
+          404
+        ],
+        "actualStatus": 404,
+        "expectedCode": "UNKNOWN_CASE",
+        "actualCode": "UNKNOWN_CASE",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-factor-below-min",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": "INVALID_INPUT",
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-factor-above-max",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": "INVALID_INPUT",
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-factor-string",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": "INVALID_INPUT",
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-factor-bool",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": "INVALID_INPUT",
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-factor-null",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": "INVALID_INPUT",
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-forged-tenant-field",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": "INVALID_INPUT",
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-duplicate-key",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": "INVALID_INPUT",
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-path-traversal-case",
+        "expectedStatus": [
+          404,
+          400
+        ],
+        "actualStatus": 404,
+        "expectedCode": null,
+        "actualCode": "UNKNOWN_CASE",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-history-neg-page",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": null,
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-history-bad-pagesize",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": null,
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      },
+      {
+        "id": "SEC-03-history-bad-uuid",
+        "expectedStatus": [
+          400
+        ],
+        "actualStatus": 400,
+        "expectedCode": null,
+        "actualCode": "INVALID_INPUT",
+        "leaks": [],
+        "passed": true
+      }
+    ]
+  },
+  "allPassed": true
+}
