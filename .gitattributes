@@ -3,3 +3,4 @@
 /deploy/*.yml text eol=lf
 /deploy/*.py text eol=lf
 /app/**/*.sh text eol=lf
+/records/sprint-1/joint-a9a1a49/* text eol=lf
