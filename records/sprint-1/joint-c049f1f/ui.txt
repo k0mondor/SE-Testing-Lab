@@ -1,0 +1,14 @@
+not-converged 422 74
+clear OK
+missing 502 96
+clear OK
+invalid-success 502 80
+clear OK
+false 502 81
+clear OK
+internal 502 84
+clear OK
+unavailable 503 83
+clear OK
+slow 504 5058
+clear OK

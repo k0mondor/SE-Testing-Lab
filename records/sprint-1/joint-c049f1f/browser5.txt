@@ -1,0 +1,3 @@
+PASS engineer menu, two HTTP 200 runs, display precision and cleared first run
+runId 213d385a-8f52-4e65-b019-6d160eacf1d4 14091a36-a98b-4205-ab35-f4202b437335
+PASS same browser: switched to tenant admin, route denied and prior result absent

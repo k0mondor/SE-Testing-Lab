@@ -1,5 +1,7 @@
 # Sprint 1 阶段报告 · 4.4.2
 
+[交付分册、度量、测试工程师改进与复验索引](sprint-1/README.md)
+
 **第一阶段签收范围为单机 Docker 已初始化环境，采用 Linux 控制台快照。** 候选 [a9a1a49](https://github.com/k0mondor/SE-Testing-Lab/commit/a9a1a496ca02e055aa95a0f007b3396f391e642e) 含 #16、#34、#37。控制台、Core 与内部求解服务已集成。部署修复 f9c7668 对应 #29，复测记录见下文。倍率、历史查询和迁移留给下一轮。
 
 ## 版本、分工和执行范围
