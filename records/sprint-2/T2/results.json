@@ -1,0 +1,10 @@
+[
+  {"id":"SIM-DEFAULT","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
+  {"id":"SIM-BOUNDARY","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
+  {"id":"SIM-RANGE","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
+  {"id":"SIM-TYPE","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
+  {"id":"SIM-HISTORY","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
+  {"id":"SIM-PAGING","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
+  {"id":"SIM-TENANT-LIST","status":"未执行","actual":"测试入口已实现；待同租户与跨租户账号","evidence":[],"defect_id":null},
+  {"id":"SIM-TENANT-DETAIL","status":"未执行","actual":"测试入口已实现；待同租户与跨租户账号","evidence":[],"defect_id":null}
+]
