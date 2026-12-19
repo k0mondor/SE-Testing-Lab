@@ -1,0 +1,594 @@
+{
+  "twoBus": [
+    {
+      "runId": "cff67bb3-9db6-4201-9f3e-d4f601eba997",
+      "caseId": "two-bus-20kv-v1",
+      "loadFactor": 1.5,
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-LOAD",
+          "voltagePu": 0.9987977407815526
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 45.26227028175638
+        }
+      ]
+    }
+  ],
+  "threeBus": [
+    {
+      "runId": "bf37fdce-aeb7-457c-abfb-985c0defffe9",
+      "caseId": "three-bus-20kv-v1",
+      "loads": [
+        {
+          "busId": "BUS-A",
+          "pMw": 1.0,
+          "qMvar": 0.3
+        },
+        {
+          "busId": "BUS-B",
+          "pMw": 1.0,
+          "qMvar": 0.3
+        }
+      ],
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-A",
+          "voltagePu": 0.9983946063017791
+        },
+        {
+          "id": "BUS-B",
+          "voltagePu": 0.9975923119229435
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 60.39833371064255
+        },
+        {
+          "id": "LINE-2",
+          "loadingPercent": 30.211308273432692
+        }
+      ]
+    },
+    {
+      "runId": "7bb24bbb-8c26-4666-b126-0b762214ac1a",
+      "caseId": "three-bus-20kv-v1",
+      "loads": [
+        {
+          "busId": "BUS-A",
+          "pMw": 1.0,
+          "qMvar": 0.3
+        },
+        {
+          "busId": "BUS-B",
+          "pMw": 1.5,
+          "qMvar": 0.3
+        }
+      ],
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-A",
+          "voltagePu": 0.9981411781570202
+        },
+        {
+          "id": "BUS-B",
+          "voltagePu": 0.9970871924852005
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 74.4053671238576
+        },
+        {
+          "id": "LINE-2",
+          "loadingPercent": 44.28780618631737
+        }
+      ]
+    },
+    {
+      "runId": "17d92742-7a33-4c2e-a6bf-29bb19037e91",
+      "caseId": "three-bus-20kv-v1",
+      "loads": [
+        {
+          "busId": "BUS-A",
+          "pMw": 1.0,
+          "qMvar": 0.3
+        },
+        {
+          "busId": "BUS-B",
+          "pMw": 1.0,
+          "qMvar": 0.5
+        }
+      ],
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-A",
+          "voltagePu": 0.9981938843133599
+        },
+        {
+          "id": "BUS-B",
+          "voltagePu": 0.9971907838345986
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 62.325423079002185
+        },
+        {
+          "id": "LINE-2",
+          "loadingPercent": 32.365783701176824
+        }
+      ]
+    },
+    {
+      "runId": "e2f02287-bbd9-4f6d-a7fa-e4f5a5cb67f5",
+      "caseId": "three-bus-20kv-v1",
+      "loads": [
+        {
+          "busId": "BUS-A",
+          "pMw": 1.0,
+          "qMvar": 0.3
+        },
+        {
+          "busId": "BUS-B",
+          "pMw": 1.5,
+          "qMvar": 0.5
+        }
+      ],
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-A",
+          "voltagePu": 0.9979404026863324
+        },
+        {
+          "id": "BUS-B",
+          "voltagePu": 0.9966854576517191
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 75.98704958254527
+        },
+        {
+          "id": "LINE-2",
+          "loadingPercent": 45.79533704274789
+        }
+      ]
+    },
+    {
+      "runId": "625246ec-6d44-405e-8c81-9a9fe03fe510",
+      "caseId": "three-bus-20kv-v1",
+      "loads": [
+        {
+          "busId": "BUS-A",
+          "pMw": 0.0,
+          "qMvar": 0.0
+        },
+        {
+          "busId": "BUS-B",
+          "pMw": 0.0,
+          "qMvar": 0.0
+        }
+      ],
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-A",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-B",
+          "voltagePu": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 0.0
+        },
+        {
+          "id": "LINE-2",
+          "loadingPercent": 0.0
+        }
+      ]
+    },
+    {
+      "runId": "8a67fabd-3ee9-44d1-8314-d95c1b50652f",
+      "caseId": "three-bus-20kv-v1",
+      "loads": [
+        {
+          "busId": "BUS-B",
+          "pMw": 2.0,
+          "qMvar": 0.6
+        },
+        {
+          "busId": "BUS-A",
+          "pMw": 0.0,
+          "qMvar": 0.0
+        }
+      ],
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-A",
+          "voltagePu": 0.9983904768789674
+        },
+        {
+          "id": "BUS-B",
+          "voltagePu": 0.9967838577629636
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 60.47162307453265
+        },
+        {
+          "id": "LINE-2",
+          "loadingPercent": 60.47162307452761
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "engineer_a1 real password login",
+    "engineer_a1 profile role",
+    "engineer_a2 real password login",
+    "engineer_a2 profile role",
+    "engineer_b1 real password login",
+    "engineer_b1 profile role",
+    "legacy history page",
+    "legacy list identity",
+    "legacy list omits inapplicable loads",
+    "legacy detail compatibility",
+    "legacy detail omits loads",
+    "two-bus factor regression",
+    "two-bus shape preserved",
+    "two-bus factor value",
+    "default public fields",
+    "default case and convergence",
+    "default no loadFactor",
+    "default public snapshot",
+    "default bus IDs",
+    "default line IDs",
+    "default BUS-SLACK voltage",
+    "default BUS-A voltage",
+    "default BUS-B voltage",
+    "default LINE-1 loading",
+    "default LINE-2 loading",
+    "default detail stored result",
+    "default detail no loadFactor",
+    "B active raised public fields",
+    "B active raised case and convergence",
+    "B active raised no loadFactor",
+    "B active raised public snapshot",
+    "B active raised bus IDs",
+    "B active raised line IDs",
+    "B active raised BUS-SLACK voltage",
+    "B active raised BUS-A voltage",
+    "B active raised BUS-B voltage",
+    "B active raised LINE-1 loading",
+    "B active raised LINE-2 loading",
+    "B active raised detail stored result",
+    "B active raised detail no loadFactor",
+    "B reactive changed public fields",
+    "B reactive changed case and convergence",
+    "B reactive changed no loadFactor",
+    "B reactive changed public snapshot",
+    "B reactive changed bus IDs",
+    "B reactive changed line IDs",
+    "B reactive changed BUS-SLACK voltage",
+    "B reactive changed BUS-A voltage",
+    "B reactive changed BUS-B voltage",
+    "B reactive changed LINE-1 loading",
+    "B reactive changed LINE-2 loading",
+    "B reactive changed detail stored result",
+    "B reactive changed detail no loadFactor",
+    "B active and reactive public fields",
+    "B active and reactive case and convergence",
+    "B active and reactive no loadFactor",
+    "B active and reactive public snapshot",
+    "B active and reactive bus IDs",
+    "B active and reactive line IDs",
+    "B active and reactive BUS-SLACK voltage",
+    "B active and reactive BUS-A voltage",
+    "B active and reactive BUS-B voltage",
+    "B active and reactive LINE-1 loading",
+    "B active and reactive LINE-2 loading",
+    "B active and reactive detail stored result",
+    "B active and reactive detail no loadFactor",
+    "zero loads public fields",
+    "zero loads case and convergence",
+    "zero loads no loadFactor",
+    "zero loads public snapshot",
+    "zero loads bus IDs",
+    "zero loads line IDs",
+    "zero loads BUS-SLACK voltage",
+    "zero loads BUS-A voltage",
+    "zero loads BUS-B voltage",
+    "zero loads LINE-1 loading",
+    "zero loads LINE-2 loading",
+    "zero loads detail stored result",
+    "zero loads detail no loadFactor",
+    "reversed order and upper bounds public fields",
+    "reversed order and upper bounds case and convergence",
+    "reversed order and upper bounds no loadFactor",
+    "reversed order and upper bounds public snapshot",
+    "reversed order and upper bounds bus IDs",
+    "reversed order and upper bounds line IDs",
+    "reversed order and upper bounds BUS-SLACK voltage",
+    "reversed order and upper bounds BUS-A voltage",
+    "reversed order and upper bounds BUS-B voltage",
+    "reversed order and upper bounds LINE-1 loading",
+    "reversed order and upper bounds LINE-2 loading",
+    "reversed order and upper bounds detail stored result",
+    "reversed order and upper bounds detail no loadFactor",
+    "independent radial reference for all scenarios",
+    "owner count before rejected requests",
+    "reject missing loads HTTP status",
+    "reject missing loads error code",
+    "reject missing loads safe message",
+    "reject mixed factor and loads HTTP status",
+    "reject mixed factor and loads error code",
+    "reject mixed factor and loads safe message",
+    "reject two-bus mixed loads HTTP status",
+    "reject two-bus mixed loads error code",
+    "reject two-bus mixed loads safe message",
+    "reject duplicate bus HTTP status",
+    "reject duplicate bus error code",
+    "reject duplicate bus safe message",
+    "reject P above maximum HTTP status",
+    "reject P above maximum error code",
+    "reject P above maximum safe message",
+    "reject Q above maximum HTTP status",
+    "reject Q above maximum error code",
+    "reject Q above maximum safe message",
+    "reject boolean P HTTP status",
+    "reject boolean P error code",
+    "reject boolean P safe message",
+    "reject forged owner HTTP status",
+    "reject forged owner error code",
+    "reject forged owner safe message",
+    "reject unknown model with loads HTTP status",
+    "reject unknown model with loads error code",
+    "reject unknown model with loads safe message",
+    "preserve G0 unknown case HTTP status",
+    "preserve G0 unknown case error code",
+    "preserve G0 unknown case safe message",
+    "reject duplicate load key HTTP status",
+    "reject duplicate load key error code",
+    "reject duplicate load key safe message",
+    "rejected requests leave history unchanged",
+    "tenant B three-bus run",
+    "same-tenant engineer A2 sees no A1 data",
+    "tenant B sees only own record",
+    "tenant B list shows model and snapshot",
+    "tenant B list omits factor/result",
+    "A2 cannot read A1 detail HTTP status",
+    "A2 cannot read A1 detail error code",
+    "A2 cannot read A1 detail safe message",
+    "B1 cannot read A1 detail HTTP status",
+    "B1 cannot read A1 detail error code",
+    "B1 cannot read A1 detail safe message",
+    "A1 cannot read B1 detail HTTP status",
+    "A1 cannot read B1 detail error code",
+    "A1 cannot read B1 detail safe message",
+    "forged owner query ignored",
+    "real stopped solver maps to 503 HTTP status",
+    "real stopped solver maps to 503 error code",
+    "real stopped solver maps to 503 safe message",
+    "restored solver three-bus retry",
+    "recovery snapshot",
+    "failure and recovery both retained",
+    "failed list summary",
+    "failed list no loadFactor/result",
+    "failed list snapshot",
+    "failed detail status and code",
+    "failed detail no result/loadFactor",
+    "failed detail retains snapshot",
+    "paging size=1 page=0",
+    "paging size=1 page=1",
+    "paging size=1 page=2",
+    "paging size=1 page=3",
+    "paging size=1 page=4",
+    "paging size=1 page=5",
+    "paging size=1 page=6",
+    "paging size=1 page=7",
+    "paging size=1 page=8",
+    "paging size=1 page=9",
+    "paging size=1 page=10",
+    "paging size=1 order stable",
+    "paging size=2 page=0",
+    "paging size=2 page=1",
+    "paging size=2 page=2",
+    "paging size=2 page=3",
+    "paging size=2 page=4",
+    "paging size=2 page=5",
+    "paging size=2 order stable",
+    "paging size=3 page=0",
+    "paging size=3 page=1",
+    "paging size=3 page=2",
+    "paging size=3 page=3",
+    "paging size=3 page=4",
+    "paging size=3 order stable",
+    "paging size=100 page=0",
+    "paging size=100 page=1",
+    "paging size=100 order stable"
+  ],
+  "legacy": {
+    "runId": "10000000-0000-0000-0000-000000000099",
+    "caseId": "two-bus-20kv-v1",
+    "loadFactor": 1.25,
+    "createdAt": "2026-12-17T08:00:00Z",
+    "status": "SUCCESS",
+    "result": {
+      "runId": "10000000-0000-0000-0000-000000000099",
+      "caseId": "two-bus-20kv-v1",
+      "loadFactor": 1.25,
+      "converged": true,
+      "buses": [
+        {
+          "id": "BUS-SLACK",
+          "voltagePu": 1.0
+        },
+        {
+          "id": "BUS-LOAD",
+          "voltagePu": 0.9989984318420351
+        }
+      ],
+      "lines": [
+        {
+          "id": "LINE-1",
+          "loadingPercent": 37.71098120136258
+        }
+      ]
+    }
+  },
+  "maxReferenceErrors": {
+    "voltagePu": 2.220446049250313e-16,
+    "loadingPercentagePoints": 4.654054919228656e-12
+  },
+  "tenantB": {
+    "runId": "2371ecf4-aa8a-4663-9376-5fa104d552fd",
+    "caseId": "three-bus-20kv-v1",
+    "loads": [
+      {
+        "busId": "BUS-B",
+        "pMw": 1.2,
+        "qMvar": 0.4
+      },
+      {
+        "busId": "BUS-A",
+        "pMw": 0.8,
+        "qMvar": 0.2
+      }
+    ],
+    "converged": true,
+    "buses": [
+      {
+        "id": "BUS-SLACK",
+        "voltagePu": 1.0
+      },
+      {
+        "id": "BUS-A",
+        "voltagePu": 0.9983939628415248
+      },
+      {
+        "id": "BUS-B",
+        "voltagePu": 0.9973908434313945
+      }
+    ],
+    "lines": [
+      {
+        "id": "LINE-1",
+        "loadingPercent": 60.409747371542
+      },
+      {
+        "id": "LINE-2",
+        "loadingPercent": 36.610359326529405
+      }
+    ]
+  },
+  "failedThreeBus": {
+    "runId": "ceb4d526-3789-4c04-8c0a-fe0c23d4b349",
+    "caseId": "three-bus-20kv-v1",
+    "loads": [
+      {
+        "busId": "BUS-A",
+        "pMw": 0.8,
+        "qMvar": 0.2
+      },
+      {
+        "busId": "BUS-B",
+        "pMw": 0.3,
+        "qMvar": 0.1
+      }
+    ],
+    "createdAt": "2026-12-19T07:30:53.507Z",
+    "status": "SIMULATION_UNAVAILABLE",
+    "errorCode": "SIMULATION_UNAVAILABLE"
+  },
+  "recoveryThreeBus": {
+    "runId": "d9f31368-edae-453c-a15a-069142c8af81",
+    "caseId": "three-bus-20kv-v1",
+    "loads": [
+      {
+        "busId": "BUS-A",
+        "pMw": 0.8,
+        "qMvar": 0.2
+      },
+      {
+        "busId": "BUS-B",
+        "pMw": 0.3,
+        "qMvar": 0.1
+      }
+    ],
+    "converged": true,
+    "buses": [
+      {
+        "id": "BUS-SLACK",
+        "voltagePu": 1.0
+      },
+      {
+        "id": "BUS-A",
+        "voltagePu": 0.9991486983751064
+      },
+      {
+        "id": "BUS-B",
+        "voltagePu": 0.9988983913235674
+      }
+    ],
+    "lines": [
+      {
+        "id": "LINE-1",
+        "loadingPercent": 32.94423181704387
+      },
+      {
+        "id": "LINE-2",
+        "loadingPercent": 9.138776647402604
+      }
+    ]
+  },
+  "finalA1Total": 10
+}

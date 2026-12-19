@@ -1,0 +1,14 @@
+total=11
+three-bus-20kv-v1|rows=9|owners=2
+two-bus-20kv-v1|rows=2|owners=1
+10000000-0000-0000-0000-000000000099|two-bus-20kv-v1|factor=1.25|loads=NULL|status=SUCCESS|error=NULL|result_bytes=265
+cff67bb3-9db6-4201-9f3e-d4f601eba997|two-bus-20kv-v1|factor=1.5|loads=NULL|status=SUCCESS|error=NULL|result_bytes=264
+bf37fdce-aeb7-457c-abfb-985c0defffe9|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-A","pMw":1.0,"qMvar":0.3},{"busId":"BUS-B","pMw":1.0,"qMvar":0.3}]|status=SUCCESS|error=NULL|result_bytes=434
+7bb24bbb-8c26-4666-b126-0b762214ac1a|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-A","pMw":1.0,"qMvar":0.3},{"busId":"BUS-B","pMw":1.5,"qMvar":0.3}]|status=SUCCESS|error=NULL|result_bytes=432
+17d92742-7a33-4c2e-a6bf-29bb19037e91|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-A","pMw":1.0,"qMvar":0.3},{"busId":"BUS-B","pMw":1.0,"qMvar":0.5}]|status=SUCCESS|error=NULL|result_bytes=435
+e2f02287-bbd9-4f6d-a7fa-e4f5a5cb67f5|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-A","pMw":1.0,"qMvar":0.3},{"busId":"BUS-B","pMw":1.5,"qMvar":0.5}]|status=SUCCESS|error=NULL|result_bytes=433
+625246ec-6d44-405e-8c81-9a9fe03fe510|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-A","pMw":0.0,"qMvar":0.0},{"busId":"BUS-B","pMw":0.0,"qMvar":0.0}]|status=SUCCESS|error=NULL|result_bytes=375
+8a67fabd-3ee9-44d1-8314-d95c1b50652f|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-B","pMw":2.0,"qMvar":0.6},{"busId":"BUS-A","pMw":0.0,"qMvar":0.0}]|status=SUCCESS|error=NULL|result_bytes=433
+2371ecf4-aa8a-4663-9376-5fa104d552fd|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-B","pMw":1.2,"qMvar":0.4},{"busId":"BUS-A","pMw":0.8,"qMvar":0.2}]|status=SUCCESS|error=NULL|result_bytes=432
+ceb4d526-3789-4c04-8c0a-fe0c23d4b349|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-A","pMw":0.8,"qMvar":0.2},{"busId":"BUS-B","pMw":0.3,"qMvar":0.1}]|status=SIMULATION_UNAVAILABLE|error=SIMULATION_UNAVAILABLE|result_bytes=0
+d9f31368-edae-453c-a15a-069142c8af81|three-bus-20kv-v1|factor=NULL|loads=[{"busId":"BUS-A","pMw":0.8,"qMvar":0.2},{"busId":"BUS-B","pMw":0.3,"qMvar":0.1}]|status=SUCCESS|error=NULL|result_bytes=433

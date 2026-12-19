@@ -18,18 +18,18 @@ public class JdbcSimulationHistoryDao implements SimulationHistoryDao {
 
     private static final String INSERT = """
             INSERT INTO simulation_history
-                (run_id, tenant_id, user_id, case_id, load_factor, created_at, status, result_json, error_code)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+                (run_id, tenant_id, user_id, case_id, load_factor, loads_json, created_at, status, result_json, error_code)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """;
 
     private static final String SELECT_OWNED = """
-            SELECT run_id, tenant_id, user_id, case_id, load_factor, created_at, status, result_json, error_code
+            SELECT run_id, tenant_id, user_id, case_id, load_factor, loads_json, created_at, status, result_json, error_code
             FROM simulation_history
             WHERE tenant_id = ? AND user_id = ? AND run_id = ?
             """;
 
     private static final String SELECT_PAGE = """
-            SELECT run_id, tenant_id, user_id, case_id, load_factor, created_at, status, result_json, error_code
+            SELECT run_id, tenant_id, user_id, case_id, load_factor, loads_json, created_at, status, result_json, error_code
             FROM simulation_history
             WHERE tenant_id = ? AND user_id = ?
             ORDER BY created_at DESC, run_id DESC
@@ -51,7 +51,7 @@ public class JdbcSimulationHistoryDao implements SimulationHistoryDao {
     public void save(SimulationHistoryRecord record) {
         jdbcTemplate.update(INSERT,
                 record.runId(), record.tenantId(), record.userId(), record.caseId(),
-                record.loadFactor(), record.createdAt(), record.status().name(),
+                record.loadFactor(), record.loadsJson(), record.createdAt(), record.status().name(),
                 record.resultJson(), record.errorCode());
     }
 
@@ -79,7 +79,8 @@ public class JdbcSimulationHistoryDao implements SimulationHistoryDao {
                 rs.getObject("tenant_id", UUID.class),
                 rs.getObject("user_id", UUID.class),
                 rs.getString("case_id"),
-                rs.getDouble("load_factor"),
+                rs.getObject("load_factor", Double.class),
+                rs.getString("loads_json"),
                 rs.getLong("created_at"),
                 SimulationRunStatus.valueOf(rs.getString("status")),
                 rs.getString("result_json"),

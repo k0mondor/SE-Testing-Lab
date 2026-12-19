@@ -16,6 +16,9 @@ import java.util.UUID;
 public class SimulationHistoryService {
     public static final int MAX_PAGE_SIZE = 100;
     public static final int MAX_RESULT_BYTES = 8192;
+    public static final int MAX_LOADS_BYTES = 512;
+    public static final String TWO_BUS_CASE_ID = "two-bus-20kv-v1";
+    public static final String THREE_BUS_CASE_ID = "three-bus-20kv-v1";
 
     private final SimulationHistoryDao historyDao;
 
@@ -30,8 +33,19 @@ public class SimulationHistoryService {
         Objects.requireNonNull(record.userId(), "userId");
         Objects.requireNonNull(record.caseId(), "caseId");
         Objects.requireNonNull(record.status(), "status");
-        if (!Double.isFinite(record.loadFactor()) || record.loadFactor() < 0.5 || record.loadFactor() > 1.5) {
-            throw new IllegalArgumentException("Invalid persisted load factor");
+        validateIdentity(TenantId.fromUUID(record.tenantId()), new UserId(record.userId()));
+        if (TWO_BUS_CASE_ID.equals(record.caseId())) {
+            if (record.loadFactor() == null || !Double.isFinite(record.loadFactor())
+                    || record.loadFactor() < 0.5 || record.loadFactor() > 1.5 || record.loadsJson() != null) {
+                throw new IllegalArgumentException("Invalid two-bus history input");
+            }
+        } else if (THREE_BUS_CASE_ID.equals(record.caseId())) {
+            if (record.loadFactor() != null || record.loadsJson() == null || record.loadsJson().isBlank()
+                    || record.loadsJson().getBytes(StandardCharsets.UTF_8).length > MAX_LOADS_BYTES) {
+                throw new IllegalArgumentException("Invalid three-bus history input");
+            }
+        } else {
+            throw new IllegalArgumentException("Unsupported history case");
         }
         if (record.status() == SimulationRunStatus.SUCCESS) {
             if (record.resultJson() == null || record.errorCode() != null

@@ -1,0 +1,8 @@
+PASS two-bus with loads snapshot rejected with SQLState 23514
+PASS two-bus missing factor rejected with SQLState 23514
+PASS two-bus factor out of range rejected with SQLState 23514
+PASS three-bus with factor rejected with SQLState 23514
+PASS three-bus missing loads rejected with SQLState 23514
+PASS three-bus oversized loads rejected with SQLState 22001
+PASS unknown case rejected with SQLState 23514
+PASS valid three-bus row accepted with null factor and canonical loads snapshot

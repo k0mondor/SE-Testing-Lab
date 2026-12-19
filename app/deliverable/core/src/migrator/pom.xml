@@ -12,7 +12,7 @@
     <parent>
         <artifactId>sconnect</artifactId>
         <groupId>com.sconnect</groupId>
-        <version>4.4.2-SNAPSHOT</version>
+        <version>4.4.3-SNAPSHOT</version>
     </parent>
 
     <artifactId>migrator</artifactId>

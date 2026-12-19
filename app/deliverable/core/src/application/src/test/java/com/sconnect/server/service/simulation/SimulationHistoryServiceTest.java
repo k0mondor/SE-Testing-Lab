@@ -19,6 +19,9 @@ class SimulationHistoryServiceTest {
     private static final UUID USER = UUID.fromString("22222222-2222-2222-2222-222222222222");
     private static final UUID RUN = UUID.fromString("33333333-3333-3333-3333-333333333333");
     private static final String CASE = "two-bus-20kv-v1";
+    private static final String THREE = "three-bus-20kv-v1";
+    private static final String LOADS = "[{\"busId\":\"BUS-A\",\"pMw\":1.0,\"qMvar\":0.3},"
+            + "{\"busId\":\"BUS-B\",\"pMw\":1.0,\"qMvar\":0.3}]";
     private static final String SUCCESS_JSON = "{\"caseId\":\"two-bus-20kv-v1\",\"converged\":true}";
 
     private InMemorySimulationHistoryDao dao;
@@ -90,6 +93,8 @@ class SimulationHistoryServiceTest {
                 new SimulationHistoryRecord(RUN, TENANT, USER, null, 1.0, 1000L, SimulationRunStatus.SUCCESS, SUCCESS_JSON, null)));
         assertThrows(NullPointerException.class, () -> service.save(
                 new SimulationHistoryRecord(RUN, TENANT, USER, CASE, 1.0, 1000L, null, SUCCESS_JSON, null)));
+        assertThrows(IllegalArgumentException.class, () -> service.save(success(EntityId.NULL_UUID, USER, RUN, SUCCESS_JSON)));
+        assertThrows(IllegalArgumentException.class, () -> service.save(success(TENANT, EntityId.NULL_UUID, RUN, SUCCESS_JSON)));
 
         for (double factor : new double[]{Double.NaN, Double.POSITIVE_INFINITY, Double.NEGATIVE_INFINITY, 0.49, 1.51}) {
             var invalid = new SimulationHistoryRecord(RUN, TENANT, USER, CASE, factor, 1000L,
@@ -127,6 +132,34 @@ class SimulationHistoryServiceTest {
                 () -> service.findOwnedPage(new TenantId(TENANT), new UserId(USER), 0, 0));
         assertThrows(IllegalArgumentException.class,
                 () -> service.findOwnedPage(new TenantId(TENANT), new UserId(USER), 0, 101));
+    }
+
+    @Test
+    void enforcesExactlyOneSnapshotKindPerCaseAndLoadsByteLimit() {
+        var validSuccess = new SimulationHistoryRecord(RUN, TENANT, USER, THREE, null, LOADS, 1000L,
+                SimulationRunStatus.SUCCESS, SUCCESS_JSON, null);
+        service.save(validSuccess);
+        assertEquals(validSuccess, service.findOwned(new TenantId(TENANT), new UserId(USER), RUN));
+
+        for (var invalid : new SimulationHistoryRecord[]{
+                new SimulationHistoryRecord(RUN, TENANT, USER, THREE, 1.0, LOADS, 1000L,
+                        SimulationRunStatus.SUCCESS, SUCCESS_JSON, null),
+                new SimulationHistoryRecord(RUN, TENANT, USER, THREE, null, null, 1000L,
+                        SimulationRunStatus.SUCCESS, SUCCESS_JSON, null),
+                new SimulationHistoryRecord(RUN, TENANT, USER, THREE, null, "   ", 1000L,
+                        SimulationRunStatus.SUCCESS, SUCCESS_JSON, null),
+                new SimulationHistoryRecord(RUN, TENANT, USER, THREE, null, LOADS, 1000L,
+                        SimulationRunStatus.NOT_CONVERGED, null, null),
+                new SimulationHistoryRecord(RUN, TENANT, USER, CASE, 1.0, LOADS, 1000L,
+                        SimulationRunStatus.SUCCESS, SUCCESS_JSON, null),
+                new SimulationHistoryRecord(RUN, TENANT, USER, "unknown", null, LOADS, 1000L,
+                        SimulationRunStatus.SUCCESS, SUCCESS_JSON, null),
+                new SimulationHistoryRecord(RUN, TENANT, USER, THREE, null, LOADS.repeat(8), 1000L,
+                        SimulationRunStatus.SUCCESS, SUCCESS_JSON, null)
+        }) {
+            assertThrows(IllegalArgumentException.class, () -> service.save(invalid));
+        }
+        assertEquals(1, dao.all().size());
     }
 
     @Test

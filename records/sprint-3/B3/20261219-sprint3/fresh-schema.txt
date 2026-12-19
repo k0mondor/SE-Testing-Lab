@@ -1,0 +1,4 @@
+schema_version=4004003000
+columns=run_id:uuid:NO,tenant_id:uuid:NO,user_id:uuid:NO,case_id:character varying:NO,load_factor:double precision:YES,loads_json:character varying:YES,created_at:bigint:NO,status:character varying:NO,result_json:character varying:YES,error_code:character varying:YES
+constraints=simulation_history_case_input_check,simulation_history_outcome_check,simulation_history_pkey
+indexes=idx_simulation_history_owner_page,idx_simulation_history_owner_run,simulation_history_pkey

@@ -1,0 +1,232 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Detecting the operating system and CPU architecture
+[INFO] ------------------------------------------------------------------------
+[INFO] os.detected.name: osx
+[INFO] os.detected.arch: aarch_64
+[INFO] os.detected.bitness: 64
+[INFO] os.detected.version: 26.7
+[INFO] os.detected.version.major: 26
+[INFO] os.detected.version.minor: 7
+[INFO] os.detected.classifier: osx-aarch_64
+[INFO] 
+[INFO] ----------------------< com.sconnect:application >----------------------
+[INFO] Building SConnect Server Application 4.4.2-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- git-commit-id:5.0.0:revision (get-the-git-infos) @ application ---
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile (default) @ application ---
+[INFO] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/proto does not exist. Review the configuration or consider disabling the plugin.
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile-custom (default) @ application ---
+[INFO] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/proto does not exist. Review the configuration or consider disabling the plugin.
+[INFO] 
+[INFO] --- build-helper:1.12:add-source (add-source) @ application ---
+[INFO] Source directory: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/target/generated-sources added.
+[INFO] 
+[INFO] --- spring-boot:3.5.15:build-info (build-info) @ application ---
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ application ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 6 resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ application ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 1367 source files with javac [debug release 25] to target/classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/values/DecrementValueStrategyDefinition.java:[9,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/definition/AssetDefinition.java:[11,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/definition/DeviceDefinition.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/definition/CustomerDefinition.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/definition/UserDefinition.java:[11,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/definition/TenantDefinition.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/definition/DashboardDefinition.java:[11,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/subscription/ScAbstractEntityQuerySubCtx.java:[57,43] Not generating setRefreshTask(): A method with that name already exists
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/solution/SolutionInstallResponse.java:[15,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/definition/SchedulerEventDefinition.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/report/LocalScReportCtxProvider.java:[46,5] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/values/IncrementValueStrategyDefinition.java:[9,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/BaseController.java:[658,79] 未经检查的转换
+  需要: jakarta.validation.ConstraintViolation<java.lang.Object>
+  找到:    jakarta.validation.ConstraintViolation
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/BaseController.java:[1429,52] 未经检查的转换
+  需要: I
+  找到:    com.sconnect.server.common.data.id.EntityId
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/action/EntityActionService.java:[204,84] 未经检查的转换
+  需要: com.sconnect.server.common.data.id.HasId<? extends com.sconnect.server.common.data.id.EntityId>
+  找到:    com.sconnect.server.common.data.HasName
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/entitiy/AbstractScEntityService.java:[94,52] 未经检查的转换
+  需要: I
+  找到:    com.sconnect.server.common.data.id.EntityId
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/ie/importing/impl/BaseEntityImportService.java:[321,25] com.sconnect.rule.engine.api.AttributesSaveRequest.Builder中的scope(java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/processing/ScRuleEngineProcessingStrategyFactory.java:[115,113] com.sconnect.server.common.util.ProtoUtils 中的 fromScMsgProto(java.lang.String,com.sconnect.server.gen.transport.TransportProtos.ToRuleEngineMsg,com.sconnect.server.common.msg.queue.ScMsgCallback) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/processing/ScRuleEngineProcessingStrategyFactory.java:[154,112] com.sconnect.server.common.util.ProtoUtils 中的 fromScMsgProto(java.lang.String,com.sconnect.server.gen.transport.TransportProtos.ToRuleEngineMsg,com.sconnect.server.common.msg.queue.ScMsgCallback) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/processing/ScRuleEngineProcessingStrategyFactory.java:[157,114] com.sconnect.server.common.util.ProtoUtils 中的 fromScMsgProto(java.lang.String,com.sconnect.server.gen.transport.TransportProtos.ToRuleEngineMsg,com.sconnect.server.common.msg.queue.ScMsgCallback) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[333,53] 对作为原始类型io.swagger.v3.oas.models.media.Schema的成员的setProperties(java.util.Map<java.lang.String,io.swagger.v3.oas.models.media.Schema>)的调用未经过检查
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[369,23] 对作为原始类型io.swagger.v3.oas.models.media.Schema的成员的_enum(java.util.List<T>)的调用未经过检查
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[469,50] 对作为原始类型java.util.Collection的成员的removeIf(java.util.function.Predicate<? super E>)的调用未经过检查
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[482,61] 未经检查的转换
+  需要: java.util.List<io.swagger.v3.oas.models.media.Schema>
+  找到:    java.util.List
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[492,77] 对作为原始类型java.util.Set的成员的containsAll(java.util.Collection<?>)的调用未经过检查
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[494,84] 对作为原始类型java.util.Set的成员的containsAll(java.util.Collection<?>)的调用未经过检查
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[518,61] 未经检查的转换
+  需要: java.util.List<io.swagger.v3.oas.models.media.Schema>
+  找到:    java.util.List
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[836,29] 方法调用未经过检查: 将类 com.sconnect.server.config.SwaggerConfiguration中的方法 errorResponse应用到给定的类型
+  需要: java.lang.String,java.util.Map<java.lang.String,io.swagger.v3.oas.models.examples.Example>,io.swagger.v3.oas.models.media.Schema<? extends com.sconnect.server.exception.SconnectErrorResponse>
+  找到:    java.lang.String,java.util.Map<java.lang.String,io.swagger.v3.oas.models.examples.Example>,io.swagger.v3.oas.models.media.Schema
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/config/SwaggerConfiguration.java:[836,53] 未经检查的转换
+  需要: io.swagger.v3.oas.models.media.Schema<? extends com.sconnect.server.exception.SconnectErrorResponse>
+  找到:    io.swagger.v3.oas.models.media.Schema
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/security/auth/jwt/SkipPathRequestMatcher.java:[22,62] org.springframework.security.web.util.matcher 中的 org.springframework.security.web.util.matcher.AntPathRequestMatcher 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/security/auth/jwt/SkipPathRequestMatcher.java:[23,68] org.springframework.security.web.util.matcher 中的 org.springframework.security.web.util.matcher.AntPathRequestMatcher 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[563,23] com.sconnect.server.gen.transport.TransportProtos.LocalSubscriptionServiceMsgProto中的hasSubUpdate()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[563,45] com.sconnect.server.gen.transport.TransportProtos.LocalSubscriptionServiceMsgProto中的hasAlarmSubUpdate()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[563,72] com.sconnect.server.gen.transport.TransportProtos.LocalSubscriptionServiceMsgProto中的hasNotificationsSubUpdate()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[590,24] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[596,24] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[607,23] com.sconnect.server.gen.transport.TransportProtos.SubscriptionMgrMsgProto中的hasTelemetrySub()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[610,23] com.sconnect.server.gen.transport.TransportProtos.SubscriptionMgrMsgProto中的hasAlarmSub()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[613,23] com.sconnect.server.gen.transport.TransportProtos.SubscriptionMgrMsgProto中的hasNotificationsSub()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[616,23] com.sconnect.server.gen.transport.TransportProtos.SubscriptionMgrMsgProto中的hasNotificationsCountSub()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/queue/DefaultScCoreConsumerService.java:[619,23] com.sconnect.server.gen.transport.TransportProtos.SubscriptionMgrMsgProto中的hasSubClose()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[138,26] com.sconnect.server.gen.edge.v1.UplinkMsg中的getRuleChainMetadataRequestMsgCount()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[139,89] com.sconnect.server.gen.edge.v1.UplinkMsg中的getRuleChainMetadataRequestMsgList()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[139,22] com.sconnect.server.gen.edge.v1中的com.sconnect.server.gen.edge.v1.RuleChainMetadataRequestMsg已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[140,60] com.sconnect.server.service.edge.rpc.sync.EdgeRequestsService 中的 processRuleChainMetadataRequestMsg(com.sconnect.server.common.data.id.TenantId,com.sconnect.server.common.data.edge.Edge,com.sconnect.server.gen.edge.v1.RuleChainMetadataRequestMsg) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[158,26] com.sconnect.server.gen.edge.v1.UplinkMsg中的getUserCredentialsRequestMsgCount()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[159,85] com.sconnect.server.gen.edge.v1.UplinkMsg中的getUserCredentialsRequestMsgList()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[159,22] com.sconnect.server.gen.edge.v1中的com.sconnect.server.gen.edge.v1.UserCredentialsRequestMsg已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[160,60] com.sconnect.server.service.edge.rpc.sync.EdgeRequestsService 中的 processUserCredentialsRequestMsg(com.sconnect.server.common.data.id.TenantId,com.sconnect.server.common.data.edge.Edge,com.sconnect.server.gen.edge.v1.UserCredentialsRequestMsg) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[163,26] com.sconnect.server.gen.edge.v1.UplinkMsg中的getDeviceCredentialsRequestMsgCount()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[164,89] com.sconnect.server.gen.edge.v1.UplinkMsg中的getDeviceCredentialsRequestMsgList()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[164,22] com.sconnect.server.gen.edge.v1中的com.sconnect.server.gen.edge.v1.DeviceCredentialsRequestMsg已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[165,60] com.sconnect.server.service.edge.rpc.sync.EdgeRequestsService 中的 processDeviceCredentialsRequestMsg(com.sconnect.server.common.data.id.TenantId,com.sconnect.server.common.data.edge.Edge,com.sconnect.server.gen.edge.v1.DeviceCredentialsRequestMsg) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[173,26] com.sconnect.server.gen.edge.v1.UplinkMsg中的getWidgetBundleTypesRequestMsgCount()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[174,89] com.sconnect.server.gen.edge.v1.UplinkMsg中的getWidgetBundleTypesRequestMsgList()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[174,22] com.sconnect.server.gen.edge.v1中的com.sconnect.server.gen.edge.v1.WidgetBundleTypesRequestMsg已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[175,60] com.sconnect.server.service.edge.rpc.sync.EdgeRequestsService 中的 processWidgetBundleTypesRequestMsg(com.sconnect.server.common.data.id.TenantId,com.sconnect.server.common.data.edge.Edge,com.sconnect.server.gen.edge.v1.WidgetBundleTypesRequestMsg) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[178,26] com.sconnect.server.gen.edge.v1.UplinkMsg中的getEntityViewsRequestMsgCount()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[179,76] com.sconnect.server.gen.edge.v1.UplinkMsg中的getEntityViewsRequestMsgList()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[179,22] com.sconnect.server.gen.edge.v1中的com.sconnect.server.gen.edge.v1.EntityViewsRequestMsg已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/edge/rpc/EdgeUplinkMessageDispatcher.java:[180,60] com.sconnect.server.service.edge.rpc.sync.EdgeRequestsService 中的 processEntityViewsRequestMsg(com.sconnect.server.common.data.id.TenantId,com.sconnect.server.common.data.edge.Edge,com.sconnect.server.gen.edge.v1.EntityViewsRequestMsg) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/script/RuleNodeJsScriptEngine.java:[153,17] com.sconnect.server.common.msg.ScMsg.ScMsgBuilder中的type(java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/plugin/ScWebSocketHandler.java:[163,63] com.sconnect.server.service.ws.telemetry.cmd中的com.sconnect.server.service.ws.telemetry.cmd.TelemetryCmdsWrapper已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/plugin/ScWebSocketHandler.java:[166,63] com.sconnect.server.service.ws.notification.cmd中的com.sconnect.server.service.ws.notification.cmd.NotificationCmdsWrapper已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/actors/ruleChain/DefaultScContext.java:[499,18] com.sconnect.rule.engine.api.ScContext 中的 alarmActionMsg(com.sconnect.server.common.data.alarm.Alarm,com.sconnect.server.common.data.id.RuleNodeId,java.lang.String) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/actors/ruleChain/DefaultScContext.java:[422,18] com.sconnect.rule.engine.api.ScContext 中的 transformMsg(com.sconnect.server.common.msg.ScMsg,java.lang.String,com.sconnect.server.common.data.id.EntityId,com.sconnect.server.common.msg.ScMsgMetaData,java.lang.String) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/actors/ruleChain/DefaultScContext.java:[408,18] com.sconnect.rule.engine.api.ScContext中的newMsg(java.lang.String,java.lang.String,com.sconnect.server.common.data.id.EntityId,com.sconnect.server.common.data.id.CustomerId,com.sconnect.server.common.msg.ScMsgMetaData,java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/actors/ruleChain/DefaultScContext.java:[411,17] com.sconnect.server.common.msg.ScMsg.ScMsgBuilder中的type(java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/actors/ruleChain/DefaultScContext.java:[424,17] com.sconnect.server.common.msg.ScMsg.ScMsgBuilder中的type(java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sms/DefaultSmsService.java:[119,62] com.sconnect.server.dao.settings.AdminSettingsService中的findAdminSettingsByKey(com.sconnect.server.common.data.id.TenantId,java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/versioncontrol/DefaultEntitiesVersionControlService.java:[453,82] 方法调用未经过检查: 将接口 com.sconnect.server.service.sync.ie.EntitiesExportImportService中的方法 importEntity应用到给定的类型
+  需要: com.sconnect.server.service.sync.versioncontrol.data.EntitiesImportCtx,com.sconnect.server.common.data.sync.ie.EntityExportData<E>
+  找到:    com.sconnect.server.service.sync.versioncontrol.data.EntitiesImportCtx,com.sconnect.server.common.data.sync.ie.EntityExportData
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/versioncontrol/DefaultEntitiesVersionControlService.java:[453,88] 未经检查的转换
+  需要: com.sconnect.server.common.data.sync.ie.EntityExportData<E>
+  找到:    com.sconnect.server.common.data.sync.ie.EntityExportData
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/versioncontrol/DefaultEntitiesVersionControlService.java:[473,86] 方法调用未经过检查: 将接口 com.sconnect.server.service.sync.ie.EntitiesExportImportService中的方法 importEntity应用到给定的类型
+  需要: com.sconnect.server.service.sync.versioncontrol.data.EntitiesImportCtx,com.sconnect.server.common.data.sync.ie.EntityExportData<E>
+  找到:    com.sconnect.server.service.sync.versioncontrol.data.EntitiesImportCtx,com.sconnect.server.common.data.sync.ie.EntityExportData
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/versioncontrol/DefaultEntitiesVersionControlService.java:[473,92] 未经检查的转换
+  需要: com.sconnect.server.common.data.sync.ie.EntityExportData<E>
+  找到:    com.sconnect.server.common.data.sync.ie.EntityExportData
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/versioncontrol/data/EntityTypeExportCtx.java:[40,37] org.apache.commons.lang3.ObjectUtils中的<T>defaultIfNull(T,T)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/security/system/DefaultSystemSecurityService.java:[253,61] com.sconnect.server.dao.settings.AdminSettingsService中的findAdminSettingsByKey(com.sconnect.server.common.data.id.TenantId,java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/security/system/DefaultSystemSecurityService.java:[378,50] org.apache.commons.lang3.StringUtils中的startsWithAny(java.lang.CharSequence,java.lang.CharSequence...)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/notification/DefaultNotificationCenter.java:[367,45] 对作为原始类型com.sconnect.server.service.notification.channels.NotificationChannel的成员的sendNotification(R,T,com.sconnect.server.service.notification.NotificationProcessingContext)的调用未经过检查
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/script/RuleNodeScExpressionScriptEngine.java:[175,17] com.sconnect.server.common.msg.ScMsg.ScMsgBuilder中的type(java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/CustomerController.java:[202,23] com.sconnect.server.controller.BaseController中的handleException(java.lang.Exception)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/integration/DefaultScCoreIntegrationApiService.java:[215,20] com.sconnect.server.gen.integration.ToCoreIntegrationMsg中的hasDeviceUplinkProto()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/integration/DefaultScCoreIntegrationApiService.java:[216,78] com.sconnect.server.gen.integration.ToCoreIntegrationMsg中的getDeviceUplinkProto()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/integration/DefaultScCoreIntegrationApiService.java:[217,27] com.sconnect.server.gen.integration.ToCoreIntegrationMsg中的hasAssetUplinkProto()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/integration/DefaultScCoreIntegrationApiService.java:[218,78] com.sconnect.server.gen.integration.ToCoreIntegrationMsg中的getAssetUplinkProto()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/integration/DefaultScCoreIntegrationApiService.java:[219,27] com.sconnect.server.gen.integration.ToCoreIntegrationMsg中的hasEntityViewDataProto()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/integration/DefaultScCoreIntegrationApiService.java:[220,78] com.sconnect.server.gen.integration.ToCoreIntegrationMsg中的getEntityViewDataProto()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/DeviceController.java:[198,31] com.sconnect.server.controller.BaseController中的handleException(java.lang.Exception)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/DeviceController.java:[614,74] com.sconnect.server.dao.device.DeviceService 中的 findDeviceTypesByTenantId(com.sconnect.server.common.data.id.TenantId) 已过时, 且标记为待删除
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/ie/importing/csv/AbstractBulkImportService.java:[107,124] 未经检查的转换
+  需要: E
+  找到:    capture#1, 共 ? extends com.sconnect.server.common.data.id.HasId
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/RuleChainController.java:[374,21] com.sconnect.server.common.msg.ScMsg.ScMsgBuilder中的type(java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/ie/exporting/DefaultExportableEntitiesService.java:[53,89] 未经检查的转换
+  需要: com.sconnect.server.dao.ExportableEntityDao<I,E>
+  找到:    com.sconnect.server.dao.Dao<E>
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/ie/exporting/DefaultExportableEntitiesService.java:[91,89] 未经检查的转换
+  需要: com.sconnect.server.dao.ExportableEntityDao<I,E>
+  找到:    com.sconnect.server.dao.Dao<E>
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/ie/exporting/DefaultExportableEntitiesService.java:[144,105] 未经检查的转换
+  需要: com.sconnect.server.dao.ExportableCustomerEntityDao<E,I>
+  找到:    com.sconnect.server.dao.Dao<E>
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/sync/ie/exporting/DefaultExportableEntitiesService.java:[171,48] 未经检查的转换
+  需要: com.sconnect.server.dao.ExportableEntityDao<I,E>
+  找到:    com.sconnect.server.dao.Dao<E>
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/AgentController.java:[293,31] com.sconnect.server.controller.BaseController中的handleException(java.lang.Exception)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/solutions/data/values/IncDecTelemetryGenerator.java:[24,62] 未经检查的转换
+  需要: T
+  找到:    com.sconnect.server.service.solutions.data.values.ValueStrategyDefinition
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/system/DefaultSystemInfoService.java:[149,59] com.sconnect.server.dao.settings.AdminSettingsService中的findAdminSettingsByKey(com.sconnect.server.common.data.id.TenantId,java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/system/DefaultSystemInfoService.java:[160,59] com.sconnect.server.dao.settings.AdminSettingsService中的findAdminSettingsByKey(com.sconnect.server.common.data.id.TenantId,java.lang.String)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/agent/compose/ComposeAgentAppCreator.java:[133,56] com.fasterxml.jackson.databind.JsonNode中的fields()已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/AdminController.java:[133,62] com.sconnect.server.dao.settings.AdminSettingsService中的findAdminSettingsByKey(com.sconnect.server.common.data.id.TenantId,java.lang.String)已过时
+[INFO] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/controller/AdminController.java: 某些输入文件还使用或覆盖了已过时的 API。
+[INFO] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/entitiy/alarm/DefaultScAlarmService.java: 某些输入文件额外使用或覆盖了标记为待删除的已过时 API。
+[INFO] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/main/java/com/sconnect/server/service/security/permission/CustomerUserPermissions.java: 某些输入文件还使用了未经检查或不安全的操作。
+[INFO] 
+[INFO] --- protobuf:0.6.1:test-compile (default) @ application ---
+[INFO] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/proto does not exist. Review the configuration or consider disabling the plugin.
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ application ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 45 resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ application ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 14 source files with javac [debug release 25] to target/test-classes
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/controller/BaseControllerExceptionMappingTest.java:[22,57] com.sconnect.server.controller.BaseController中的handleException(java.lang.Exception)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/controller/BaseControllerExceptionMappingTest.java:[28,65] com.sconnect.server.controller.BaseController中的handleException(java.lang.Exception)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[49,49] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[50,38] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[51,38] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[54,17] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[118,74] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[119,74] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[123,41] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[125,45] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[127,45] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[WARNING] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/service/simulation/SimulationHistoryServiceTest.java:[129,45] com.sconnect.server.common.data.id.TenantId中的TenantId(java.util.UUID)已过时
+[INFO] 12 warnings 
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/controller/SimulationMulticaseControllerTest.java:[282,44] 未报告的异常错误com.fasterxml.jackson.core.JsonProcessingException; 必须对其进行捕获或声明以便抛出
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15.030 s
+[INFO] Finished at: 2026-12-19T15:15:47+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:testCompile (default-testCompile) on project application: Compilation failure
+[ERROR] /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab/app/deliverable/core/src/application/src/test/java/com/sconnect/server/controller/SimulationMulticaseControllerTest.java:[282,44] 未报告的异常错误com.fasterxml.jackson.core.JsonProcessingException; 必须对其进行捕获或声明以便抛出
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

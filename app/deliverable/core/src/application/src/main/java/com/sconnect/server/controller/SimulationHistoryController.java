@@ -20,6 +20,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.time.Instant;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
@@ -30,12 +31,12 @@ public class SimulationHistoryController {
             "hasAuthority('SIMULATION_ENGINEER') and principal.id != null and principal.tenantId != null and !principal.tenantId.isNullUid()";
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
-    public record HistoryItem(UUID runId, String caseId, double loadFactor, String createdAt,
+    public record HistoryItem(UUID runId, String caseId, Double loadFactor, JsonNode loads, String createdAt,
                               SimulationRunStatus status, String errorCode) {
     }
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
-    public record HistoryDetail(UUID runId, String caseId, double loadFactor, String createdAt,
+    public record HistoryDetail(UUID runId, String caseId, Double loadFactor, JsonNode loads, String createdAt,
                                 SimulationRunStatus status, String errorCode, JsonNode result) {
     }
 
@@ -61,8 +62,15 @@ public class SimulationHistoryController {
         }
         PageData<SimulationHistoryRecord> records = historyService.findOwnedPage(
                 user.getTenantId(), user.getId(), page, pageSize);
-        List<HistoryItem> items = records.getData().stream().map(this::item).toList();
-        return ResponseEntity.ok(new HistoryPage(items, records.getTotalElements(), records.getTotalPages(), records.hasNext()));
+        try {
+            List<HistoryItem> items = new ArrayList<>(records.getData().size());
+            for (SimulationHistoryRecord record : records.getData()) {
+                items.add(item(record));
+            }
+            return ResponseEntity.ok(new HistoryPage(items, records.getTotalElements(), records.getTotalPages(), records.hasNext()));
+        } catch (JsonProcessingException e) {
+            return error(HttpStatus.INTERNAL_SERVER_ERROR, "HISTORY_RESULT_INVALID", "历史结果无效");
+        }
     }
 
     @GetMapping("/{runId}")
@@ -83,15 +91,17 @@ public class SimulationHistoryController {
         }
         try {
             JsonNode result = record.resultJson() == null ? null : mapper.readTree(record.resultJson());
-            return ResponseEntity.ok(new HistoryDetail(record.runId(), record.caseId(), record.loadFactor(),
+            JsonNode loads = record.loadsJson() == null ? null : mapper.readTree(record.loadsJson());
+            return ResponseEntity.ok(new HistoryDetail(record.runId(), record.caseId(), record.loadFactor(), loads,
                     time(record), record.status(), record.errorCode(), result));
         } catch (JsonProcessingException e) {
             return error(HttpStatus.INTERNAL_SERVER_ERROR, "HISTORY_RESULT_INVALID", "历史结果无效");
         }
     }
 
-    private HistoryItem item(SimulationHistoryRecord record) {
-        return new HistoryItem(record.runId(), record.caseId(), record.loadFactor(),
+    private HistoryItem item(SimulationHistoryRecord record) throws JsonProcessingException {
+        JsonNode loads = record.loadsJson() == null ? null : mapper.readTree(record.loadsJson());
+        return new HistoryItem(record.runId(), record.caseId(), record.loadFactor(), loads,
                 time(record), record.status(), record.errorCode());
     }
 

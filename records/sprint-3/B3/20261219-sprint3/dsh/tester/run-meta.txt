@@ -1,0 +1,8 @@
+command: GIT_CONFIG_COUNT=0 mvn -o -B -ntp -nsu -f app/deliverable/core/src/application/pom.xml -Dtest=SimulationMulticaseControllerTest,SimulationHistoryControllerTest,SimulationHistoryServiceTest,SimulationHistorySchemaTest,SimulationControllerTest,UnreadableRequestBodyHandlerTest -Dsurefire.failIfNoSpecifiedTests=false test
+cwd: /Users/chellyma/Documents/学习/大三学习/大三上/软件测试与质量保证/SE-Testing-Lab
+start: 2026-12-19T15:34:44+0800
+end: 2026-12-19T15:35:09+0800
+duration_seconds: 25
+exit_code: 0
+stdout_file: records/sprint-3/B3/20261219-sprint3/dsh/tester/module-tests.stdout.txt
+stderr_file: records/sprint-3/B3/20261219-sprint3/dsh/tester/module-tests.stderr.txt

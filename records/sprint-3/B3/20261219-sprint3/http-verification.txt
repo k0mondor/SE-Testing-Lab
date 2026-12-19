@@ -1,0 +1,160 @@
+PASS engineer_a1 real password login
+PASS engineer_a1 profile role
+PASS engineer_a2 real password login
+PASS engineer_a2 profile role
+PASS engineer_b1 real password login
+PASS engineer_b1 profile role
+PASS legacy history page
+PASS legacy list identity
+PASS legacy list omits inapplicable loads
+PASS legacy detail compatibility
+PASS legacy detail omits loads
+PASS two-bus factor regression
+PASS two-bus shape preserved
+PASS two-bus factor value
+PASS default public fields
+PASS default case and convergence
+PASS default no loadFactor
+PASS default returns submitted loads snapshot
+PASS default bus IDs
+PASS default line IDs
+PASS default independent radial reference: A=0.998394606302 pu, B=0.997592311923 pu, LINE-1=60.39833371%, LINE-2=30.21130827%
+PASS default detail stored result
+PASS default detail no loadFactor
+PASS B active raised public fields
+PASS B active raised case and convergence
+PASS B active raised no loadFactor
+PASS B active raised returns submitted loads snapshot
+PASS B active raised bus IDs
+PASS B active raised line IDs
+PASS B active raised independent radial reference: A=0.998141178157 pu, B=0.997087192485 pu, LINE-1=74.40536712%, LINE-2=44.28780619%
+PASS B active raised detail stored result
+PASS B active raised detail no loadFactor
+PASS B reactive changed public fields
+PASS B reactive changed case and convergence
+PASS B reactive changed no loadFactor
+PASS B reactive changed returns submitted loads snapshot
+PASS B reactive changed bus IDs
+PASS B reactive changed line IDs
+PASS B reactive changed independent radial reference: A=0.998193884313 pu, B=0.997190783835 pu, LINE-1=62.32542308%, LINE-2=32.36578370%
+PASS B reactive changed detail stored result
+PASS B reactive changed detail no loadFactor
+PASS B active and reactive public fields
+PASS B active and reactive case and convergence
+PASS B active and reactive no loadFactor
+PASS B active and reactive returns submitted loads snapshot
+PASS B active and reactive bus IDs
+PASS B active and reactive line IDs
+PASS B active and reactive independent radial reference: A=0.997940402686 pu, B=0.996685457652 pu, LINE-1=75.98704958%, LINE-2=45.79533704%
+PASS B active and reactive detail stored result
+PASS B active and reactive detail no loadFactor
+PASS zero loads public fields
+PASS zero loads case and convergence
+PASS zero loads no loadFactor
+PASS zero loads returns submitted loads snapshot
+PASS zero loads bus IDs
+PASS zero loads line IDs
+PASS zero loads independent radial reference: A=1.000000000000 pu, B=1.000000000000 pu, LINE-1=0.00000000%, LINE-2=0.00000000%
+PASS zero loads detail stored result
+PASS zero loads detail no loadFactor
+PASS reversed order and upper bounds public fields
+PASS reversed order and upper bounds case and convergence
+PASS reversed order and upper bounds no loadFactor
+PASS reversed order and upper bounds returns submitted loads snapshot
+PASS reversed order and upper bounds bus IDs
+PASS reversed order and upper bounds line IDs
+PASS reversed order and upper bounds independent radial reference: A=0.998390476879 pu, B=0.996783857763 pu, LINE-1=60.47162307%, LINE-2=60.47162307%
+PASS reversed order and upper bounds detail stored result
+PASS reversed order and upper bounds detail no loadFactor
+PASS all three-bus values within tolerance: max voltage error=2.22e-16 pu, max loading error=4.65e-12 percentage points
+PASS owner count before rejected requests
+PASS reject missing loads HTTP status
+PASS reject missing loads error code
+PASS reject missing loads safe message
+PASS reject mixed factor and loads HTTP status
+PASS reject mixed factor and loads error code
+PASS reject mixed factor and loads safe message
+PASS reject two-bus mixed loads HTTP status
+PASS reject two-bus mixed loads error code
+PASS reject two-bus mixed loads safe message
+PASS reject duplicate bus HTTP status
+PASS reject duplicate bus error code
+PASS reject duplicate bus safe message
+PASS reject P above maximum HTTP status
+PASS reject P above maximum error code
+PASS reject P above maximum safe message
+PASS reject Q above maximum HTTP status
+PASS reject Q above maximum error code
+PASS reject Q above maximum safe message
+PASS reject boolean P HTTP status
+PASS reject boolean P error code
+PASS reject boolean P safe message
+PASS reject forged owner HTTP status
+PASS reject forged owner error code
+PASS reject forged owner safe message
+PASS reject unknown model with loads HTTP status
+PASS reject unknown model with loads error code
+PASS reject unknown model with loads safe message
+PASS preserve G0 unknown case HTTP status
+PASS preserve G0 unknown case error code
+PASS preserve G0 unknown case safe message
+PASS reject duplicate load key HTTP status
+PASS reject duplicate load key error code
+PASS reject duplicate load key safe message
+PASS rejected requests leave history unchanged
+PASS tenant B three-bus run
+PASS same-tenant engineer A2 sees no A1 data
+PASS tenant B sees only own record
+PASS tenant B list shows model and snapshot
+PASS tenant B list omits factor/result
+PASS A2 cannot read A1 detail HTTP status
+PASS A2 cannot read A1 detail error code
+PASS A2 cannot read A1 detail safe message
+PASS B1 cannot read A1 detail HTTP status
+PASS B1 cannot read A1 detail error code
+PASS B1 cannot read A1 detail safe message
+PASS A1 cannot read B1 detail HTTP status
+PASS A1 cannot read B1 detail error code
+PASS A1 cannot read B1 detail safe message
+PASS forged owner query ignored
+PASS real stopped solver maps to 503 HTTP status
+PASS real stopped solver maps to 503 error code
+PASS real stopped solver maps to 503 safe message
+PASS restored solver three-bus retry
+PASS recovery snapshot
+PASS failure and recovery both retained
+PASS failed list summary
+PASS failed list no loadFactor/result
+PASS failed list snapshot
+PASS failed detail status and code
+PASS failed detail no result/loadFactor
+PASS failed detail retains snapshot
+PASS paging size=1 page=0
+PASS paging size=1 page=1
+PASS paging size=1 page=2
+PASS paging size=1 page=3
+PASS paging size=1 page=4
+PASS paging size=1 page=5
+PASS paging size=1 page=6
+PASS paging size=1 page=7
+PASS paging size=1 page=8
+PASS paging size=1 page=9
+PASS paging size=1 page=10
+PASS paging size=1 order stable
+PASS paging size=2 page=0
+PASS paging size=2 page=1
+PASS paging size=2 page=2
+PASS paging size=2 page=3
+PASS paging size=2 page=4
+PASS paging size=2 page=5
+PASS paging size=2 order stable
+PASS paging size=3 page=0
+PASS paging size=3 page=1
+PASS paging size=3 page=2
+PASS paging size=3 page=3
+PASS paging size=3 page=4
+PASS paging size=3 order stable
+PASS paging size=100 page=0
+PASS paging size=100 page=1
+PASS paging size=100 order stable
+PASS Sprint 3 real HTTP verification complete: 183 checks

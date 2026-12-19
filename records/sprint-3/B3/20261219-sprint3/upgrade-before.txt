@@ -1,0 +1,8 @@
+schema_version=4004002000
+history_columns=run_id,tenant_id,user_id,case_id,load_factor,created_at,status,result_json,error_code
+history_rows_before=0
+updated_rows=1
+updated_rows=1
+rows_after_fixture=2
+10000000-0000-0000-0000-000000000001|two-bus-20kv-v1|1.25|SUCCESS|NULL|265
+null

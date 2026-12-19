@@ -1,0 +1,57 @@
+{
+  "taskId": "B3-DSH-20261219",
+  "sessions": [
+    {
+      "role": "requirements",
+      "agentPreset": "requirements-analyst",
+      "sessionId": "32f7d347-711e-4be2-922b-c44683023d6c",
+      "parentSession": "session-2505f366-057f-479d-9c86-e4bfb7a6e9a3",
+      "label": "R11/R12需求与证据核对",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "requirements.md",
+      "sourceSha256": "15be23fa7e912d772a0e537ba22752ae44d4d02b3788689e99ab7f3a983b7576",
+      "visibleEventCount": 82
+    },
+    {
+      "role": "tester",
+      "agentPreset": "test-engineer",
+      "sessionId": "56f7e26c-f766-4e35-9e5f-f729fef8452c",
+      "parentSession": "session-2505f366-057f-479d-9c86-e4bfb7a6e9a3",
+      "label": "独立复跑六类模块测试",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "tester.md",
+      "sourceSha256": "daedd4f0a9e6c8ffc139f2ef87861ed160c069355686c610a3a3db40b0d9f792",
+      "visibleEventCount": 62
+    },
+    {
+      "role": "developer",
+      "agentPreset": "developer",
+      "sessionId": "972b9099-1100-4a45-bcb3-cfe5cc38b528",
+      "parentSession": "session-2505f366-057f-479d-9c86-e4bfb7a6e9a3",
+      "label": "后端实现与迁移独立审查",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "developer.md",
+      "sourceSha256": "c4750af42c4f51cad29f98d5366488306c7bd22d5c200d332e53c6de3c6eb249",
+      "visibleEventCount": 203
+    },
+    {
+      "role": "project-manager",
+      "agentPreset": "project-manager",
+      "sessionId": "session-2505f366-057f-479d-9c86-e4bfb7a6e9a3",
+      "parentSession": null,
+      "label": null,
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": null,
+      "export": "project-manager.md",
+      "sourceSha256": "c98e886de8892cb397738c6c2a61a1daa93291781e40333ee1d43192950379c3",
+      "visibleEventCount": 73
+    }
+  ]
+}

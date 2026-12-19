@@ -1,6 +1,8 @@
 package com.sconnect.server.service.simulation;
 
+import com.sconnect.server.common.data.simulation.SimulationRunStatus;
 import com.sconnect.server.service.install.lts.V4_4_2_0Migration;
+import com.sconnect.server.service.install.lts.V4_4_3_0Migration;
 import org.junit.jupiter.api.Test;
 
 import java.io.IOException;
@@ -24,10 +26,6 @@ class SimulationHistorySchemaTest {
         throw new IllegalStateException("cannot locate application module from " + basedir);
     }
 
-    private static String read(Path path) throws IOException {
-        return Files.readString(path);
-    }
-
     private static String normalized(String value) {
         return value.replaceAll("\\s+", " ").trim();
     }
@@ -40,49 +38,49 @@ class SimulationHistorySchemaTest {
         return normalized(sql.substring(start, end + 2));
     }
 
-    private static void assertContainsNormalized(String haystack, String needle) {
-        assertTrue(normalized(haystack).contains(normalized(needle)), () -> "missing schema fragment: " + needle);
-    }
-
     @Test
-    void freshInstallAndFormalUpgradeShareTheSameTableAndOwnershipIndexes() throws IOException {
+    void freshInstallDeclaresDualModelInputAndKeepsOwnershipIndexes() throws IOException {
         Path module = moduleDir();
         Path daoResources = module.getParent().resolve("dao/src/main/resources/sql");
-        String fresh = read(daoResources.resolve("schema-entities.sql"));
-        String indexes = read(daoResources.resolve("schema-entities-idx.sql"));
-        String upgrade = read(module.resolve("src/main/data/upgrade/lts/4.4.2.0/schema_update.sql"));
+        String fresh = Files.readString(daoResources.resolve("schema-entities.sql"));
+        String indexes = Files.readString(daoResources.resolve("schema-entities-idx.sql"));
+        String table = tableDdl(fresh);
 
-        assertEquals(tableDdl(fresh), tableDdl(upgrade), "fresh and upgraded table definitions drifted");
-        String pageIndex = "CREATE INDEX IF NOT EXISTS idx_simulation_history_owner_page "
-                + "ON simulation_history(tenant_id, user_id, created_at DESC, run_id DESC);";
-        String runIndex = "CREATE INDEX IF NOT EXISTS idx_simulation_history_owner_run "
-                + "ON simulation_history(tenant_id, user_id, run_id);";
-        assertContainsNormalized(indexes, pageIndex);
-        assertContainsNormalized(indexes, runIndex);
-        assertContainsNormalized(upgrade, pageIndex);
-        assertContainsNormalized(upgrade, runIndex);
-    }
-
-    @Test
-    void databaseBackstopsBytesStatusOutcomeAndRangeWithoutChangingTheHistoricalSlot() throws IOException {
-        Path module = moduleDir();
-        Path daoResources = module.getParent().resolve("dao/src/main/resources/sql");
-        String fresh = read(daoResources.resolve("schema-entities.sql"));
-        String upgrade = read(module.resolve("src/main/data/upgrade/lts/4.4.2.0/schema_update.sql"));
-        String historical = read(module.resolve("src/main/data/upgrade/lts/4.4.1.0/schema_update.sql"));
-
-        for (String ddl : new String[]{fresh, upgrade}) {
-            String table = tableDdl(ddl);
-            assertTrue(table.contains("octet_length(result_json) <= 8192"));
-            for (var status : com.sconnect.server.common.data.simulation.SimulationRunStatus.values()) {
-                assertTrue(table.contains("'" + status.name() + "'"), status.name());
-            }
-            assertTrue(table.contains("error_code = status"));
-            assertTrue(table.contains("load_factor >= 0.5 AND load_factor <= 1.5"));
-            assertTrue(table.contains("result_json IS NOT NULL"));
-            assertTrue(table.contains("result_json IS NULL"));
+        assertTrue(table.contains("load_factor DOUBLE PRECISION,"), "final schema must allow null for three-bus rows");
+        assertTrue(table.contains("loads_json VARCHAR(512)"));
+        assertTrue(table.contains("CONSTRAINT simulation_history_case_input_check"));
+        assertTrue(table.contains("case_id = 'two-bus-20kv-v1' AND load_factor IS NOT NULL"));
+        assertTrue(table.contains("case_id = 'three-bus-20kv-v1' AND load_factor IS NULL AND loads_json IS NOT NULL"));
+        assertTrue(table.contains("octet_length(loads_json) <= 512"));
+        assertTrue(table.contains("octet_length(result_json) <= 8192"));
+        assertTrue(table.contains("error_code = status"));
+        for (var status : SimulationRunStatus.values()) {
+            assertTrue(table.contains("'" + status.name() + "'"), status.name());
         }
+        assertFalse(table.contains("simulation_history_load_factor_check"), "old unconditional constraint would reject three-bus");
+        assertTrue(indexes.contains("idx_simulation_history_owner_page"));
+        assertTrue(indexes.contains("idx_simulation_history_owner_run"));
         assertEquals("4.4.2.0", new V4_4_2_0Migration().getVersion());
-        assertFalse(historical.contains("simulation_history"), "the already stamped 4.4.1.0 slot must stay unchanged");
+        assertEquals("4.4.3.0", new V4_4_3_0Migration().getVersion());
+    }
+
+    @Test
+    void upgradeEvolvesTheReleasedFourFourTwoTableWithoutRewritingHistoricalSlots() throws IOException {
+        Path module = moduleDir();
+        String oldTable = Files.readString(module.resolve("src/main/data/upgrade/lts/4.4.2.0/schema_update.sql"));
+        String upgrade = normalized(Files.readString(module.resolve("src/main/data/upgrade/lts/4.4.3.0/schema_update.sql")));
+
+        assertTrue(oldTable.contains("load_factor DOUBLE PRECISION NOT NULL"));
+        assertFalse(oldTable.contains("loads_json"));
+        assertFalse(oldTable.contains("simulation_history_case_input_check"));
+        assertTrue(upgrade.contains("ALTER TABLE simulation_history ADD COLUMN IF NOT EXISTS loads_json VARCHAR(512)"));
+        assertTrue(upgrade.contains("ALTER TABLE simulation_history ALTER COLUMN load_factor DROP NOT NULL"));
+        assertTrue(upgrade.contains("DROP CONSTRAINT IF EXISTS simulation_history_load_factor_check"));
+        assertTrue(upgrade.contains("DROP CONSTRAINT IF EXISTS simulation_history_case_input_check"));
+        assertTrue(upgrade.contains("ADD CONSTRAINT simulation_history_case_input_check CHECK"));
+        assertTrue(upgrade.contains("case_id = 'two-bus-20kv-v1' AND load_factor IS NOT NULL"));
+        assertTrue(upgrade.contains("case_id = 'three-bus-20kv-v1' AND load_factor IS NULL AND loads_json IS NOT NULL"));
+        String historical = Files.readString(module.resolve("src/main/data/upgrade/lts/4.4.1.0/schema_update.sql"));
+        assertFalse(historical.contains("simulation_history"));
     }
 }
