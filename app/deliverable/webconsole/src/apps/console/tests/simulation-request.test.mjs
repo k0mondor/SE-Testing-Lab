@@ -265,3 +265,63 @@ test('maps authentication and detail visibility errors without exposing server m
     assert.deepEqual(await getSimulationHistoryDetail(historyItem.runId, signal), { error });
   }
 });
+
+const threeItem = {
+  caseId: 'three-bus-20kv-v1',
+  createdAt: historyItem.createdAt,
+  loads: [
+    { busId: 'BUS-A', pMw: 0, qMvar: 0.6 },
+    { busId: 'BUS-B', pMw: 2, qMvar: 0 },
+  ],
+  runId: '37e29265-b32d-4039-9004-a95953190398',
+  status: 'SUCCESS',
+};
+
+test('reads both models on one history page and rejects malformed snapshots', async (t) => {
+  const page = { data: [historyItem, threeItem], hasNext: false, totalElements: 2, totalPages: 1 };
+  const signal = new AbortController().signal;
+  t.mock.method(requestClient, 'request', async () => ({ data: page, status: 200 }));
+  assert.deepEqual(await listSimulationHistory(0, 20, signal), page);
+  const [a, b] = threeItem.loads;
+  for (const invalid of [
+    { ...historyItem, loads: [a, b] },
+    { ...threeItem, loadFactor: 1 },
+    { ...threeItem, caseId: 'unknown' },
+    { ...threeItem, loads: [a, a] },
+    { ...threeItem, loads: [a, { ...b, pMw: 2.01 }] },
+    { ...threeItem, loads: [a, { ...b, qMvar: -1 }] },
+    { ...threeItem, loads: [a, { ...b, pMw: '1' }] },
+  ]) {
+    page.data[1] = invalid;
+    assert.deepEqual(await listSimulationHistory(0, 20, signal), { error: 'failed' });
+  }
+});
+
+test('checks three-bus details by ID and preserves safe failures', async (t) => {
+  const result = {
+    caseId: threeItem.caseId,
+    runId: threeItem.runId,
+    converged: true,
+    loads: [...threeItem.loads].reverse(),
+    buses: ['BUS-A', 'BUS-B', 'BUS-SLACK'].map((id) => ({ id, voltagePu: 1 })),
+    lines: ['LINE-2', 'LINE-1'].map((id) => ({ id, loadingPercent: 20 })),
+  };
+  let data = { ...threeItem, result };
+  const read = () => getSimulationHistoryDetail(threeItem.runId, new AbortController().signal);
+  t.mock.method(requestClient, 'request', async () => ({ data, status: 200 }));
+  assert.deepEqual(await read(), data);
+  for (const change of [
+    { lines: result.lines.slice(1) },
+    { buses: result.buses.slice(1) },
+    { loads: threeItem.loads.map((load) => ({ ...load, pMw: 1 })) },
+    { runId: historyItem.runId },
+    { loadFactor: 1 },
+  ]) {
+    data = { ...threeItem, result: { ...result, ...change } };
+    assert.deepEqual(await read(), { error: 'failed' });
+  }
+  data = { ...threeItem, status: 'SIMULATION_TIMEOUT', errorCode: 'SIMULATION_TIMEOUT' };
+  assert.deepEqual(await read(), data);
+  data = { ...data, result };
+  assert.deepEqual(await read(), { error: 'failed' });
+});

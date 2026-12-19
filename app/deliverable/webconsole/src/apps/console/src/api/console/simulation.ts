@@ -5,6 +5,7 @@ import type {
   SimulationHistoryItem,
   SimulationHistoryPage,
   SimulationHistoryResponse,
+  SimulationLoad,
   SimulationRun,
   SimulationRunError,
 } from '#/types/simulation';
@@ -15,6 +16,7 @@ import {
   FIXED_CASE_ID,
   isValidLoadFactor,
   SIMULATION_HISTORY_FAILURES,
+  THREE_BUS_CASE_ID,
 } from '#/types/simulation';
 
 const requestTimeout = 10_000;
@@ -66,13 +68,37 @@ function isFixedCaseResult(value: unknown): value is ConvergedSimulationResult {
   );
 }
 
+function isLoadSnapshot(value: unknown): value is SimulationLoad[] {
+  return (
+    Array.isArray(value) &&
+    value.length === 2 &&
+    ['BUS-A', 'BUS-B'].every((id) =>
+      value.some(
+        (load) =>
+          isRecord(load) &&
+          Object.keys(load).length === 3 &&
+          load.busId === id &&
+          typeof load.pMw === 'number' &&
+          load.pMw >= 0 &&
+          load.pMw <= 2 &&
+          typeof load.qMvar === 'number' &&
+          load.qMvar >= 0 &&
+          load.qMvar <= 0.6,
+      ),
+    )
+  );
+}
+
 function isHistoryItem(value: unknown): value is SimulationHistoryItem {
   return (
     isRecord(value) &&
     typeof value.runId === 'string' &&
     runIdPattern.test(value.runId) &&
-    value.caseId === FIXED_CASE_ID &&
-    isValidLoadFactor(value.loadFactor) &&
+    (value.caseId === FIXED_CASE_ID
+      ? !('loads' in value) && isValidLoadFactor(value.loadFactor)
+      : value.caseId === THREE_BUS_CASE_ID &&
+        !('loadFactor' in value) &&
+        isLoadSnapshot(value.loads)) &&
     typeof value.createdAt === 'string' &&
     value.createdAt.endsWith('Z') &&
     Number.isFinite(Date.parse(value.createdAt)) &&
@@ -108,11 +134,33 @@ function isHistoryPage(
 function isHistoryDetail(value: unknown): value is SimulationHistoryDetail {
   const result = isRecord(value) ? value.result : undefined;
   if (!isHistoryItem(value)) return false;
-  return value.status === 'SUCCESS'
-    ? isFixedCaseResult(result) &&
-        result.runId.toLowerCase() === value.runId.toLowerCase() &&
-        result.loadFactor === value.loadFactor
-    : result === undefined;
+  if (value.status !== 'SUCCESS') return result === undefined;
+  if (
+    !isRecord(result) ||
+    typeof result.runId !== 'string' ||
+    result.runId.toLowerCase() !== value.runId.toLowerCase()
+  ) {
+    return false;
+  }
+  if (value.caseId === FIXED_CASE_ID) {
+    return (
+      isFixedCaseResult(result) &&
+      !('loads' in result) &&
+      result.loadFactor === value.loadFactor
+    );
+  }
+  const loads = result.loads;
+  return (
+    result.caseId === THREE_BUS_CASE_ID &&
+    result.converged === true &&
+    !('loadFactor' in result) &&
+    isLoadSnapshot(loads) &&
+    value.loads.every(({ busId, pMw, qMvar }) =>
+      loads.some((row) => row.busId === busId && row.pMw === pMw && row.qMvar === qMvar),
+    ) &&
+    hasExpectedRows(result.buses, ['BUS-SLACK', 'BUS-A', 'BUS-B'], 'voltagePu') &&
+    hasExpectedRows(result.lines, ['LINE-1', 'LINE-2'], 'loadingPercent')
+  );
 }
 
 const historyErrorByStatus: Partial<Record<number, SimulationHistoryError>> = {

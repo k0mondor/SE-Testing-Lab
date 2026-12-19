@@ -1,4 +1,5 @@
 export const FIXED_CASE_ID = 'two-bus-20kv-v1';
+export const THREE_BUS_CASE_ID = 'three-bus-20kv-v1';
 export const FIXED_CASE_PATH = '/simulation/fixed-case';
 export const DEFAULT_LOAD_FACTOR = 1;
 
@@ -47,10 +48,18 @@ export const SIMULATION_HISTORY_FAILURES = [
 
 type HistoryFailure = (typeof SIMULATION_HISTORY_FAILURES)[number];
 
-export type SimulationHistoryItem = {
-  caseId: typeof FIXED_CASE_ID;
+export interface SimulationLoad {
+  busId: 'BUS-A' | 'BUS-B';
+  pMw: number;
+  qMvar: number;
+}
+
+type HistoryInput =
+  | { caseId: typeof FIXED_CASE_ID; loadFactor: number; loads?: never }
+  | { caseId: typeof THREE_BUS_CASE_ID; loadFactor?: never; loads: SimulationLoad[] };
+
+export type SimulationHistoryItem = HistoryInput & {
   createdAt: string;
-  loadFactor: number;
   runId: string;
 } & (
   | { errorCode?: never; status: 'SUCCESS' }
@@ -58,7 +67,7 @@ export type SimulationHistoryItem = {
 );
 
 export type SimulationHistoryDetail = SimulationHistoryItem & (
-  | { result: ConvergedSimulationResult; status: 'SUCCESS' }
+  | { result: ConvergedSimulationResult & HistoryInput; status: 'SUCCESS' }
   | { result?: never; status: HistoryFailure }
 );
 
