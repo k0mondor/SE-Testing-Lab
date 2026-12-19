@@ -16,5 +16,5 @@
 |目标软件与架构|[版本源码](https://github.com/k0mondor/SE-Testing-Lab/tree/4.4.2)、[部署](../../deploy/README.md)、[架构](../architecture.md)|继续保留各版可运行环境和升级说明|
 |运行记录、Scrum 与测试驱动|[分工](../team-plan/01-overall-plan.md)、[第一轮记录](../../records/sprint-1/)、[DSH 规范](../dsh-practice.md)|各轮关联需求、失败、修复和复测记录，标明缺口|
 |原版、新功能和最终回归|[BASE](../../tests/baseline/cases.md)、[SIM](../../tests/e2e/cases.md)、[FINAL](../../tests/final/manifest.json)|逐版补用例、执行状态和覆盖缺口|
-|高可用性、性能与安全|[非功能计划](../../tests/nonfunctional-plan.md)、本次停服恢复与权限验证|补负载、环境、阈值和实测，不将单容器恢复当作高可用切换|
+|高可用性、性能与安全|[非功能计划](../../tests/nonfunctional-plan.md)、本次停服恢复与权限验证|分别记录单容器恢复和副本切换，补充负载、阈值与实测结果|
 |汇报 PPT|本轮分工、度量与缺陷案例见分册|最终统一制作，包含各成员贡献与跨版本比较|
