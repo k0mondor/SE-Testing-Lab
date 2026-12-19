@@ -1,0 +1,14 @@
+28380 200 READY
+tenant_admin TENANT_ADMIN
+other_tenant_admin TENANT_ADMIN
+GET user 200
+GET user 200
+POST device 200
+GET device 200
+GET device 404
+POST plugins 200
+GET plugins 200
+GET plugins 404
+PASS device, telemetry 42, cross-tenant isolation
+DELETE device 200
+POST auth 200

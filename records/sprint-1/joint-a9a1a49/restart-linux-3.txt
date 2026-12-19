@@ -1,0 +1,15 @@
+core => READY (attempt=46 elapsed_ms=47664)
+console pending (attempt=6 elapsed_ms=7046 reason=stability check 1/3)
+console pending (attempt=7 elapsed_ms=11202 reason=stability check 2/3)
+console => READY (attempt=8 elapsed_ms=14229)
+28280 200 READY
+28100 200 READY
+engineer SIMULATION_ENGINEER
+tenant_admin TENANT_ADMIN
+403 0.515 None None None None
+200 0.313 None cc9b19e4-e79b-478a-b754-3d11dfce091b [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+200 0.218 None 16ddc3d3-2dae-4af7-a89f-7efe4d33a9ce [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS engineer menu, two HTTP 200 runs, display precision and cleared first run
+runId cad6e5b7-de8e-4a82-bf12-dd042276d316 589f7ce6-ef1c-40b8-95e1-2d89f0ebdc34
+PASS engineer B no stale result, new run 95d04c06-8c0d-4ff5-90a7-e02829384f94
+PASS same browser: switched to tenant admin, route denied and prior result absent

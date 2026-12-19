@@ -1,0 +1,14 @@
+28280 200 READY
+engineer SIMULATION_ENGINEER
+tenant_admin TENANT_ADMIN
+403 0.015 None None None None
+200 0.297 None ad8b96fd-842f-4185-becb-8404e077818c [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+200 0.188 None ef62e6d7-03be-484f-86ad-dd2113b6311a [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+rc442-simulation-1
+tenant_admin TENANT_ADMIN
+start_ms 1797615801127
+504 2.094 SIMULATION_TIMEOUT None None None
+start_ms 1797615803214
+504 2.031 SIMULATION_TIMEOUT None None None
+rc442-simulation-1
+200 0.219 None 9a27a220-7fae-4b07-a09d-423a6e93f2ae [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]

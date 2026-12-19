@@ -1,0 +1,7 @@
+28280 200 READY
+28100 200 READY
+engineer SIMULATION_ENGINEER
+tenant_admin TENANT_ADMIN
+403 0.047 None None None None
+200 0.156 None 459eeaf3-2b59-49dd-93fa-b87e7e6bb41d [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+200 0.172 None 81aa7a7e-9706-48af-bcd8-0daddde2ab51 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]

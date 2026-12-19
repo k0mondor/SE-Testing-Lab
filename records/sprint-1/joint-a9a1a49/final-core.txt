@@ -1,0 +1,15 @@
+28280 200 READY
+engineer SIMULATION_ENGINEER
+tenant_admin TENANT_ADMIN
+other_tenant_admin TENANT_ADMIN
+tenant_admin user/users 3
+tenant_admin tenant/devices 0
+other_tenant_admin user/users 2
+other_tenant_admin tenant/devices 0
+before [3, 2]
+malformed 400 safe True
+engineer denied 403
+after rejects [3, 2]
+normal 200
+after create [4, 2]
+after cleanup [3, 2]
