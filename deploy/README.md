@@ -82,7 +82,7 @@ pwsh -File deploy/environment.ps1 check
 
 Compose 在 console 中显式设置 `VITE_GLOB_API_URL=/api`。浏览器向同源的 `/api` 请求，Vite 再转发至 `http://core:28280`。从旧版本升级请运行下方的 `up`，以应用新容器配置。只重启旧容器不会更新环境变量。若登录跳到初始化页，请先在浏览器网络面板检查实际请求路径和 Content-Type。无前缀的 `/noauth/setup/state` 即使返回 200，也可能只是 HTML。
 
-`up` 先启动 core，确认状态后才启动 console，并等待代理返回相同状态。`check` 仅查询，分别打印每个入口的尝试次数、阶段耗时和最后状态。两者均接受 `-ReadyTimeoutSec`，每阶段默认最多等待 120 秒，允许 1 至 900 秒。每次 HTTP 请求最多 6 秒，失败后约 1 秒再试。两个阶段分别计时，不包含 Docker 命令执行时间。超时以非零状态退出，不会自动初始化或删除数据。该检查覆盖 API 就绪状态，登录、求解与页面仍须另验。
+`up` 先启动 core，确认状态后才启动 console，并等待代理返回相同状态。`check` 仅查询，分别打印每个入口的尝试次数、阶段耗时和最后状态。两者均接受 `-ReadyTimeoutSec`，每阶段默认最多等待 300 秒，允许 1 至 900 秒。每次 HTTP 请求最多 6 秒，失败后约 1 秒再试。up 在控制台阶段先请求 /src/main.ts 触发 Vite 编译，再要求代理连续三次与 Core 一致，成功采样间隔约 3 秒，失败则重新预热计数。check 保持单次成功即可。两个阶段分别计时，不包含 Docker 命令执行时间。超时以非零状态退出，不会自动初始化或删除数据。该检查覆盖 API 就绪状态，登录、求解与页面仍须另验。
 
 ### 保留数据卷的恢复步骤
 
@@ -211,3 +211,17 @@ python -B -m unittest discover -s deploy/tests -v
 ```
 
 CI自动执行配置生成器测试和Shell语法检查，不下载镜像、不执行全平台部署；绿色CI不代表冷启动复现或产品测试全部通过。
+
+## 4.4.2 验收环境（Windows Docker Desktop）
+
+保卷启动时，Windows 绑定目录中的 Vite 模块加载可能阻塞代理。验收使用 Linux 卷。先按上文完成依赖安装和后端准备，再从仓库根目录在同一个 PowerShell 7 会话中执行以下命令。
+
+```powershell
+./deploy/prepare-console.ps1
+./deploy/environment.ps1 up -ReadyTimeoutSec 300
+./deploy/environment.ps1 check
+```
+
+脚本将 HEAD 的控制台源码导入新卷，复用当前 Compose 项目的 node_modules 并重建内部工具。保持 Compose 项目名一致。脚本会设置并打印 SC_CONSOLE_VOLUME。新会话使用已有卷时，先设置同名环境变量再执行 up。控制台工作目录为 /console。修改前端源码后需先提交、更新依赖并重建快照。回到开发模式时在当前会话执行 `Remove-Item Env:SC_CONSOLE_VOLUME -ErrorAction SilentlyContinue` 再执行 up。以上流程不清除数据库。
+
+单次探测仍限 6 秒，仿真业务超时不变。若总等待超时，检查 Core 与代理各自日志、依赖是否齐全及卷名，不要重新初始化。启动后须实际登录、连续求解并验证换号清表。

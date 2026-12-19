@@ -42,6 +42,12 @@ class StartupTests(unittest.TestCase):
 
             def do_GET(self):
                 calls.append((name, self.path))
+                if self.path == "/src/main.ts":
+                    self.send_response(200)
+                    self.send_header("Content-Type", "text/javascript")
+                    self.end_headers()
+                    self.wfile.write(b"export {};")
+                    return
                 reply = replies.pop(0) if len(replies) > 1 else replies[0]
                 if reply == "stall":
                     case.stall_started = time.monotonic()
@@ -79,16 +85,27 @@ class StartupTests(unittest.TestCase):
                                     encoding="utf-8", errors="replace", capture_output=True, timeout=30)
         log = result.stdout + result.stderr
         self.assertNotIn("private-marker", log)
-        self.assertTrue(all(path == PATH for _, path in self.calls), log)
+        self.assertTrue(all(path == PATH or (action == "up" and server == "console" and path == "/src/main.ts") for server, path in self.calls), log)
         return result.returncode, log
 
     def test_up_starts_console_only_after_core(self):
         code, log = self.exercise("up", ["busy", READY], [READY])
         self.assertEqual(code, 0, log)
-        self.assertEqual([name for name, _ in self.calls], ["core", "core", "console"])
+        self.assertEqual([name for name, _ in self.calls], ["core", "core"] + ["console"] * 4)
         self.assertLess(log.index("up -d core"), log.index("core => READY"))
         self.assertLess(log.index("core => READY"), log.index("up -d --no-deps console"))
         self.assertIn("console => READY", log)
+
+    def test_up_resets_stability_after_proxy_failure(self):
+        code, log = self.exercise("up", [READY], [READY, "busy", READY])
+        self.assertEqual(code, 0, log)
+        self.assertEqual(self.calls.count(("console", "/src/main.ts")), 2)
+        self.assertEqual(self.calls.count(("console", PATH)), 5)
+
+    def test_up_one_success_does_not_override_deadline(self):
+        code, log = self.exercise("up", [READY], [READY], 2)
+        self.assertNotEqual(code, 0, log)
+        self.assertNotIn("console => READY", log)
 
     def test_initial_setup_is_reachable(self):
         code, log = self.exercise("check", [FIRST], [FIRST])

@@ -1,0 +1,9 @@
+services:
+  console:
+    working_dir: /console
+    volumes:
+      - console-snapshot:/console
+volumes:
+  console-snapshot:
+    external: true
+    name: ${SC_CONSOLE_VOLUME:?Set SC_CONSOLE_VOLUME to the prepared console volume}
