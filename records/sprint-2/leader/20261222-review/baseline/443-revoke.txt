@@ -1,0 +1,4 @@
+443 assigned False
+200 None None
+200 0 None
+200 None [{'ts': 1797926182094, 'value': '43'}]

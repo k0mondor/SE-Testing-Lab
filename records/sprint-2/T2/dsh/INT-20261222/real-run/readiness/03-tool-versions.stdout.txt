@@ -1,0 +1,16 @@
+java: /usr/bin/java
+mvn: MISSING
+python: /Users/xiewanzhi/.platformio/penv/bin/python
+python3: /Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+node: /Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/agent-team/.runtime/node_modules/node/bin/node
+npm: /usr/local/bin/npm
+docker: /usr/local/bin/docker
+curl: /usr/bin/curl
+lsof: /usr/sbin/lsof
+The operation couldn’t be completed. Unable to locate a Java Runtime.
+Please visit http://www.java.com for information on installing Java.
+
+sh: mvn: command not found
+Python 3.14.6
+v24.23.0
+Docker version 29.8.0, build 88096ef

@@ -1,0 +1,13 @@
+test_blocked_is_insufficient (test_x_entry_gate.EntryGateTest.test_blocked_is_insufficient) ... ok
+test_key_assertion_fail_is_failure_even_when_exit_zero (test_x_entry_gate.EntryGateTest.test_key_assertion_fail_is_failure_even_when_exit_zero) ... ok
+test_missing_required_key_result_is_insufficient (test_x_entry_gate.EntryGateTest.test_missing_required_key_result_is_insufficient) ... ok
+test_nonzero_exit_is_failure (test_x_entry_gate.EntryGateTest.test_nonzero_exit_is_failure) ... ok
+test_x01_all_skipped_is_invalid (test_x_entry_gate.EntryGateTest.test_x01_all_skipped_is_invalid) ... ok
+test_x02_required_assertion_skipped_is_insufficient (test_x_entry_gate.EntryGateTest.test_x02_required_assertion_skipped_is_insufficient) ... ok
+test_x03_zero_discovery_is_invalid (test_x_entry_gate.EntryGateTest.test_x03_zero_discovery_is_invalid) ... ok
+test_x04_all_executed_and_passed_is_pass (test_x_entry_gate.EntryGateTest.test_x04_all_executed_and_passed_is_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

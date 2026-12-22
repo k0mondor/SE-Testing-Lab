@@ -1,0 +1,56 @@
+{
+  "stage": "ready-for-human",
+  "workspace": "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab",
+  "tests": "records/sprint-2/T2/dsh/X-20261220/tests",
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "records/sprint-2/T2/dsh/X-20261220/tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "timeout": 180,
+  "retries": 0,
+  "runs": 2,
+  "evidence": "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220",
+  "deliveries": {
+    "requirements": {
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/requirements.md": "a683a32a91d236561f5f33cf33573c0a9757b457d7383796f0abbe9fe8fb879a",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/cases/x-cases-draft.csv": "6aa523214bf677587122bc791d8ccb8fd78cd6d7e279502c042271cc795e0207",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/review/requirements-review.md": "6ae467d29611b9c5b24dc8b0f3987dcf06cbdcb39275df8db26f6a20c2fc6021",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/review/requirements-changes.diff": "5a27802adce54cc69f67f91b9a80f5b165b856ddb9dcb09dc0d68aa494ad532a",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/review/changes-summary.md": "52017b674abece4f51461195ac8e5e5cc7f057d0ce9fe03ee3d043a573e94c60",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/handoff/requirements.md": "47686bc407b37b769c96f4f37a6ffe0a66dc82f16a9e13f4d50b99f0a7692827"
+    },
+    "developer": {
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/survey/developer-environment.md": "7e8e53222c2bf835eadd7a987e42db31de1342bee643fca0b91ad7577d93edb7",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/harness/x_entry_gate.py": "fa4aa027d9b635c877230808bd48fd6151282611dd45c0dc2accc806536f7169",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/handoff/developer.md": "4918f1b4a67520b6017edd929077f083127cc3428f54bacd383311b999289bc7"
+    },
+    "tester": {
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-首次判断.csv": "e1ab482692b5141b00b4fc7a80c1de61154c163b05579f990f18d6ab26ce6f85",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/first-output/tester-first-judgment.md": "694c8ff915e0266c635c06546aff59d57ffdb9a0f5092fe0b71068d730f0f854",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/tests/test_x_entry_gate.py": "97020f516dff13e869a617f20da564cb91413d83bec6880f4772e6fc3fcbbb95",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/cases/x-results.csv": "dbf68811f7209e93eb0d0b7488bdd43a4cfd1c66a6ee3ba15c4ef532fe91fa34",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/evidence/red-review.md": "62116f8d59b5a4c76e40571092b0146a0f6d220bdf2e45b146c5232c0ace7e19",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/evidence/X-R-01/run-01/baseline/results.json": "9fe85815d58bd395c58e157dda3bc62a789e449426e6ce5727f48c4de9f0afad",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/evidence/X-R-02/run-01/app/results.json": "65ce70a608f3a48ea1054bac74b32cb1a6a459143388f8eefdd2c5c31b925680",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/evidence/X-R-03/blocked.txt": "fe8d64f539f92aa4f02a46a48432a277be8c211eeed8119e6bc37b05846de2a1",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/evidence/X-R-04/blocked.txt": "1797ccae159ea8a047ebd2385562d9dd23dd95c059638c5212051057aecc0a21",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/evidence/X-R-05/blocked.txt": "d13878850f47a51f430fb9824beb4798bd2d79f9e3d82fedf0cd8e274019987e",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/evidence/X-R-06/blocked.txt": "ccc403f2fe2bd01ea7b12dd997c9c6317fca3173f6398b4ba1503084c81a0007",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/01-red.stderr.txt": "df94da419b2549812ebaca577a0cd53b67cc6a65b1b6f067686a03585f2fbb9b",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/02-green.stderr.txt": "8f62b6ce97298828a9b9d1a4a1b9acf08d2c46d42118b87e00ba17ed8ba1a67b",
+      "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/X-20261220/handoff/tester.md": "5321b9dd06ba5b6e5aa71844450514dea008ce04e2ff1d9f77d50d88686721af"
+    }
+  },
+  "test_hashes": {
+    "test_x_entry_gate.py": "97020f516dff13e869a617f20da564cb91413d83bec6880f4772e6fc3fcbbb95"
+  },
+  "finalized": true
+}

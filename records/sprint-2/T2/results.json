@@ -1,10 +1,10 @@
 [
-  {"id":"SIM-DEFAULT","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
-  {"id":"SIM-BOUNDARY","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
-  {"id":"SIM-RANGE","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
-  {"id":"SIM-TYPE","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
-  {"id":"SIM-HISTORY","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
-  {"id":"SIM-PAGING","status":"未执行","actual":"测试入口已实现；真实 Core 执行待隔离工程师令牌","evidence":[],"defect_id":null},
-  {"id":"SIM-TENANT-LIST","status":"未执行","actual":"测试入口已实现；待同租户与跨租户账号","evidence":[],"defect_id":null},
-  {"id":"SIM-TENANT-DETAIL","status":"未执行","actual":"测试入口已实现；待同租户与跨租户账号","evidence":[],"defect_id":null}
+  {"id":"SIM-DEFAULT","status":"部分通过","actual":"浏览器 B 账号实际完成默认 1.0 运行；完整 Core API 套件未在本次会话执行","evidence":["browser-20261220.md"],"defect_id":null},
+  {"id":"SIM-BOUNDARY","status":"部分通过","actual":"浏览器 B 账号实际观察到 0.5、1.5；1.25 和完整数值契约未执行","evidence":["browser-20261220.md"],"defect_id":null},
+  {"id":"SIM-RANGE","status":"部分通过","actual":"浏览器前端拒绝 1.51；未形成后端 400/不落历史证据","evidence":["browser-20261220.md"],"defect_id":null},
+  {"id":"SIM-TYPE","status":"未执行","actual":"当前未执行 API 非法类型与伪造归属字段检查","evidence":[],"defect_id":null},
+  {"id":"SIM-HISTORY","status":"部分通过","actual":"浏览器 B 账号实际打开一条历史详情；分页和归属完整检查未执行","evidence":["browser-20261220.md"],"defect_id":null},
+  {"id":"SIM-PAGING","status":"未执行","actual":"本次浏览器记录未覆盖分页、排序、重复和并发","evidence":[],"defect_id":null},
+  {"id":"SIM-TENANT-LIST","status":"未执行","actual":"A/B/C 隔离 API 检查未执行；不能用页面空历史推断通过","evidence":[],"defect_id":null},
+  {"id":"SIM-TENANT-DETAIL","status":"未执行","actual":"A/B/C 隔离详情 API 检查未执行","evidence":[],"defect_id":null}
 ]

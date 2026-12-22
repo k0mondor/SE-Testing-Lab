@@ -1,0 +1,2 @@
+命令	退出码
+python3 -B records/sprint-2/T2/dsh/Y-20261221/tests/run_y_checks.py > records/sprint-2/T2/dsh/Y-20261221/logs/runnable-checks.stdout.txt 2> records/sprint-2/T2/dsh/Y-20261221/logs/runnable-checks.stderr.txt	0

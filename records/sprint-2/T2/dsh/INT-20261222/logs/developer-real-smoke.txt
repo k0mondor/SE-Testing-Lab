@@ -1,0 +1,9 @@
+cli_exit= 1
+mode= real label= real counts_as_real= True synthetic_selfcheck_counted= False
+summary= {'total': 25, '通过': 11, '失败': 0, '阻塞': 14}
+blocked_reason= '存在阻塞项：需隔离实例、故障注入或合成观测，阻塞项不计通过'
+passed= ['auth_engineer_allowed', 'run_multiplier_1_25_values', 'run_multiplier_1_0_values', 'history_success_semantics', 'history_uuid_detail_rules', 'history_pagination_invalid', 'isolation_same_tenant_read', 'isolation_same_tenant_list', 'isolation_cross_tenant_read_equivalence', 'isolation_cross_tenant_counts', 'isolation_account_switch']
+blocked= ['auth_anonymous_401', 'auth_system_admin_403', 'auth_tenant_admin_403', 'auth_regular_user_403', 'entry_invalid_multiplier_rejected', 'entry_other_validation_rejected', 'history_failure_semantics', 'history_pagination_bounds', 'history_same_millisecond_order', 'fault_slow_body_timeout', 'fault_connection_refused', 'fault_downstream_mapping', 'fault_recovery_retry', 'restart_persistence']
+failed= []
+downstream_calls_observed_by_stub= 21
+result_file_written= True

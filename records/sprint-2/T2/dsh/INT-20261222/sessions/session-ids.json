@@ -1,0 +1,27 @@
+{
+  "task_id": "S2-4号-INT-20261222",
+  "recorded_at": "2026-12-22T08:09:59Z",
+  "note": "四角色会话ID；子角色为 DSH_SESSION_ID 环境值；会话导出为角色自记录脱敏转录，未读取 agent-team/.runtime，不声称 DSH 原生导出。",
+  "roles": {
+    "lead": {
+      "name": "lead",
+      "agent_preset": "root(PM)",
+      "session_id": "session-6ca490f6-6e0e-48b1-8dfe-29236ccf667d"
+    },
+    "requirements-role": {
+      "name": "requirements-role",
+      "agent_preset": "requirements-analyst",
+      "session_id": "d003402f-c2d8-4355-9818-52750076b584"
+    },
+    "developer-role": {
+      "name": "developer-role",
+      "agent_preset": "developer",
+      "session_id": "b301e434-1e11-4e17-9a90-da844908370a"
+    },
+    "tester-role": {
+      "name": "tester-role",
+      "agent_preset": "test-engineer",
+      "session_id": "1bdfb582-6c68-43b1-8f73-c2ecd421c06f"
+    }
+  }
+}

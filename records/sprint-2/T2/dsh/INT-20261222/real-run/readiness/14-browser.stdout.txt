@@ -1,0 +1,5 @@
+FOUND /Applications/Google Chrome.app
+MISSING /Applications/Chromium.app
+FOUND /Applications/Microsoft Edge.app
+MISSING /Applications/Firefox.app
+/usr/local/bin/npx

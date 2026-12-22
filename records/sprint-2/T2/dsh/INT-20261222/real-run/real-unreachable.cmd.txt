@@ -1,0 +1,1 @@
+cd harness && INT_BASE_URL=http://127.0.0.1:8080 INT_TOKEN_A=probe-dummy-a INT_TOKEN_B=probe-dummy-b INT_TOKEN_C=probe-dummy-c INT_TOKEN_SYSTEM_ADMIN=probe-dummy-sysadmin INT_TOKEN_TENANT_ADMIN=probe-dummy-tenantadmin INT_TOKEN_USER=probe-dummy-user python3 -B int_harness.py --real --result-file ../real-run/real-unreachable.json

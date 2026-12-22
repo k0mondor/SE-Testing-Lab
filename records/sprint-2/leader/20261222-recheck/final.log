@@ -1,0 +1,59 @@
+T2 independent contract checks
+visibility checks: same-tenant and cross-tenant passed
+run/factor/input/history checks: passed
+script exit 0
+Y-R-01
+1 9723de8a-1b52-468a-bcf9-421307f03379 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1341 1342
+Y-R-02
+1.5 470e1aee-9b58-4fd7-8d67-41cd05758e46 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9987977407815526}] [{'id': 'LINE-1', 'loadingPercent': 45.26227028175638}]
+PASS API 1342 1343
+Y-R-03
+1.51 400 INVALID_INPUT
+PASS API 1343 1343
+Y-R-04
+0.5 471d61dd-c87c-42ef-aca5-51b4cdb83c32 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.999599749450909}] [{'id': 'LINE-1', 'loadingPercent': 15.075318335627411}]
+PASS API 1343 1344
+Y-R-05
+0.49 400 INVALID_INPUT
+PASS API 1344 1344
+Y-R-06
+1.0 400 INVALID_INPUT
+PASS API 1344 1344
+Y-R-07
+True 400 INVALID_INPUT
+PASS API 1344 1344
+Y-R-08
+None 400 INVALID_INPUT
+PASS API 1344 1344
+Y-R-09
+overflow 400 INVALID_INPUT
+PASS API 1344 1344
+Y-R-10
+1.51 400 INVALID_INPUT
+1 b2be6d94-54cb-44dd-882f-9a5068bfee88 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1344 1345
+Y-R-11
+1 7e6e4995-96f0-40b3-9141-a8ba3814bc4c [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+1.51 400 INVALID_INPUT
+0.75 398df5d7-e0d4-455a-80ee-a36636ac6daa [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9993994359976238}] [{'id': 'LINE-1', 'loadingPercent': 22.617509912305017}]
+PASS API 1345 1347
+Y-R-12
+1 5aab6c2d-508f-489b-b521-fa0db290a4a3 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+1 2c875e9d-4054-4049-8e21-2074662d74c3 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1347 1349
+Y-R-13
+0.6 c33f1cf7-0d60-4f60-aedc-57d9f2ea3aef [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9995196391409357}] [{'id': 'LINE-1', 'loadingPercent': 18.091831927952565}]
+1 4d2cc46b-a6fb-4716-9446-a205700bb4eb [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+1.4 17edfb62-d025-4dc7-875c-91a1cb36af22 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9988780323430237}] [{'id': 'LINE-1', 'loadingPercent': 42.24138988663112}]
+PASS API 1349 1352
+Y-R-14
+1.25 ab569c51-9e67-44cb-960d-31dfdf487e6b [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9989984318420349}] [{'id': 'LINE-1', 'loadingPercent': 37.7109812013639}]
+PASS API 1352 1353
+Y-R-15
+0.75 839b8c49-8d1c-4bd3-baa8-6988a0f88466 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9993994359976238}] [{'id': 'LINE-1', 'loadingPercent': 22.617509912305017}]
+PASS API 1353 1354
+Y-R-16
+1 028ead98-e735-4424-b6ad-ac6ff3d41402 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1354 1355
+PASS paging 1355 (datetime.datetime(2026, 12, 22, 7, 16, 28, 11000, tzinfo=datetime.timezone.utc), '028ead98-e735-4424-b6ad-ac6ff3d41402') (datetime.datetime(2026, 12, 19, 7, 20, 37, 600000, tzinfo=datetime.timezone.utc), '04a03ee5-f6f6-4f1f-a19d-cbd529382938') same timestamp pairs 16

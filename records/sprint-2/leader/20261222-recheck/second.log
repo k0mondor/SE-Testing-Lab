@@ -1,0 +1,62 @@
+T2 independent contract checks
+visibility checks: same-tenant and cross-tenant passed
+run/factor/input/history checks: passed
+script exit 0
+Y-R-01
+1 a02c1176-4e62-4043-a54e-cd34534c5c01 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1297 1298
+Y-R-02
+1.5 d027dc1d-2016-4133-a025-e57d69f59edd [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9987977407815526}] [{'id': 'LINE-1', 'loadingPercent': 45.26227028175638}]
+PASS API 1298 1299
+Y-R-03
+1.51 400 None
+PASS API 1299 1299
+Y-R-04
+0.5 79c48b46-0c3b-4b61-bac3-9c66f440906f [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.999599749450909}] [{'id': 'LINE-1', 'loadingPercent': 15.075318335627411}]
+PASS API 1299 1300
+Y-R-05
+0.49 400 None
+PASS API 1300 1300
+Y-R-06
+1.0 400 None
+PASS API 1300 1300
+Y-R-07
+True 400 None
+PASS API 1300 1300
+Y-R-08
+None 400 None
+PASS API 1300 1300
+Y-R-09
+overflow 400 None
+PASS API 1300 1300
+Y-R-10
+1.51 400 None
+1 46248369-6868-47e6-8697-0f6ccdb73a5c [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1300 1301
+Y-R-11
+1 71b4d19e-1522-4591-a2ff-5424fe12edc3 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+1.51 400 None
+0.75 73b058c9-2f76-481a-9452-4509a4422391 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9993994359976238}] [{'id': 'LINE-1', 'loadingPercent': 22.617509912305017}]
+PASS API 1301 1303
+Y-R-12
+1 982be6b8-bb6c-4358-8ea9-2ad4fd236787 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+1 769eb0b0-2cd1-485c-ab69-3b57468dd2d2 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1303 1305
+Y-R-13
+0.6 1c675395-e498-4cc5-9734-e0ac915195c1 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9995196391409357}] [{'id': 'LINE-1', 'loadingPercent': 18.091831927952565}]
+1 2cf491f6-50b4-477c-b4ec-9d8aff02f2c4 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+1.4 179f1c30-0b7d-4437-a973-c363acc09294 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9988780323430237}] [{'id': 'LINE-1', 'loadingPercent': 42.24138988663112}]
+PASS API 1305 1308
+Y-R-14
+1.25 6106fe3b-c4a2-4e70-993f-784dca0e1652 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9989984318420349}] [{'id': 'LINE-1', 'loadingPercent': 37.7109812013639}]
+PASS API 1308 1309
+Y-R-15
+0.75 892a3243-254f-4cd9-abbc-28f286d948a4 [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9993994359976238}] [{'id': 'LINE-1', 'loadingPercent': 22.617509912305017}]
+PASS API 1309 1310
+Y-R-16
+1 a7b2c038-1adf-4d90-ad32-e2cd2ae7371f [{'id': 'BUS-SLACK', 'voltagePu': 1.0}, {'id': 'BUS-LOAD', 'voltagePu': 0.9991989968543008}] [{'id': 'LINE-1', 'loadingPercent': 30.16272930776498}]
+PASS API 1310 1311
+Traceback (most recent call last):
+  File "<HOME>\Desktop\软测\S2-leader\PR57-recheck\verify.py", line 50, in <module>
+    assert len(keys)==len(set(k[1] for k in keys))==p['totalElements'] and keys==sorted(keys,reverse=True)
+AssertionError

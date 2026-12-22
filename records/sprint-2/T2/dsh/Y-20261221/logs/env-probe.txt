@@ -1,0 +1,40 @@
+# env probe (raw) 2026-12-21T20:54:58+08:00
+task_id=S2-4号-Y-20261221
+repo_sha=2da00ec5e85db2cc912efe17260424304b344fdb
+os=Darwin 25.6.0 arm64
+python=Python 3.14.6
+node=v24.23.0
+dsh_session_id=session-d26300c8-c601-4ab7-9cf8-1485462ca2b2
+dsh_web_url=http://127.0.0.1:3082
+--- listening tcp ports (lsof) ---
+COMMAND     PID      USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+rapportd    926 xiewanzhi   10u  IPv4 0xbaaa5a914b98bbca      0t0  TCP *:54370 (LISTEN)
+rapportd    926 xiewanzhi   13u  IPv6 0xe18bc03bd5d3e877      0t0  TCP *:54370 (LISTEN)
+rapportd    926 xiewanzhi   19u  IPv6 0x6813740b3642f330      0t0  TCP *:49766 (LISTEN)
+rapportd    926 xiewanzhi   23u  IPv6 0x7b4d08e4635bface      0t0  TCP *:49767 (LISTEN)
+ControlCe  1018 xiewanzhi    9u  IPv4 0x1e80658eb1c9e812      0t0  TCP *:7000 (LISTEN)
+ControlCe  1018 xiewanzhi   10u  IPv6  0x90690db905e45e6      0t0  TCP *:7000 (LISTEN)
+ControlCe  1018 xiewanzhi   11u  IPv4 0xafd323325c785849      0t0  TCP *:5000 (LISTEN)
+ControlCe  1018 xiewanzhi   12u  IPv6 0x4b487918be0efb39      0t0  TCP *:5000 (LISTEN)
+Code\x20H 24400 xiewanzhi   36u  IPv4 0xa14a7bd57cbda71a      0t0  TCP 127.0.0.1:58826 (LISTEN)
+netdisk_s 39875 xiewanzhi   12u  IPv4  0x4e2687189a7d26f      0t0  TCP 127.0.0.1:10000 (LISTEN)
+Code\x20H 42303 xiewanzhi   22u  IPv4 0xd72b8e66f77c1c49      0t0  TCP 127.0.0.1:56964 (LISTEN)
+Code\x20H 61356 xiewanzhi   22u  IPv4 0x9b00b389ee37ad52      0t0  TCP 127.0.0.1:57408 (LISTEN)
+DingTalk  62437 xiewanzhi  201u  IPv4 0x62a52d859606642c      0t0  TCP 127.0.0.1:8440 (LISTEN)
+DingTalk  62437 xiewanzhi  203u  IPv4 0xf7a1c7cc7dcbab00      0t0  TCP 127.0.0.1:8451 (LISTEN)
+clash-ver 64543 xiewanzhi   10u  IPv4 0xd0de7098239fc976      0t0  TCP 127.0.0.1:58535 (LISTEN)
+QQLive    69869 xiewanzhi   65u  IPv4 0x99d711024c2a85bd      0t0  TCP *:11626 (LISTEN)
+node      71863 xiewanzhi   14u  IPv4 0x52fb0f00908d05a4      0t0  TCP 127.0.0.1:3082 (LISTEN)
+WeChat    88242 xiewanzhi  196u  IPv4 0xbf175f52724ca372      0t0  TCP 127.0.0.1:14023 (LISTEN)
+WeChat    88242 xiewanzhi  208u  IPv4 0x26a41958e86961a8      0t0  TCP 127.0.0.1:14013 (LISTEN)
+--- docker ---
+failed to connect to the docker API at unix:///Users/xiewanzhi/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/xiewanzhi/.docker/run/docker.sock: connect: no such file or directory
+--- localhost common ports / ---
+8080 -> 000
+8000 -> 000
+3000 -> 000
+5000 -> 403
+3080 -> 000
+--- simulation service / engineer account / target service version ---
+provided_in_allowed_inputs=no
+note=3082 is DSH Web GUI; 5000 is macOS ControlCenter; no simulation API/UI listener or credential/version spec identified

@@ -1,0 +1,22 @@
+test_int_harness (unittest.loader._FailedTest.test_int_harness) ... ERROR
+
+======================================================================
+ERROR: test_int_harness (unittest.loader._FailedTest.test_int_harness)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_int_harness
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/INT-20261222/harness/tests/test_int_harness.py", line 36, in <module>
+    import int_harness  # noqa: E402  (must exist once the implementation lands)
+    ^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'int_harness'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

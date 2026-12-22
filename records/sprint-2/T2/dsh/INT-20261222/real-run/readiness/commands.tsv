@@ -1,0 +1,16 @@
+id	command	exit_code	stdout	stderr	time
+01-date-env	date; uname -srm; pwd	0	01-date-env.stdout.txt	01-date-env.stderr.txt	2026-12-22T15:58:11+0800
+02-git-head	git rev-parse HEAD; git rev-parse --abbrev-ref HEAD	128	02-git-head.stdout.txt	02-git-head.stderr.txt	2026-12-22T15:58:11+0800
+03-tool-versions	for t in java mvn python python3 node npm docker curl lsof; do command -v; done; versions	0	03-tool-versions.stdout.txt	03-tool-versions.stderr.txt	2026-12-22T15:58:11+0800
+04-lsof-listen	lsof -nP -iTCP -sTCP:LISTEN	0	04-lsof-listen.stdout.txt	04-lsof-listen.stderr.txt	2026-12-22T15:58:11+0800
+05-docker-info	docker info --format...	1	05-docker-info.stdout.txt	05-docker-info.stderr.txt	2026-12-22T15:58:11+0800
+06-processes	ps -axo pid,comm | grep -Ei java|node|docker|postgres|mysql|simulation|mvn|colima	0	06-processes.stdout.txt	06-processes.stderr.txt	2026-12-22T15:58:12+0800
+07-curl-8080-history	curl -sS -m 3 -i http://127.0.0.1:8080/api/simulation/history?page=0&pageSize=20	7	07-curl-8080-history.stdout.txt	07-curl-8080-history.stderr.txt	2026-12-22T15:58:12+0800
+08-curl-8081-history	curl -sS -m 3 -i http://127.0.0.1:8081/api/simulation/history?page=0&pageSize=20	7	08-curl-8081-history.stdout.txt	08-curl-8081-history.stderr.txt	2026-12-22T15:58:12+0800
+09-curl-8080-health	curl -sS -m 3 -i http://127.0.0.1:8080/actuator/health	7	09-curl-8080-health.stdout.txt	09-curl-8080-health.stderr.txt	2026-12-22T15:58:12+0800
+10-curl-3000-root	curl -sS -m 3 -i http://127.0.0.1:3000/	7	10-curl-3000-root.stdout.txt	10-curl-3000-root.stderr.txt	2026-12-22T15:58:12+0800
+11-curl-5173-root	curl -sS -m 3 -i http://127.0.0.1:5173/	7	11-curl-5173-root.stdout.txt	11-curl-5173-root.stderr.txt	2026-12-22T15:58:12+0800
+12-git-head-retry	env -u GIT_CONFIG_COUNT ... git rev-parse HEAD; git rev-parse --abbrev-ref HEAD	0	12-git-head-retry.stdout.txt	12-git-head-retry.stderr.txt	2026-12-22T15:58:21+0800
+13-static-contract	cd app && python3 -B -m unittest discover -s script/test -p test_api_contract.py -v	0	13-static-contract.stdout.txt	13-static-contract.stderr.txt	2026-12-22T15:58:21+0800
+14-browser	browser binary presence (Chrome/Chromium/Edge/Playwright)	0	14-browser.stdout.txt	14-browser.stderr.txt	2026-12-22T15:58:21+0800
+15-db-ports	lsof -nP -iTCP:5432 -iTCP:3306 -iTCP:6379 -sTCP:LISTEN	0	15-db-ports.stdout.txt	15-db-ports.stderr.txt	2026-12-22T15:58:21+0800

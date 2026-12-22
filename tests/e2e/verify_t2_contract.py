@@ -27,6 +27,7 @@ import sys
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
+from datetime import datetime
 from typing import Any
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
@@ -103,8 +104,34 @@ def assert_history_page(response: Response, *, page_size: int) -> dict[str, Any]
 
 
 def assert_history_order(data: list[dict[str, Any]]) -> None:
-    keys = [(item["createdAt"], item["runId"]) for item in data]
+    # Whole-second timestamps omit the fraction, so lexical order can invert time.
+    keys = []
+    for item in data:
+        stamp = item["createdAt"]
+        assert isinstance(stamp, str) and stamp.endswith("Z"), stamp
+        instant = datetime.fromisoformat(stamp[:-1] + "+00:00")
+        keys.append((instant, item["runId"]))
     assert keys == sorted(keys, reverse=True), keys
+
+
+def check_stable_pages(base_url: str, token: str, total: int) -> list[dict[str, Any]]:
+    """Scan a dedicated account with no concurrent writes during pagination."""
+    size = 100
+    pages = math.ceil(total / size)
+    rows = []
+    for index in range(pages):
+        page = assert_history_page(
+            request(base_url, token, "GET", f"/api/simulation/history?page={index}&pageSize={size}"),
+            page_size=size,
+        )
+        assert page["totalElements"] == total, "history changed during scan"
+        assert page["totalPages"] == pages and page["hasNext"] == (index + 1 < pages)
+        assert len(page["data"]) == min(size, total - index * size), index
+        rows.extend(page["data"])
+    assert len({row["runId"] for row in rows}) == total, "duplicate history ID"
+    assert_history_order(rows)
+    print(f"history scan: {total} unique records on {pages} pages")
+    return rows
 
 
 def run_checks(base_url: str, token: str, token_b: str | None, token_c: str | None) -> int:
@@ -186,12 +213,16 @@ def run_checks(base_url: str, token: str, token_b: str | None, token_c: str | No
         request(base_url, token, "GET", "/api/simulation/history?page=0&pageSize=1"),
         page_size=1,
     )
-    assert_history_order(page_size_one["data"])
+    rows = check_stable_pages(base_url, token, history_page["totalElements"])
+    assert history_page["data"] == rows[:20]
+    assert page_size_one["data"] == rows[:1]
+    assert page_size_one["totalElements"] == len(rows)
     last_page = max(page_size_one["totalPages"] - 1, 0)
     last_page_body = assert_history_page(
         request(base_url, token, "GET", f"/api/simulation/history?page={last_page}&pageSize=1"),
         page_size=1,
     )
+    assert last_page_body["data"] == rows[-1:]
     assert last_page_body["totalElements"] == page_size_one["totalElements"]
     empty_page = assert_history_page(
         request(base_url, token, "GET", f"/api/simulation/history?page={page_size_one['totalPages']}&pageSize=1"),

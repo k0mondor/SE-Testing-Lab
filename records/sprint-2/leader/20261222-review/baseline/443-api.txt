@@ -1,0 +1,10 @@
+negative login 401
+PASS X03 auth, refresh, logout 200 post logout status 200
+transport 200
+negative transport 401 500 timestamp 1797925894645
+PASS X04 timestamp, value 42, no writes after invalid requests, control device isolated
+FAIL telemetry AssertionError 51
+[ok]   script node produced doubled=120
+[ok]   filter dropped the low value (doubled unchanged)
+PASS X05 transform and filter
+exit 1

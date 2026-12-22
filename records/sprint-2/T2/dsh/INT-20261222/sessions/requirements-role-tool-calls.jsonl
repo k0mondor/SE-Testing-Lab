@@ -1,0 +1,18 @@
+{"time":"2026-12-22T15:37:48+08:00","tool":"bash","target":"printf '%s' \"$DSH_SESSION_ID\"","result":"d003402f-c2d8-4355-9818-52750076b584","exit_code":0}
+{"time":"2026-12-22T15:37:50+08:00","tool":"read","target":"records/sprint-2/T2/dsh/task-packets/INT.md","result":"ok（12行）"}
+{"time":"2026-12-22T15:37:50+08:00","tool":"read","target":"records/sprint-2/T2/dsh/task-packets/INT-首次判断.csv","result":"ok（5行，首判空白未填写）"}
+{"time":"2026-12-22T15:37:50+08:00","tool":"read","target":"records/sprint-2/T2/dsh/task-packets/真实用例模板.csv","result":"ok（1行表头）"}
+{"time":"2026-12-22T15:37:50+08:00","tool":"read","target":"docs/simulation-contract-v2.md","result":"ok（116行，G0 v2契约）"}
+{"time":"2026-12-22T15:37:50+08:00","tool":"read","target":"docs/team-plan/05-functional-testing.md","result":"ok（120行）"}
+{"time":"2026-12-22T15:38:10+08:00","tool":"read","target":"agent-team/evidence_runner.py","result":"ok（182行）"}
+{"time":"2026-12-22T15:38:41+08:00","tool":"bash","target":"date -Iseconds; mkdir -p requirements handoffs sessions","result":"目录已创建；15:38:41","exit_code":0}
+{"time":"2026-12-22T15:39:03+08:00","tool":"bash","target":"date -Iseconds","result":"2026-12-22T15:39:03+08:00","exit_code":0}
+{"time":"2026-12-22T15:39:14+08:00","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/requirements/requirements.md","result":"ok（8条）"}
+{"time":"2026-12-22T15:39:14+08:00","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/requirements/role-decisions.csv","result":"ok（7角色）"}
+{"time":"2026-12-22T15:39:14+08:00","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/requirements/test-design.md","result":"ok"}
+{"time":"2026-12-22T15:39:18+08:00","tool":"bash","target":"python3校验需求条数、汉字数与CSV列数","result":"8条/194汉字；CSV 8行×7列；exit 0","exit_code":0}
+{"time":"2026-12-22T15:39:20+08:00","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/handoffs/requirements-to-developer.txt","result":"ok（71字符）"}
+{"time":"2026-12-22T15:39:20+08:00","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/handoffs/requirements-to-tester.txt","result":"ok（91字符）"}
+{"time":"2026-12-22T15:39:20+08:00","tool":"bash","target":"printf 会话ID到sessions/requirements-role-session-id.txt；校验handoff长度","result":"ID已写入；71/91字符","exit_code":0}
+{"time":"2026-12-22T15:39:32+08:00","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/sessions/requirements-role-tool-calls.jsonl","result":"ok（本文件）"}
+{"time":"2026-12-22T15:39:32+08:00","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/sessions/requirements-role.md","result":"ok（角色自记录）"}

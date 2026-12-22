@@ -1,0 +1,61 @@
+{
+  "taskId": "S2-4号-X-20261220",
+  "sessions": [
+    {
+      "role": "project-manager",
+      "agentPreset": "project-manager",
+      "sessionId": "session-278b345e-32be-4086-ab5a-f069ef50bb66",
+      "parentSession": null,
+      "label": null,
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": null,
+      "export": "project-manager.md",
+      "sourceSha256": "075d64a7c435108db2b87df69345eb231e5b7f29b1d1dc0f80dd03fc911bbfcd",
+      "visibleEventCount": 247,
+      "bytes": 394768
+    },
+    {
+      "role": "requirements",
+      "agentPreset": "requirements-analyst",
+      "sessionId": "985e79b2-0834-41db-b531-1e3e32508c4d",
+      "parentSession": "session-278b345e-32be-4086-ab5a-f069ef50bb66",
+      "label": "X 真实用例与入口判据设计",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "requirements.md",
+      "sourceSha256": "915d4963b1970b783ecd55eb1c1d22566d8bc3bcc183d728288c298a97bf390c",
+      "visibleEventCount": 74,
+      "bytes": 214410
+    },
+    {
+      "role": "developer",
+      "agentPreset": "developer",
+      "sessionId": "6c22f859-e64b-498f-b9f2-676fc774b3bd",
+      "parentSession": "session-278b345e-32be-4086-ab5a-f069ef50bb66",
+      "label": "X 测试材料与环境只读调查",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "developer.md",
+      "sourceSha256": "d80bb96cf5b03520d5b6234846e5f0f8d6fd8165a05e6d7a1d1c5f225dc1f381",
+      "visibleEventCount": 114,
+      "bytes": 182887
+    },
+    {
+      "role": "tester",
+      "agentPreset": "test-engineer",
+      "sessionId": "09320fa9-b7dc-4ae3-969e-acc448c0fb52",
+      "parentSession": "session-278b345e-32be-4086-ab5a-f069ef50bb66",
+      "label": "X 线盲判首次判断",
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "export": "tester.md",
+      "sourceSha256": "0aa541537277bcaeef445571b2b10c7c42a32b01689f8dcd145c3ee1a4bb5a57",
+      "visibleEventCount": 151,
+      "bytes": 180154
+    }
+  ]
+}

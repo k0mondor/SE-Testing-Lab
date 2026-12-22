@@ -1,0 +1,14 @@
+PASS provision and login sys_admin as SYS_ADMIN
+PASS provision and login tenant-admin as TENANT_ADMIN
+PASS provision and login other-tenant-admin as TENANT_ADMIN
+PASS provision and login customer-user as CUSTOMER_USER
+negative login 401
+PASS X03 auth, refresh, logout 200 post logout status 200
+transport 200
+negative transport 401 500 timestamp 1797925991426
+PASS X04 timestamp, value 42, no writes after invalid requests, control device isolated
+FAIL telemetry AssertionError 51
+[ok]   script node produced doubled=120
+[ok]   filter dropped the low value (doubled unchanged)
+PASS X05 transform and filter
+exit 1

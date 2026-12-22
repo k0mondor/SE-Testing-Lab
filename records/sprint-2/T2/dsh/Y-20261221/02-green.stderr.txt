@@ -1,0 +1,31 @@
+test_blind_pair_identical_and_wellformed (test_y_gate.BlindSealGate.test_blind_pair_identical_and_wellformed) ... ok
+test_blind_template_blank_and_unchanged (test_y_gate.BlindSealGate.test_blind_template_blank_and_unchanged) ... ok
+test_real_template_unchanged (test_y_gate.BlindSealGate.test_real_template_unchanged) ... ok
+test_handoffs (test_y_gate.DeliverablesGate.test_handoffs) ... ok
+test_manual_review (test_y_gate.DeliverablesGate.test_manual_review) ... ok
+test_readme_and_diffs (test_y_gate.DeliverablesGate.test_readme_and_diffs) ... ok
+test_session_export (test_y_gate.DeliverablesGate.test_session_export) ... ok
+test_sessions (test_y_gate.DeliverablesGate.test_sessions) ... ok
+test_expected_matches_design (test_y_gate.FinalCsvGate.test_expected_matches_design) ... ok
+test_fields_nonempty_and_evidence_paths_exist (test_y_gate.FinalCsvGate.test_fields_nonempty_and_evidence_paths_exist) ... ok
+test_header_and_rows (test_y_gate.FinalCsvGate.test_header_and_rows) ... ok
+test_ids_unique_and_one_to_one (test_y_gate.FinalCsvGate.test_ids_unique_and_one_to_one) ... ok
+test_no_synthetic_rows (test_y_gate.FinalCsvGate.test_no_synthetic_rows) ... ok
+test_statuses (test_y_gate.FinalCsvGate.test_statuses) ... ok
+test_oracle_alternate (test_y_gate.OracleGate.test_oracle_alternate) ... ok
+test_oracle_bounds (test_y_gate.OracleGate.test_oracle_bounds) ... ok
+test_oracle_concurrent (test_y_gate.OracleGate.test_oracle_concurrent) ... ok
+test_oracle_id_distinction (test_y_gate.OracleGate.test_oracle_id_distinction) ... ok
+test_oracle_page_unit (test_y_gate.OracleGate.test_oracle_page_unit) ... ok
+test_oracle_repeat (test_y_gate.OracleGate.test_oracle_repeat) ... ok
+test_oracle_types (test_y_gate.OracleGate.test_oracle_types) ... ok
+test_check_commands_tsv (test_y_gate.RunnableChecksGate.test_check_commands_tsv) ... ok
+test_checks_all_pass_and_ids (test_y_gate.RunnableChecksGate.test_checks_all_pass_and_ids) ... ok
+test_env_probe (test_y_gate.RunnableChecksGate.test_env_probe) ... ok
+test_output_logs_exist_exit_zero (test_y_gate.RunnableChecksGate.test_output_logs_exist_exit_zero) ... ok
+test_summary (test_y_gate.RunnableChecksGate.test_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.004s
+
+OK

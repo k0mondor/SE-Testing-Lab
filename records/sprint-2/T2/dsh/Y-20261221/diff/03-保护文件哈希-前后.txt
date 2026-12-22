@@ -1,0 +1,27 @@
+# 03 保护文件哈希：前（logs/protected-before.sha256）→ 后（当前 sha256）（S2-4号-Y-20261221）
+# 生成时间：2026-12-21 21:10:40 +08:00；生成方式：tools/build_materials.py 只读比对，不修改任何保护文件。
+# 列：文件 | before（基线） | after（当前） | 结论
+
+records/sprint-2/T2/dsh/task-packets/Y.md
+  before: 1ae35c5fd3adc680eaacf946647bb64741633a6125d4b4589caa384d3e482662
+  after : 1ae35c5fd3adc680eaacf946647bb64741633a6125d4b4589caa384d3e482662
+  结论  : 一致（未变化）
+records/sprint-2/T2/dsh/task-packets/Y-首次判断.csv
+  before: a2d9505a928f5b2df04434b07ce37da3f9dc03ad56e2c82d1b46b664149368d3
+  after : a2d9505a928f5b2df04434b07ce37da3f9dc03ad56e2c82d1b46b664149368d3
+  结论  : 一致（未变化）
+records/sprint-2/T2/dsh/task-packets/真实用例模板.csv
+  before: 1239b67ae229521fa4567e98e058187a5deec5f086af43e386622ac899a458e3
+  after : 1239b67ae229521fa4567e98e058187a5deec5f086af43e386622ac899a458e3
+  结论  : 一致（未变化）
+docs/team-plan/05-functional-testing.md
+  before: 418c67956ec5926301c9caa8bd272a911d8b01d5e11e1cc178b5a29cf8556ae4
+  after : 418c67956ec5926301c9caa8bd272a911d8b01d5e11e1cc178b5a29cf8556ae4
+  结论  : 一致（未变化）
+agent-team/evidence_runner.py
+  before: bd3e5fcc1a0bccb43a9056d25ee933dab89bdaffcb1e2cae1b90797bae6ac2c6
+  after : bd3e5fcc1a0bccb43a9056d25ee933dab89bdaffcb1e2cae1b90797bae6ac2c6
+  结论  : 一致（未变化）
+
+汇总：共 5 项；一致 5；变化/未记录 0；缺失 0。
+结论：保护文件（任务包、空白盲判模板、真实用例模板、功能测试计划、evidence_runner.py）未被修改，前后哈希一致。

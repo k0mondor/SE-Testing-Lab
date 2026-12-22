@@ -1,0 +1,18 @@
+# 04 测试文件哈希：红态冻结值 vs 当前（S2-4号-Y-20261221）
+# 生成时间：2026-12-21 21:10:40 +08:00；生成方式：tools/build_materials.py（只读 state.json 与 tests/ 当前 sha256）。
+# 列：文件 | state.json 的 test_hashes（red 冻结值） | 当前 tests/ sha256 | 结论
+
+# state.json 阶段：human-review；冻结记录：test_hashes 共 2 项
+
+tests/run_y_checks.py
+  red 冻结: 3f30d18dd0c1eaaab4beab8453a4afd9c8935ad09c8f01455b884167fb7f1c34
+  当前    : 3f30d18dd0c1eaaab4beab8453a4afd9c8935ad09c8f01455b884167fb7f1c34
+  结论    : 一致（与 red 冻结值相同）
+tests/test_y_gate.py
+  red 冻结: 579d7eb0465e1fa630ca1bdb524da9fe6bf2b18eba93f9e753f0a2d6e084191d
+  当前    : 579d7eb0465e1fa630ca1bdb524da9fe6bf2b18eba93f9e753f0a2d6e084191d
+  结论    : 一致（与 red 冻结值相同）
+
+汇总：共 2 项；一致 2；变化/未记录 0；缺失 0。
+结论：测试冻结后未修改（run_y_checks.py、test_y_gate.py 当前哈希与 red 冻结值一致）。
+说明：本文件只做哈希对照，不运行测试；绿态结果以 PM 运行 tests/run_y_checks.py 与门禁后的日志及 state.json 为准。

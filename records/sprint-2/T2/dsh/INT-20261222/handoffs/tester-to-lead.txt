@@ -1,0 +1,1 @@
+真实执行：25阻塞（环境不就绪）、1未执行（浏览器），0通过0失败；两次real均exit 1、25阻塞；合成与静态不计通过。证据：real-run/README.md、real-cases.csv。

@@ -1,0 +1,1 @@
+INT工装harness/int_harness.py：--selfcheck合成不计通过；--real需INT_BASE_URL+6令牌，真实发HTTP，缺配置/不可达阻塞；取令牌见README。

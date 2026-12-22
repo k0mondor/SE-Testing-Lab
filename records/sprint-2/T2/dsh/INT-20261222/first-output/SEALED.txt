@@ -1,0 +1,6 @@
+sealed_at: 2026-12-22T07:38:26Z
+sealed_by: lead (PM)
+root_csv_sha256: d50be342e4b7f96d6ff3c29dcc466d60a073e169031e5bbf80d8387ca8e2df26
+first_output_csv_sha256: d50be342e4b7f96d6ff3c29dcc466d60a073e169031e5bbf80d8387ca8e2df26
+template_sha256: d2159d8a1636668227155d7247b329cf6cf3477a2be30234c1e643f1055691bf
+verdict: identical copies; labels limited to 通过/失败/无效/证据不足; template unchanged; sealed before real test design/execution.

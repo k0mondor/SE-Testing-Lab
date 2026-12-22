@@ -1,0 +1,484 @@
+{
+  "schema": 1,
+  "mode": "synthetic_selfcheck",
+  "label": "synthetic_selfcheck",
+  "counts_as_real": false,
+  "reference": {
+    "label": "synthetic_selfcheck",
+    "counts_as_real": false,
+    "passed": true,
+    "total": 25,
+    "passed_count": 25,
+    "failed_ids": [],
+    "checks": [
+      {
+        "id": "auth_anonymous_401",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "auth_system_admin_403",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "auth_tenant_admin_403",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "auth_regular_user_403",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "auth_engineer_allowed",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "entry_invalid_multiplier_rejected",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "entry_other_validation_rejected",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "run_multiplier_1_25_values",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "run_multiplier_1_0_values",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "history_success_semantics",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "history_failure_semantics",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "history_uuid_detail_rules",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "history_pagination_bounds",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "history_pagination_invalid",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "history_same_millisecond_order",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "isolation_same_tenant_read",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "isolation_same_tenant_list",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "isolation_cross_tenant_read_equivalence",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "isolation_cross_tenant_counts",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "isolation_account_switch",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "fault_slow_body_timeout",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "fault_connection_refused",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "fault_downstream_mapping",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "fault_recovery_retry",
+        "status": "通过",
+        "detail": "ok"
+      },
+      {
+        "id": "restart_persistence",
+        "status": "通过",
+        "detail": "ok"
+      }
+    ]
+  },
+  "mutants": [
+    {
+      "name": "allow_anonymous",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "匿名/失效令牌被当作租户 T1 工程师 A 放行。",
+      "killed": true,
+      "hit_ids": [
+        "auth_anonymous_401"
+      ],
+      "expected_hit_ids": [
+        "auth_anonymous_401"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "allow_admin",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "系统管理员与租户管理员被当作工程师放行。",
+      "killed": true,
+      "hit_ids": [
+        "auth_system_admin_403",
+        "auth_tenant_admin_403"
+      ],
+      "expected_hit_ids": [
+        "auth_system_admin_403",
+        "auth_tenant_admin_403"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "allow_regular_user",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "普通用户被当作工程师放行。",
+      "killed": true,
+      "hit_ids": [
+        "auth_regular_user_403"
+      ],
+      "expected_hit_ids": [
+        "auth_regular_user_403"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "invalid_multiplier_persists",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "非法倍率在入口被拒但仍写入一条失败历史。",
+      "killed": true,
+      "hit_ids": [
+        "entry_invalid_multiplier_rejected"
+      ],
+      "expected_hit_ids": [
+        "entry_invalid_multiplier_rejected"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "entry_rejection_calls_downstream",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "入口校验拒绝前仍调用一次下游求解。",
+      "killed": true,
+      "hit_ids": [
+        "entry_invalid_multiplier_rejected",
+        "entry_other_validation_rejected"
+      ],
+      "expected_hit_ids": [
+        "entry_invalid_multiplier_rejected",
+        "entry_other_validation_rejected"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "timeout_no_failure_history",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "慢正文超时返回 504 但不写失败历史。",
+      "killed": true,
+      "hit_ids": [
+        "fault_slow_body_timeout"
+      ],
+      "expected_hit_ids": [
+        "fault_slow_body_timeout"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "connection_refused_maps_504",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "下游连接被拒误映射为 504 SIMULATION_TIMEOUT。",
+      "killed": true,
+      "hit_ids": [
+        "fault_connection_refused",
+        "fault_recovery_retry"
+      ],
+      "expected_hit_ids": [
+        "fault_connection_refused",
+        "fault_recovery_retry"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "same_tenant_read_allowed",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "同租户工程师 B 可读取 A 的成功详情（200）。",
+      "killed": true,
+      "hit_ids": [
+        "isolation_same_tenant_read"
+      ],
+      "expected_hit_ids": [
+        "isolation_same_tenant_read"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "same_tenant_list_leaks",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "列表只按租户过滤、未限制 userId，同租户互相可见。",
+      "killed": true,
+      "hit_ids": [
+        "isolation_same_tenant_list"
+      ],
+      "expected_hit_ids": [
+        "isolation_same_tenant_list"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "cross_tenant_response_differs",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "异租户读 A 记录与读不存在记录的 404 提示不一致。",
+      "killed": true,
+      "hit_ids": [
+        "isolation_cross_tenant_read_equivalence"
+      ],
+      "expected_hit_ids": [
+        "isolation_cross_tenant_read_equivalence"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "cross_tenant_count_leaks",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "异租户 C 的列表未按租户隔离，返回其他租户记录。",
+      "killed": true,
+      "hit_ids": [
+        "isolation_cross_tenant_counts",
+        "isolation_account_switch"
+      ],
+      "expected_hit_ids": [
+        "isolation_cross_tenant_counts",
+        "isolation_account_switch"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "pagination_out_of_range_returns_data",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "越界页返回首页数据而非空数组。",
+      "killed": true,
+      "hit_ids": [
+        "history_pagination_bounds"
+      ],
+      "expected_hit_ids": [
+        "history_pagination_bounds"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "pagination_sort_reversed",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "历史排序改为升序（同毫秒 runId 非降序）。",
+      "killed": true,
+      "hit_ids": [
+        "history_same_millisecond_order"
+      ],
+      "expected_hit_ids": [
+        "history_same_millisecond_order"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "pagination_invalid_accepted",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "非法分页参数被静默接受（200）。",
+      "killed": true,
+      "hit_ids": [
+        "history_pagination_invalid"
+      ],
+      "expected_hit_ids": [
+        "history_pagination_invalid"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "list_includes_result",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "成功记录的列表摘要包含 result 字段。",
+      "killed": true,
+      "hit_ids": [
+        "history_success_semantics"
+      ],
+      "expected_hit_ids": [
+        "history_success_semantics"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "failure_detail_includes_result",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "失败详情包含 result 字段。",
+      "killed": true,
+      "hit_ids": [
+        "history_failure_semantics"
+      ],
+      "expected_hit_ids": [
+        "history_failure_semantics"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "uuid_format_not_400",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "非标准 UUID 详情路径返回 404 而非 400 INVALID_INPUT。",
+      "killed": true,
+      "hit_ids": [
+        "history_uuid_detail_rules"
+      ],
+      "expected_hit_ids": [
+        "history_uuid_detail_rules"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "downstream_500_mis_mapped",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "下游 500 被透传为 500 而非 502 SIMULATION_BAD_RESPONSE。",
+      "killed": true,
+      "hit_ids": [
+        "fault_downstream_mapping"
+      ],
+      "expected_hit_ids": [
+        "fault_downstream_mapping"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "recovery_retry_no_new_record",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "失败后恢复重试成功，但不新增成功历史记录。",
+      "killed": true,
+      "hit_ids": [
+        "fault_recovery_retry"
+      ],
+      "expected_hit_ids": [
+        "fault_recovery_retry"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "restart_loses_history",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "重启后丢失已持久化的历史。",
+      "killed": true,
+      "hit_ids": [
+        "restart_persistence"
+      ],
+      "expected_hit_ids": [
+        "restart_persistence"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "multiplier_calculation_wrong",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "求解端忽略倍率，始终按 1.0 计算数值。",
+      "killed": true,
+      "hit_ids": [
+        "run_multiplier_1_25_values"
+      ],
+      "expected_hit_ids": [
+        "run_multiplier_1_25_values"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    },
+    {
+      "name": "default_multiplier_wrong",
+      "label": "synthetic_selfcheck",
+      "counts_as_real": false,
+      "description": "省略 loadFactor 时错误地按 0.5 计算与回显。",
+      "killed": true,
+      "hit_ids": [
+        "run_multiplier_1_0_values"
+      ],
+      "expected_hit_ids": [
+        "run_multiplier_1_0_values"
+      ],
+      "missed_expected_ids": [],
+      "unexpected_hit_ids": []
+    }
+  ],
+  "mutants_total": 22,
+  "mutants_killed": 22,
+  "all_passed": true
+}

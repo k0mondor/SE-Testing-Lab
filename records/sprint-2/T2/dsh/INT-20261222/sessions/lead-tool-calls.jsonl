@@ -1,0 +1,37 @@
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "pwd; ls records/sprint-2/T2/dsh; ls agent-team", "result": "ok", "note": "导航：确认工作目录与允许目录；未读取被禁内容"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "ls records/sprint-2/T2/dsh/task-packets", "result": "ok", "note": "只列文件名"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "read", "target": "task-packets/INT.md; INT-首次判断.csv; 真实用例模板.csv; agent-team/evidence_runner.py", "result": "ok", "note": "白名单输入"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "read", "target": "docs/team-plan/05-functional-testing.md; docs/simulation-contract-v2.md", "result": "ok", "note": "白名单输入"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "ls -la 顶层; lsof 监听端口; ps 进程", "result": "ok", "note": "环境基线：无 Core/DB/求解服务监听，无 java 进程"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "git rev-parse HEAD（失败）; ls app/deploy/tests; 工具链探测", "result": "partial", "note": "git 因注入配置报错；另取到 docker/java/node/python 可用性，mvn 缺失"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "检查 GIT_* 变量名; env -u GIT_CONFIG_COUNT git rev-parse HEAD", "result": "ok", "note": "取提交 SHA 090deff7a42f4bfe006a89139312aa722c64fa4d；未输出密钥值"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "git status --short; git branch --show-current; docker info", "result": "ok", "note": "分支 test/26-functional-sprint2；Docker daemon 不可达"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "ls tests/e2e tests/final tests/fixtures app/script app/deliverable meterials", "result": "ok", "note": "仅列目录，未读取禁止文件"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "列 DSH/会话相关环境变量名", "result": "ok", "note": "确认 DSH_SESSION_ID 可用；未读取密钥"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "echo DSH_SESSION_ID/DSH_HOME/DSH_INSTALL_DIR/DSH_PROFILE/DSH_WEB_URL", "result": "ok", "note": "DSH_HOME 位于 .runtime；未读取该目录内容"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "command -v dsh; dsh --help", "result": "ok", "note": "无 dsh CLI；未读取 .runtime"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "ls meterials/code meterials/docs tests/fixtures/simulation; docker context ls", "result": "ok", "note": "仅目录探测；Docker Desktop 已安装但 daemon 未运行"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "python3 socket bind 127.0.0.1:0", "result": "ok", "note": "回环绑定可用；环境变量 CODEX_SANDBOX_NETWORK_DISABLED=1"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "bash", "target": "mkdir 证据目录; 记录模板/输入 SHA; evidence_runner init", "result": "ok", "note": "init 退出码 0，stage=initialized；未覆盖模板"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "subagent", "target": "requirements-role (requirements-analyst)", "result": "started", "note": "需求/角色决策/测试设计"}
+{"time": "2026-12-22T07:37:57Z", "role": "lead", "tool": "subagent", "target": "tester-role (test-engineer)", "result": "started", "note": "首次独立盲判 INT-01~INT-04"}
+{"time": "2026-12-22T07:40:20Z", "role": "lead", "tool": "bash", "target": "核验 tester 两次写入的首判 CSV 哈希/字节一致、模板未变；写 first-output/SEALED.txt", "result": "ok", "note": "盲判已封存：d50be342…，模板 d2159d8a… 未变"}
+{"time": "2026-12-22T07:40:20Z", "role": "lead", "tool": "bash", "target": "读取 requirements/requirements.md、role-decisions.csv、test-design.md、handoffs 并复核", "result": "ok", "note": "8条需求194汉字、7角色表、测试设计覆盖所需范围"}
+{"time": "2026-12-22T07:40:20Z", "role": "lead", "tool": "bash", "target": "evidence_runner requirements + handoff(requirements→developer/tester)", "result": "ok", "note": "stage=requirements；两次 handoff 已记录"}
+{"time": "2026-12-22T07:40:20Z", "role": "lead", "tool": "subagent", "target": "developer-role (developer)", "result": "started", "note": "TDD：先仅写验收测试，待 lead 跑 red"}
+{"time": "2026-12-22T07:50:59Z", "role": "lead", "tool": "read", "target": "harness/tests/test_int_harness.py（660行）", "result": "ok", "note": "复核验收测试：25检查/22变异/真实模式阻塞"}
+{"time": "2026-12-22T07:50:59Z", "role": "lead", "tool": "send_message", "target": "developer-role：3项补充（严格键集、5s/2s默认、UUID大小写）", "result": "ok", "note": "测试修订 v1→v2；diff +33/-0"}
+{"time": "2026-12-22T07:50:59Z", "role": "lead", "tool": "read", "target": "changes/developer-tests-v1-to-v2.diff；测试哈希", "result": "ok", "note": "测试冻结前复核通过；hash 611fa8e3…"}
+{"time": "2026-12-22T07:50:59Z", "role": "lead", "tool": "bash", "target": "evidence_runner red", "result": "ok", "note": "exit 0→stage=red-review，test exit=1；stderr=ModuleNotFoundError: int_harness；非环境/测试错误"}
+{"time": "2026-12-22T07:50:59Z", "role": "lead", "tool": "bash", "target": "evidence_runner confirm-red --note 核实真实功能未实现；测试哈希冻结", "result": "ok", "note": "stage=red；测试冻结"}
+{"time": "2026-12-22T07:50:59Z", "role": "lead", "tool": "send_message", "target": "developer-role：实现 int_harness.py，不改测试，本地跑通后停", "result": "started", "note": "进入实现段"}
+{"time": "2026-12-22T07:56:21Z", "role": "lead", "tool": "send_message", "target": "tester-role：requirements 就绪；并行起草 real-cases-draft.csv + 环境就绪探测", "result": "started", "note": "不执行真实用例，待 green 后执行"}
+{"time": "2026-12-22T08:09:59Z", "role": "lead", "tool": "bash", "target": "evidence_runner handoff(developer→tester)", "result": "ok", "note": "handoff 已记录"}
+{"time": "2026-12-22T08:09:59Z", "role": "lead", "tool": "bash", "target": "cd harness && python3 -B int_harness.py --selfcheck --result-file ../logs/harness-selfcheck.json", "result": "ok", "note": "exit 0；synthetic_selfcheck；参考 25/25、变异 22/22；counts_as_real=false"}
+{"time": "2026-12-22T08:09:59Z", "role": "lead", "tool": "read", "target": "harness/README.md；changes/README.md；real-cases.csv；real-run/README.md 等", "result": "ok", "note": "复核工装用法、变更差异与真实执行结果"}
+{"time": "2026-12-22T08:09:59Z", "role": "lead", "tool": "bash", "target": "核验 real-cases.csv 26行/25阻塞/1未执行/0通过/0失败；核验两次 real exit=1、25阻塞；核验首判/模板哈希未变", "result": "ok", "note": "真实执行无通过/失败；根首判=first-output；模板未变"}
+{"time": "2026-12-22T08:09:59Z", "role": "lead", "tool": "send_message", "target": "tester-role：修正 INT22-05/06/09‘隔离实例green’措辞为‘就绪’", "result": "ok", "note": "定稿 hash ab98e4b2…；草稿保留"}
+{"time": "2026-12-22T08:09:59Z", "role": "lead", "tool": "bash", "target": "生成 changes/real-cases-v1-to-final.diff（diff退出1=有差异）", "result": "ok", "note": "27增/27删；草稿→定稿差异留存"}
+{"time": "2026-12-22T08:09:59Z", "role": "lead", "tool": "write", "target": "manual-review.md；sessions/session-ids.json", "result": "ok", "note": "人工复核通过；四角色会话ID归档"}
+{"time": "2026-12-22T08:10:44Z", "role": "lead", "tool": "bash", "target": "evidence_runner handoff(tester→lead)；deliver requirements/developer/tester；finalize", "result": "ok", "note": "handoff 4次；交付 8/12/35 文件哈希校验；stage=ready-for-human、finalized=true；report.md 生成"}
+{"time": "2026-12-22T08:10:44Z", "role": "lead", "tool": "write", "target": "INT-report.md；manual-review.md；sessions/lead.md；sessions/session-ids.json", "result": "ok", "note": "最终报告与四角色会话归档"}

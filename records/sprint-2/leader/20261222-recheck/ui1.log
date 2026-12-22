@@ -1,0 +1,25 @@
+PASS UI 0.5 0.999600 15.0753 true 2cee2933-270a-4aca-92ba-dbaa778775bf
+PASS UI 1.5 0.998798 45.2623 7f745954-b949-475d-ab08-7dcf64c2268b
+PASS UI 1.25 0.998998 37.7110 84bafd46-31cd-400d-8d8a-2d40bc1fc3e1
+PASS UI 0.75 0.999399 22.6175 8ae9c11c-88a5-4aea-8f00-5e1c796c7429
+PASS UI 1 0.999199 30.1627 7459f94e-8005-4462-a460-9ffe86ca3ca6
+PASS UI 1 0.999199 30.1627 f1fb9067-456a-41ca-813d-e057107691a8
+PASS detail
+outage HTTP 504
+failure history SIMULATION_TIMEOUT 96e56a16-bc9c-4b30-abcd-b5f5ba489287
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByText(/仿真请求超时，请重试|仿真服务暂不可用，请稍后重试/).first() to be visible
+
+    at <HOME>\Desktop\软测\S2-leader\PR57-recheck\browser.mjs:94:60 {
+  log: [
+    '  - waiting for getByText(/仿真请求超时，请重试|仿真服务暂不可用，请稍后重试/).first() to be visible'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.19.0

@@ -1,0 +1,35 @@
+API temperature 42
+row temperature 1
+temperature
+整数
+42
+2026-12-22 15:55:44
+删除
+API temperature 43
+row temperature 1
+temperature
+整数
+43
+2026-12-22 15:55:49
+删除
+row doubled 1
+doubled
+整数
+120
+2026-12-22 15:53:18
+删除
+PASS UI 42/43/120
+PASS protected page requires login after logout
+assign 200 customer device and telemetry 200 200
+row temperature 1
+temperature
+整数
+43
+2026-12-22 15:55:49
+删除
+PASS customer assigned
+Traceback (most recent call last):
+File "<HOME>\Desktop\软测\x-reg\device.py", line 19, in <module>
+assert c==200 and (a1==a2==200 if action=='assign' else all(x in [403,404] for x in (a1,a2)))
+AssertionError
+Command failed: python -B x-reg/device.py 441 remove

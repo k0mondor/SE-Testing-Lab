@@ -1,0 +1,17 @@
+用例ID,修订后独立预期,组长复验实际,复验状态,证据
+Y-R-01,省略倍率按契约默认值1.0成功并写入历史,默认倍率成功且结果/历史一致,通过,leader/20261222-recheck/final.log
+Y-R-02,倍率1.5合法并按reference_values(1.5)复算,边界值成功且数值核对通过,通过,leader/20261222-recheck/final.log
+Y-R-03,倍率1.51返回400且不增加历史,非法请求拒绝且历史不增加,通过,leader/20261222-recheck/final.log
+Y-R-04,倍率0.5合法并按reference_values(0.5)复算,边界值成功且数值核对通过,通过,leader/20261222-recheck/final.log
+Y-R-05,倍率0.49返回400且不增加历史,非法请求拒绝且历史不增加,通过,leader/20261222-recheck/final.log
+Y-R-06,字符串倍率返回400且不增加历史,INVALID_INPUT且历史不增加,通过,leader/20261222-recheck/final.log
+Y-R-07,布尔倍率返回400且不增加历史,INVALID_INPUT且历史不增加,通过,leader/20261222-recheck/final.log
+Y-R-08,null倍率返回400且不增加历史,INVALID_INPUT且历史不增加,通过,leader/20261222-recheck/final.log
+Y-R-09,非有限倍率按契约返回400且不增加历史,INVALID_INPUT且历史不增加,通过,leader/20261222-recheck/final.log
+Y-R-10,非法后合法仅合法请求增加历史,历史增量和状态符合预期,通过,leader/20261222-recheck/final.log
+Y-R-11,合法/非法/合法交替请求互不污染,交替请求结果和历史一致,通过,leader/20261222-recheck/final.log
+Y-R-12,重复合法请求各生成独立记录,重复请求不丢失不串值,通过,leader/20261222-recheck/final.log
+Y-R-13,并发合法请求各自返回正确结果和唯一ID,同步屏障并发通过且无串值,通过,leader/20261222-recheck/final.log
+Y-R-14,按节点ID核对原值、结果和页面电压（p.u.）,节点数值/单位/历史一致,通过,leader/20261222-recheck/final.log； leader/20261222-recheck/ui2.log
+Y-R-15,按线路ID核对原值、结果和页面负载率（%）,线路数值/单位/历史一致,通过,leader/20261222-recheck/final.log； leader/20261222-recheck/ui2.log
+Y-R-16,工程师角色可登录并成功运行,工程师入口授权和结果历史通过,通过,leader/20261222-recheck/final.log

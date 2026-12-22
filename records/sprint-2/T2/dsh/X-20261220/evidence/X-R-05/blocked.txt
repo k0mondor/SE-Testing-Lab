@@ -1,0 +1,65 @@
+# X-R-05 运行时阻塞取证
+
+- 任务：S2-4号-X-20261220；执行者：tester
+- 执行状态：阻塞（未执行）
+- 边界：仅只读探针；未登录、未创建/发布/绑定规则链、未上报数据、未启停容器。
+- 环境变量探测仅统计匹配的变量名数量，不读取/打印任何值；grep -c 无匹配时退出 1。
+- 环境变量匹配模式：SCONNECT|TENANT|DEVICE|TOKEN|CREDENTIAL|^TB_|^AUTH。
+
+## 只读探测
+
+$ date '+%Y-%m-%dT%H:%M:%S%z'
+2026-12-20T23:07:19+0800
+[exit_code=0]
+
+$ curl -sS -i --max-time 5 http://127.0.0.1:28280/api/noauth/setup/state
+HTTP/1.1 200 
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+Cross-Origin-Opener-Policy: same-origin
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sun, 20 Dec 2026 15:07:19 GMT
+
+{"status":"READY"}
+[exit_code=0]
+
+$ curl -sS --max-time 3 -o /dev/null -w 'HTTP_STATUS=%{http_code}\n' http://127.0.0.1:28081/
+curl: (7) Failed to connect to 127.0.0.1 port 28081 after 0 ms: Couldn't connect to server
+HTTP_STATUS=000
+[exit_code=7]
+
+$ docker ps --format '{{.Names}} {{.Ports}}' | LC_ALL=C sort
+deploy-console-1 127.0.0.1:28100->3001/tcp
+deploy-core-1 127.0.0.1:28280->28280/tcp
+deploy-simulation-1 8080/tcp
+enterprise-approval-system-api-1 0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+enterprise-approval-system-db-1 0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+enterprise-approval-system-web-1 0.0.0.0:3000->80/tcp, [::]:3000->80/tcp
+sconnect-cassandra-1 0.0.0.0:28253->9042/tcp, [::]:28253->9042/tcp
+sconnect-kafka-1-1 0.0.0.0:28254->9092/tcp, [::]:28254->9092/tcp
+sconnect-kafka-2-1 0.0.0.0:28255->9093/tcp, [::]:28255->9093/tcp
+sconnect-kafka-3-1 0.0.0.0:28256->9094/tcp, [::]:28256->9094/tcp
+sconnect-mailpit-1 0.0.0.0:28257->1025/tcp, [::]:28257->1025/tcp, 0.0.0.0:28258->8025/tcp, [::]:28258->8025/tcp
+sconnect-postgres-1 0.0.0.0:28250->5432/tcp, [::]:28250->5432/tcp
+sconnect-redis-1 0.0.0.0:28251->6379/tcp, [::]:28251->6379/tcp
+sconnect-zookeeper-1 0.0.0.0:28252->2181/tcp, [::]:28252->2181/tcp
+sharp_hawking 
+[exit_code=0]
+
+$ env | cut -d= -f1 | grep -Eic 'SCONNECT|TENANT|DEVICE|TOKEN|CREDENTIAL|^TB_|^AUTH'
+0
+[exit_code=1]
+
+## 阻塞判定
+
+- 候选共享 core 为 `READY`，但 HTTP transport `127.0.0.1:28081` 连接失败（curl 退出 7、`HTTP_STATUS=000`）；没有规则链输入/上报通道。
+- 本轮未发现专用租户管理员/设备凭据环境变量（匹配数 0）；未读取凭据文件、未登录，无法取得规则链创建/发布/绑定权限或设备凭据，未创建任何规则链。
+- 未发现独立原版 4.4.1 实例/地址；运行时版本/固定目标未确认（见 `evidence/X-R-03/blocked.txt` 的 actuator info 与 HEAD 探测）。
+- 依 requirements X-R-05 阻塞判据：HTTP transport 未运行、无原版实例、无专用管理员/设备凭据或规则链权限、版本/SHA 未确认，记 **阻塞/未执行**，不得记通过；JS 已知缺口与告警生命周期均未实测。

@@ -1,6 +1,8 @@
 # Sprint 2 运行索引
 
-2026-12-15 首次登记。按 [R09/T09](../../docs/requirements.md) 跟踪负载倍率。当前仅有模块候选和容器内复跑，尚未形成完整业务版本。
+2026-12-15 首次登记。按 [R09/T09](../../docs/requirements.md) 跟踪负载倍率。最新进度见[阶段验收报告及 Agent 度量](leader/20261222-review/README.md)，[4.4.3 已限定范围签收](../../docs/sprint2-report.md)。
+
+[组长补充复验 · 2026-12-22](leader/20261222-recheck/README.md) 覆盖三账号、Y 线 16 组接口、分页、浏览器与停服恢复。INT 会话已提交，另见[原版对照与两项失败](leader/20261222-review/baseline/README.md)。
 
 | 任务与作者 | 版本和材料 | 状态 |
 |---|---|---|
@@ -9,7 +11,7 @@
 | E2 凭据与采集异常 · 5 号 VanadisssSSS | [#23](https://github.com/k0mondor/SE-Testing-Lab/issues/23) · `7f7aeaa` · [首轮报告](E2/20261216-evidence/report.md) · [执行证据](E2/20261216-evidence/evidence/commands.md) · [清单](E2/20261216-evidence/evidence/SHA256SUMS.txt) | 新增 13 项、采集回归 4 项通过。主分支 96 份文本中 4 处提示已核对。原始输出需另行脱敏。依赖、性能、恢复及切换验证待补。 |
 | B2 后端 · 2 号 | [Issue #26](https://github.com/k0mondor/SE-Testing-Lab/issues/26) · [PR #27](https://github.com/k0mondor/SE-Testing-Lab/pull/27) · `feat/26-sprint2-history` · [实现与真实验收](B2/20261217-sprint2/README.md) · [接口和限制](../../docs/backend-sprint2.md) · [DSH 四角色](../../records/sprint-2/B2/20261217-sprint2/dsh/README.md) | 已提交 PR、请求组长 review。真实 S1 倍率对照、双租户三人隔离、历史失败留档、同时间戳分页、空库安装与 4.4.1.0 旧库自动升级通过；最终 8 类 32 项模块测试通过，DSH R2 独立复跑 4 类 23 项通过。依赖草稿 PR #18，尚未由组长或同学 4/5 独立验收。 |
 | B2 联验反馈 · 2 号 | [Issue #31](https://github.com/k0mondor/SE-Testing-Lab/issues/31) · [Issue #30](https://github.com/k0mondor/SE-Testing-Lab/issues/30) · [PR #27](https://github.com/k0mondor/SE-Testing-Lab/pull/27) · [修复与实测](B2/20261218-review-fixes/README.md) · [接口说明](../../docs/backend-feedback-20261218.md) · [DSH 复核](../../records/sprint-2/B2/20261218-review-fixes/dsh/README.md) | 建号类型错误修复前真实500泄漏、修复后安全400；403/正常建号/激活登录及账号计数通过。停服分类实测：回环关闭立即503，不回应地址约5秒504，保持G0并增加脱敏分类日志。最终37项父回归通过，DSH独立复跑24项通过；Docker最终环境由同学5继续复验。 |
-| E2 非功能与升级复验 · 5 号 VanadisssSSS | [#23](https://github.com/k0mondor/SE-Testing-Lab/issues/23) · `2e1db8d` · [验证报告](E2/20261219-nonfunctional/report.md) · [安全证据](E2/20261219-nonfunctional/evidence/security.json) · [性能证据](E2/20261219-nonfunctional/evidence/performance.json) · [恢复证据](E2/20261219-nonfunctional/evidence/resilience.json) · [清单](E2/20261219-nonfunctional/evidence/SHA256SUMS.txt) | 定位并修复 `deploy/compose.core.yml` 缺少 `--install.data_dir` 导致 `4.4.1.0 -> 4.4.2.0` 自动迁移未执行的问题；SEC-01/02/03 全部通过（16/16 无泄漏）；PERF-01 4/8 并发饱和于 6.37 RPS（0% 错误），PERF-02 505 条记录 8 并发达 28.41 RPS；REC-01 仿真停启 4.60 s 首次恢复（7.45 s 连续 3 次成功，停服期复现 504、启动期 503），REC-02 core 重启 53.82 s 恢复且数据完整；HA-01 单副本登记为 BLOCKED。 |
-| T2 独立系统验证 · 4 号 Xx0xX17 | 本分支 `tests/e2e/verify_t2_contract.py` · [T2记录](T2/README.md) | 已提交真实 Core 复验入口，覆盖倍率、非法输入、历史、分页和双租户详情隔离；真实执行待统一候选账号，不把依赖成员结果计入本项。 |
+| E2 非功能与升级复验 · 5 号 VanadisssSSS | [#23](https://github.com/k0mondor/SE-Testing-Lab/issues/23) · `2e1db8d` · [验证报告](E2/20261219-nonfunctional/report.md) · [安全证据](E2/20261219-nonfunctional/evidence/security.json) · [性能证据](E2/20261219-nonfunctional/evidence/performance.json) · [恢复证据](E2/20261219-nonfunctional/evidence/resilience.json) · [原清单](E2/20261219-nonfunctional/evidence/SHA256SUMS.txt) · [Git 字节清单](https://github.com/k0mondor/SE-Testing-Lab/blob/7dce44de1061cb990e75c0efe40d3f39ef6c8a79/records/sprint-3/E3/20261220-preflight/E2-git-SHA256SUMS.txt) · [校验及 REC-01 补验说明](https://github.com/k0mondor/SE-Testing-Lab/blob/7dce44de1061cb990e75c0efe40d3f39ef6c8a79/records/sprint-3/E3/20261220-integration/report.md) | 定位并修复 `deploy/compose.core.yml` 缺少 `--install.data_dir` 导致 `4.4.1.0 -> 4.4.2.0` 自动迁移未执行的问题；SEC-01/02/03 全部通过（16/16 无泄漏）；PERF-01 4/8 并发饱和于 6.37 RPS（0% 错误），PERF-02 505 条记录 8 并发达 28.41 RPS；REC-01 仿真停启 4.60 s 首次恢复（7.45 s 连续 3 次成功，停服期复现 504、启动期 503），REC-02 core 重启 53.82 s 恢复且数据完整；HA-01 单副本登记为 BLOCKED。 |
+| T2 独立系统验证 · 4 号 Xx0xX17 | [测试报告](T2/report.md) · [三线 DSH](T2/dsh-index.md) · [FINAL 初稿](T2/FINAL-draft.md) | X/Y/INT 会话及 12 条首次判断已归档。本人执行与组长复验分列。INT 真实用例 25 阻塞、1 未执行。 |
 
-Sprint 2 的 T2 测试入口已合入 #43，独立实测和过程材料由 [#54](https://github.com/k0mondor/SE-Testing-Lab/issues/54) 跟踪。E2 已完成单副本基线，HA-01 仍阻塞。阶段签收待组长复核。
+Sprint 2 的 T2 测试入口已合入 #43，独立实测和过程材料由 [#54](https://github.com/k0mondor/SE-Testing-Lab/issues/54) 跟踪。E2 已完成单副本基线，HA-01 仍阻塞。签收范围及例外见上方签收记录。

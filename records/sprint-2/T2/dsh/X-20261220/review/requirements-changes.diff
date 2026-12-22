@@ -1,0 +1,10 @@
+--- records/sprint-2/T2/dsh/X-20261220/review/requirements-draft.before.md	2026-12-20 23:05:27
++++ records/sprint-2/T2/dsh/X-20261220/requirements.md	2026-12-20 23:05:27
+@@ -3,6 +3,7 @@
+ - 需求角色/会话：requirements；`DSH_SESSION_ID=985e79b2-0834-41db-b531-1e3e32508c4d`
+ - 任务书：`S2-537762a-X`（`发给4号/X.md`）；参考 `docs/team-plan/05-functional-testing.md`、`docs/testing.md`、`tests/baseline/README.md`、`tests/baseline/scope.md`、`tests/baseline/cases.md`、`tests/fixtures/README.md`。
+ - 版本对照：原版 SConnect 4.4.1 = `meterials/code`（只读），基线锚点 `6571b22df72030b6defaa6fe4d2ed2ed72510346`；候选 = `app`，**实际 HEAD 由 tester 执行时记录并核对固定目标，本文件不写死候选 SHA 为已验证结论**。版本映射：Maven `4.4.2-SNAPSHOT`、迁移 `4.4.2.0`、课程 `4.4.3`（`docs/simulation-contract-v2.md`）；版本/SHA 不符→停止相关项并记阻塞。
++- **PM 人工复核补记（执行前）**：独立预期与四结论判据可判定；运行类前置条件明确，缺原版实例/专用凭据/HTTP transport 记阻塞；X-01~X-04 独立推导为无效/证据不足/无效/通过，与 tester 封存盲判一致但未据其修改。执行时工作区 HEAD 由 tester 记录，若与任务标注 `S2-537762a-X` 或阶段2候选 `be66b19` 不同，须在结果与报告中注明“仅当前工作区静态对照”，不宣称阶段2候选运行时通过。其余用例与边界保留。
+ - 边界：不读 `first-output/` 盲判；历史记录、其他成员记录、合成 X-01~X-04 均不计入本次系统通过数；不改 `meterials`、不提交/推送 Git、不猜密码/不爆破/不重置共享账号；故障注入仅限隔离实例。本文件只定义用例、独立预期与判据；实际、执行状态、原始证据、缺陷ID、复测、退出码、证据路径由 tester 实测后另存，不覆盖本草案。
+ - 运行时预判（只读，非执行结果）：候选共享 core `:28280`、console `:28100` 有监听；HTTP transport `:28081` 无监听；无原版 4.4.1 实例、无专用凭据 → X-R-03~06 当前按阻塞处理；X-R-01/02、X-R-07/08 离线可执行，实际状态以 tester 实测为准。
+ 

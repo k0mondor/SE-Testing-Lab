@@ -1,0 +1,94 @@
+# X-R-03 运行时阻塞取证
+
+- 任务：S2-4号-X-20261220；执行者：tester
+- 执行状态：阻塞（未执行）
+- 边界：仅只读 GET、进程/端口/环境变量名查询；未登录、未猜密码、未写业务数据、未启停容器。
+- 环境变量探测仅统计匹配的变量名数量，不读取/打印任何值；grep -c 无匹配时退出 1。
+- 环境变量匹配模式：SCONNECT|TENANT|DEVICE|TOKEN|CREDENTIAL|^TB_|^AUTH。
+
+## 只读探测
+
+$ date '+%Y-%m-%dT%H:%M:%S%z'
+2026-12-20T23:07:19+0800
+[exit_code=0]
+
+$ curl -sS -i --max-time 5 http://127.0.0.1:28280/api/noauth/setup/state
+HTTP/1.1 200 
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+Cross-Origin-Opener-Policy: same-origin
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sun, 20 Dec 2026 15:07:19 GMT
+
+{"status":"READY"}
+[exit_code=0]
+
+$ curl -sS -i --max-time 5 http://127.0.0.1:28100/api/noauth/setup/state
+HTTP/1.1 200 OK
+vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+x-content-type-options: nosniff
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+cross-origin-opener-policy: same-origin
+referrer-policy: strict-origin-when-cross-origin
+content-type: application/json
+date: Sun, 20 Dec 2026 15:07:19 GMT
+connection: close
+Transfer-Encoding: chunked
+
+{"status":"READY"}
+[exit_code=0]
+
+$ curl -sS --max-time 5 http://127.0.0.1:28280/actuator/info
+{"git":{"branch":"test/26-functional-sprint2","commit":{"id":"2099565","time":"2026-12-20T08:34:50Z"}},"build":{"artifact":"application","name":"SConnect Server Application","time":"2026-12-20T12:52:07.056Z","version":"4.4.2-SNAPSHOT","group":"com.sconnect"}}
+[exit_code=0]
+
+$ env -u GIT_CONFIG_COUNT GIT_OPTIONAL_LOCKS=0 git rev-parse HEAD
+55932a94a6ad3f0852689353af19301a8d302fb5
+[exit_code=0]
+
+$ docker ps --format '{{.Names}} {{.Ports}}' | LC_ALL=C sort
+deploy-console-1 127.0.0.1:28100->3001/tcp
+deploy-core-1 127.0.0.1:28280->28280/tcp
+deploy-simulation-1 8080/tcp
+enterprise-approval-system-api-1 0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+enterprise-approval-system-db-1 0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+enterprise-approval-system-web-1 0.0.0.0:3000->80/tcp, [::]:3000->80/tcp
+sconnect-cassandra-1 0.0.0.0:28253->9042/tcp, [::]:28253->9042/tcp
+sconnect-kafka-1-1 0.0.0.0:28254->9092/tcp, [::]:28254->9092/tcp
+sconnect-kafka-2-1 0.0.0.0:28255->9093/tcp, [::]:28255->9093/tcp
+sconnect-kafka-3-1 0.0.0.0:28256->9094/tcp, [::]:28256->9094/tcp
+sconnect-mailpit-1 0.0.0.0:28257->1025/tcp, [::]:28257->1025/tcp, 0.0.0.0:28258->8025/tcp, [::]:28258->8025/tcp
+sconnect-postgres-1 0.0.0.0:28250->5432/tcp, [::]:28250->5432/tcp
+sconnect-redis-1 0.0.0.0:28251->6379/tcp, [::]:28251->6379/tcp
+sconnect-zookeeper-1 0.0.0.0:28252->2181/tcp, [::]:28252->2181/tcp
+sharp_hawking 
+[exit_code=0]
+
+$ env | cut -d= -f1 | grep -Eic 'SCONNECT|TENANT|DEVICE|TOKEN|CREDENTIAL|^TB_|^AUTH'
+0
+[exit_code=1]
+
+$ test -d app/deliverable/webconsole/src/node_modules/@playwright/test
+(no output)
+[exit_code=1]
+
+$ command -v playwright
+(no output)
+[exit_code=1]
+
+## 阻塞判定
+
+- 候选共享 core `127.0.0.1:28280` 与 console `127.0.0.1:28100` 的 `/api/noauth/setup/state` 均为 HTTP 200 `READY`（见上）。
+- 未发现独立原版 4.4.1 实例/地址；仅见候选共享服务，无法按 X-R-03 在两侧隔离实例逐项对照。
+- core 运行时自报 `build.version=4.4.2-SNAPSHOT`、`build.commit=2099565`，与当前工作区 HEAD `55932a94a6ad3f0852689353af19301a8d302fb5` 不同；运行时版本/固定目标未确认。
+- 本轮未发现专用租户管理员凭据环境变量（匹配数 0）；未读取凭据文件、未尝试登录。Playwright 包目录不存在（test -d 退出 1）且无 `playwright` 命令，无法完成真实浏览器登录/退出/受保护路由检查。
+- 依 requirements X-R-03 阻塞判据：无原版隔离实例、无专用凭据、版本/SHA 未确认、浏览器不可用，记 **阻塞/未执行**，不得记通过；未发送登录请求。

@@ -1,0 +1,5 @@
+T2 independent contract checks
+history scan: 1370 unique records on 14 pages
+visibility checks: same-tenant and cross-tenant passed
+run/factor/input/history checks: passed
+exit code: 0

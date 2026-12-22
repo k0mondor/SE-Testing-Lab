@@ -1,0 +1,11 @@
+test_every_template_handler_is_defined (test_ui_contract.HandlerWiringTest.test_every_template_handler_is_defined) ... ok
+test_api_imports_resolve (test_ui_contract.ImportWiringTest.test_api_imports_resolve) ... ok
+test_the_report_page_uses_the_scheduler_api (test_ui_contract.ImportWiringTest.test_the_report_page_uses_the_scheduler_api) ... ok
+test_every_route_module_points_at_files_that_exist (test_ui_contract.RouterWiringTest.test_every_route_module_points_at_files_that_exist) ... ok
+test_the_report_page_is_routed (test_ui_contract.RouterWiringTest.test_the_report_page_is_routed) ... ok
+test_translations_exist_for_every_key_the_console_uses (test_ui_contract.TranslationWiringTest.test_translations_exist_for_every_key_the_console_uses) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.100s
+
+OK

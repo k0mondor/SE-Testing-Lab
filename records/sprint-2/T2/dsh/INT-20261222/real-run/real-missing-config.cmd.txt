@@ -1,0 +1,1 @@
+cd harness && env -u INT_BASE_URL -u INT_TOKEN_A -u INT_TOKEN_B -u INT_TOKEN_C -u INT_TOKEN_SYSTEM_ADMIN -u INT_TOKEN_TENANT_ADMIN -u INT_TOKEN_USER python3 -B int_harness.py --real --result-file ../real-run/real-missing-config.json

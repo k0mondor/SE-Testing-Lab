@@ -1,0 +1,242 @@
+test_blind_pair_identical_and_wellformed (test_y_gate.BlindSealGate.test_blind_pair_identical_and_wellformed) ... ok
+test_blind_template_blank_and_unchanged (test_y_gate.BlindSealGate.test_blind_template_blank_and_unchanged) ... ok
+test_real_template_unchanged (test_y_gate.BlindSealGate.test_real_template_unchanged) ... ok
+test_handoffs (test_y_gate.DeliverablesGate.test_handoffs) ... FAIL
+test_manual_review (test_y_gate.DeliverablesGate.test_manual_review) ... FAIL
+test_readme_and_diffs (test_y_gate.DeliverablesGate.test_readme_and_diffs) ... FAIL
+test_session_export (test_y_gate.DeliverablesGate.test_session_export) ... FAIL
+test_sessions (test_y_gate.DeliverablesGate.test_sessions) ... FAIL
+test_expected_matches_design (test_y_gate.FinalCsvGate.test_expected_matches_design) ... FAIL
+test_fields_nonempty_and_evidence_paths_exist (test_y_gate.FinalCsvGate.test_fields_nonempty_and_evidence_paths_exist) ... FAIL
+test_header_and_rows (test_y_gate.FinalCsvGate.test_header_and_rows) ... FAIL
+test_ids_unique_and_one_to_one (test_y_gate.FinalCsvGate.test_ids_unique_and_one_to_one) ... FAIL
+test_no_synthetic_rows (test_y_gate.FinalCsvGate.test_no_synthetic_rows) ... FAIL
+test_statuses (test_y_gate.FinalCsvGate.test_statuses) ... FAIL
+test_oracle_alternate (test_y_gate.OracleGate.test_oracle_alternate) ... ok
+test_oracle_bounds (test_y_gate.OracleGate.test_oracle_bounds) ... ok
+test_oracle_concurrent (test_y_gate.OracleGate.test_oracle_concurrent) ... ok
+test_oracle_id_distinction (test_y_gate.OracleGate.test_oracle_id_distinction) ... ok
+test_oracle_page_unit (test_y_gate.OracleGate.test_oracle_page_unit) ... ok
+test_oracle_repeat (test_y_gate.OracleGate.test_oracle_repeat) ... ok
+test_oracle_types (test_y_gate.OracleGate.test_oracle_types) ... ok
+test_check_commands_tsv (test_y_gate.RunnableChecksGate.test_check_commands_tsv) ... FAIL
+test_checks_all_pass_and_ids (test_y_gate.RunnableChecksGate.test_checks_all_pass_and_ids) ... FAIL
+test_env_probe (test_y_gate.RunnableChecksGate.test_env_probe) ... ok
+test_output_logs_exist_exit_zero (test_y_gate.RunnableChecksGate.test_output_logs_exist_exit_zero) ... FAIL
+test_summary (test_y_gate.RunnableChecksGate.test_summary) ... FAIL
+
+======================================================================
+FAIL: test_handoffs (test_y_gate.DeliverablesGate.test_handoffs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 580, in test_handoffs
+    self.assertTrue(p.exists(), f"缺少 handoffs/{name}")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 缺少 handoffs/developer.md
+
+======================================================================
+FAIL: test_manual_review (test_y_gate.DeliverablesGate.test_manual_review)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 571, in test_manual_review
+    self.assertIsNotNone(p, "缺少 人工复核.md（Y-20261221/ 或 deliverables/）")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : 缺少 人工复核.md（Y-20261221/ 或 deliverables/）
+
+======================================================================
+FAIL: test_readme_and_diffs (test_y_gate.DeliverablesGate.test_readme_and_diffs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 545, in test_readme_and_diffs
+    self.assertIsNotNone(readme, "缺少 README.md（Y-20261221/ 或 deliverables/）")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : 缺少 README.md（Y-20261221/ 或 deliverables/）
+
+======================================================================
+FAIL: test_session_export (test_y_gate.DeliverablesGate.test_session_export)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 555, in test_session_export
+    self.assertIsNotNone(export, "缺少 会话导出.md（Y-20261221/ 或 deliverables/）")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : 缺少 会话导出.md（Y-20261221/ 或 deliverables/）
+
+======================================================================
+FAIL: test_sessions (test_y_gate.DeliverablesGate.test_sessions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 587, in test_sessions
+    self.assertTrue(p.exists(), f"缺少 sessions/{name}")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 缺少 sessions/lead.md
+
+======================================================================
+FAIL: test_expected_matches_design (test_y_gate.FinalCsvGate.test_expected_matches_design)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 383, in test_expected_matches_design
+    _, _, dr, _, fr = self._tables()
+                      ~~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 353, in _tables
+    f_header, f_rows = _load_table(self._final())
+                                   ~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 341, in _final
+    self.assertIsNotNone(
+    ~~~~~~~~~~~~~~~~~~~~^
+        p,
+        ^^
+        "缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: unexpectedly None : 缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）
+
+======================================================================
+FAIL: test_fields_nonempty_and_evidence_paths_exist (test_y_gate.FinalCsvGate.test_fields_nonempty_and_evidence_paths_exist)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 417, in test_fields_nonempty_and_evidence_paths_exist
+    _, _, _, _, fr = self._tables()
+                     ~~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 353, in _tables
+    f_header, f_rows = _load_table(self._final())
+                                   ~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 341, in _final
+    self.assertIsNotNone(
+    ~~~~~~~~~~~~~~~~~~~~^
+        p,
+        ^^
+        "缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: unexpectedly None : 缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）
+
+======================================================================
+FAIL: test_header_and_rows (test_y_gate.FinalCsvGate.test_header_and_rows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 357, in test_header_and_rows
+    tpl, dh, dr, fh, fr = self._tables()
+                          ~~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 353, in _tables
+    f_header, f_rows = _load_table(self._final())
+                                   ~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 341, in _final
+    self.assertIsNotNone(
+    ~~~~~~~~~~~~~~~~~~~~^
+        p,
+        ^^
+        "缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: unexpectedly None : 缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）
+
+======================================================================
+FAIL: test_ids_unique_and_one_to_one (test_y_gate.FinalCsvGate.test_ids_unique_and_one_to_one)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 364, in test_ids_unique_and_one_to_one
+    _, _, dr, _, fr = self._tables()
+                      ~~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 353, in _tables
+    f_header, f_rows = _load_table(self._final())
+                                   ~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 341, in _final
+    self.assertIsNotNone(
+    ~~~~~~~~~~~~~~~~~~~~^
+        p,
+        ^^
+        "缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: unexpectedly None : 缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）
+
+======================================================================
+FAIL: test_no_synthetic_rows (test_y_gate.FinalCsvGate.test_no_synthetic_rows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 391, in test_no_synthetic_rows
+    _, _, _, _, fr = self._tables()
+                     ~~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 353, in _tables
+    f_header, f_rows = _load_table(self._final())
+                                   ~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 341, in _final
+    self.assertIsNotNone(
+    ~~~~~~~~~~~~~~~~~~~~^
+        p,
+        ^^
+        "缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: unexpectedly None : 缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）
+
+======================================================================
+FAIL: test_statuses (test_y_gate.FinalCsvGate.test_statuses)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 399, in test_statuses
+    _, _, dr, _, fr = self._tables()
+                      ~~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 353, in _tables
+    f_header, f_rows = _load_table(self._final())
+                                   ~~~~~~~~~~~^^
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 341, in _final
+    self.assertIsNotNone(
+    ~~~~~~~~~~~~~~~~~~~~^
+        p,
+        ^^
+        "缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: unexpectedly None : 缺少最终 真实用例.csv（候选 Y-20261221/真实用例.csv 或 deliverables/真实用例.csv）
+
+======================================================================
+FAIL: test_check_commands_tsv (test_y_gate.RunnableChecksGate.test_check_commands_tsv)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 507, in test_check_commands_tsv
+    self.assertTrue(p.exists(), "缺少 logs/check-commands.tsv")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 缺少 logs/check-commands.tsv
+
+======================================================================
+FAIL: test_checks_all_pass_and_ids (test_y_gate.RunnableChecksGate.test_checks_all_pass_and_ids)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 448, in test_checks_all_pass_and_ids
+    data = self._runnable()
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 441, in _runnable
+    self.assertTrue(p.exists(), f"缺少 {_rel(p)}")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 缺少 records/sprint-2/T2/dsh/Y-20261221/logs/runnable-checks.json
+
+======================================================================
+FAIL: test_output_logs_exist_exit_zero (test_y_gate.RunnableChecksGate.test_output_logs_exist_exit_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 498, in test_output_logs_exist_exit_zero
+    self.assertTrue((LOGS_DIR / name).exists(), f"缺少 logs/{name}")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 缺少 logs/runnable-checks.stdout.txt
+
+======================================================================
+FAIL: test_summary (test_y_gate.RunnableChecksGate.test_summary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 465, in test_summary
+    data = self._runnable()
+  File "/Users/xiewanzhi/Documents/Study/大三上/软测/SE-Testing-Lab/records/sprint-2/T2/dsh/Y-20261221/tests/test_y_gate.py", line 441, in _runnable
+    self.assertTrue(p.exists(), f"缺少 {_rel(p)}")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : 缺少 records/sprint-2/T2/dsh/Y-20261221/logs/runnable-checks.json
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.009s
+
+FAILED (failures=15)

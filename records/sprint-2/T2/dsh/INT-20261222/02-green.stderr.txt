@@ -1,0 +1,29 @@
+test_missing_configuration_blocks_all_items_with_zero_passes (test_int_harness.RealModeBlockingTest.test_missing_configuration_blocks_all_items_with_zero_passes) ... ok
+test_real_mode_timeout_defaults_match_contract (test_int_harness.RealModeBlockingTest.test_real_mode_timeout_defaults_match_contract) ... ok
+test_unreachable_local_target_blocks_all_items_with_zero_passes (test_int_harness.RealModeBlockingTest.test_unreachable_local_target_blocks_all_items_with_zero_passes) ... ok
+test_auth_entry_and_malformed_id_rejections_leave_no_trace (test_int_harness.ReferenceStubAccessTest.test_auth_entry_and_malformed_id_rejections_leave_no_trace) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 401: 'Unauthorized'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 400: 'Bad Request'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 404: 'Not Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_refusal_timeout_mapping_recovery_and_restart_persistence (test_int_harness.ReferenceStubFaultTest.test_refusal_timeout_mapping_recovery_and_restart_persistence) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'Service Unavailable'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 504: 'Gateway Timeout'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 422: 'Unprocessable Content'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_success_values_history_projection_and_404_equivalence (test_int_harness.ReferenceStubHistoryTest.test_success_values_history_projection_and_404_equivalence) ... ok
+test_every_named_mutation_is_killed_by_expected_check_ids (test_int_harness.SyntheticSelfcheckTest.test_every_named_mutation_is_killed_by_expected_check_ids) ... ok
+test_reference_passes_all_stable_checks (test_int_harness.SyntheticSelfcheckTest.test_reference_passes_all_stable_checks) ... ok
+test_report_is_json_and_every_result_is_labelled_synthetic (test_int_harness.SyntheticSelfcheckTest.test_report_is_json_and_every_result_is_labelled_synthetic) ... ok
+test_selfcheck_does_not_scale_real_mode_timeouts (test_int_harness.SyntheticSelfcheckTest.test_selfcheck_does_not_scale_real_mode_timeouts) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 22.643s
+
+OK

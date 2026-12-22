@@ -1,0 +1,2 @@
+cwd: records/sprint-2/T2/dsh/INT-20261222/harness
+command: python3 -B -m unittest discover -s tests -v

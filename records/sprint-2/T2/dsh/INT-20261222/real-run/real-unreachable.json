@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "mode": "real",
+  "label": "real",
+  "counts_as_real": true,
+  "synthetic_selfcheck_counted": false,
+  "target": {
+    "baseUrl": "http://127.0.0.1:8080"
+  },
+  "blocked_reason": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused",
+  "checks": [
+    {
+      "id": "auth_anonymous_401",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "auth_system_admin_403",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "auth_tenant_admin_403",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "auth_regular_user_403",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "auth_engineer_allowed",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "entry_invalid_multiplier_rejected",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "entry_other_validation_rejected",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "run_multiplier_1_25_values",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "run_multiplier_1_0_values",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "history_success_semantics",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "history_failure_semantics",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "history_uuid_detail_rules",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "history_pagination_bounds",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "history_pagination_invalid",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "history_same_millisecond_order",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "isolation_same_tenant_read",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "isolation_same_tenant_list",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "isolation_cross_tenant_read_equivalence",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "isolation_cross_tenant_counts",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "isolation_account_switch",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "fault_slow_body_timeout",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "fault_connection_refused",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "fault_downstream_mapping",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "fault_recovery_retry",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    },
+    {
+      "id": "restart_persistence",
+      "status": "阻塞",
+      "detail": "目标不可达或无法连接: ConnectionRefusedError: [Errno 61] Connection refused"
+    }
+  ],
+  "summary": {
+    "total": 25,
+    "通过": 0,
+    "失败": 0,
+    "阻塞": 25
+  }
+}

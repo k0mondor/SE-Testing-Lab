@@ -1,0 +1,8 @@
+角色,身份/租户,POST /api/simulation/run,GET /api/simulation/history,GET /api/simulation/history/{runId},是否落库,依据
+匿名,无登录或登录失效,401 平台认证错误,401 平台认证错误,401 平台认证错误（A记录与不存在记录一致）,否（不写）,契约§1、§3
+系统管理员,平台系统管理员（无租户工程师身份）,403,403,403,否（不写）,契约§1、§3
+租户管理员,租户T1管理员（非工程师）,403,403,403,否（不写）,契约§1、§3
+普通用户,租户T1普通用户（非工程师）,403,403,403,否（不写）,契约§1、§3
+同租户工程师A,T1 / SIMULATION_ENGINEER / userId=A,受理后成功200；下游失败按契约4xx/5xx,200 本人摘要页,对A本人成功/失败记录200（成功含result；失败无result）；不存在记录404 HISTORY_NOT_FOUND,仅受理的POST写1条（成功或失败）；入口拒绝与GET不写,契约§1、§3、§4
+同租户工程师B,T1 / SIMULATION_ENGINEER / userId=B,受理后成功200；下游失败按契约4xx/5xx,200 仅本人记录,对A记录404 HISTORY_NOT_FOUND；不存在记录404 HISTORY_NOT_FOUND（响应等价）,仅受理的POST写1条（成功或失败）；入口拒绝与GET不写,契约§1、§4
+异租户工程师C,T2 / SIMULATION_ENGINEER / userId=C,受理后成功200（仅记入T2）；下游失败按契约4xx/5xx,200 仅T2本人记录,对A记录404 HISTORY_NOT_FOUND；不存在记录404 HISTORY_NOT_FOUND（响应等价）,仅受理的POST写1条（成功或失败）；入口拒绝与GET不写,契约§1、§4

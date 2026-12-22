@@ -1,0 +1,32 @@
+{"time":"2026-12-22T15:37:53+0800","tool":"read","target":"records/sprint-2/T2/dsh/task-packets/INT.md","result":"ok"}
+{"time":"2026-12-22T15:37:53+0800","tool":"read","target":"records/sprint-2/T2/dsh/task-packets/INT-首次判断.csv","result":"ok"}
+{"time":"2026-12-22T15:37:53+0800","tool":"read","target":"records/sprint-2/T2/dsh/task-packets/真实用例模板.csv","result":"ok"}
+{"time":"2026-12-22T15:37:53+0800","tool":"read","target":"docs/simulation-contract-v2.md","result":"ok"}
+{"time":"2026-12-22T15:37:53+0800","tool":"read","target":"docs/team-plan/05-functional-testing.md","result":"ok"}
+{"time":"2026-12-22T15:37:53+0800","tool":"bash","target":"printf DSH_SESSION_ID; shasum -a 256 task-packets/INT.md, INT-首次判断.csv, 真实用例模板.csv","result":"exit 0; session_id=1bdfb582-6c68-43b1-8f73-c2ecd421c06f; template_initial=d2159d8a..."}
+{"time":"2026-12-22T15:38:01+0800","tool":"bash","target":"mkdir -p records/sprint-2/T2/dsh/INT-20261222/first-output sessions","result":"exit 0"}
+{"time":"2026-12-22T15:38:05+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-首次判断.csv","result":"created; 5 lines"}
+{"time":"2026-12-22T15:38:05+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/first-output/INT-首次判断.csv","result":"created; 5 lines"}
+{"time":"2026-12-22T15:38:07+0800","tool":"bash","target":"shasum -a 256 两份判断CSV与三个模板/输入; cmp 两份CSV; python3 csv 校验; tee first-output/integrity.txt","result":"exit 0; 两份CSV hash d50be342...; IDENTICAL; 模板哈希未变; CSV 五列四行合法"}
+{"time":"2026-12-22T15:38:18+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/sessions/tester-role-tool-calls.jsonl","result":"created; 10 entries then appended"}
+{"time":"2026-12-22T15:38:18+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/sessions/tester-role.md","result":"created; self-recorded session log"}
+{"time":"2026-12-22T15:56:29+0800","tool":"glob+ls","target":"定位 requirements 白名单文件（未读其他记录）","result":"ok; 找到 requirements/{requirements.md,role-decisions.csv,test-design.md} 与 handoffs/requirements-to-tester.txt"}
+{"time":"2026-12-22T15:56:40+0800","tool":"read","target":"records/sprint-2/T2/dsh/INT-20261222/requirements/requirements.md","result":"ok; R1-R8"}
+{"time":"2026-12-22T15:56:40+0800","tool":"read","target":"records/sprint-2/T2/dsh/INT-20261222/handoffs/requirements-to-tester.txt","result":"ok"}
+{"time":"2026-12-22T15:56:48+0800","tool":"read","target":"records/sprint-2/T2/dsh/INT-20261222/requirements/role-decisions.csv","result":"ok; 7 角色"}
+{"time":"2026-12-22T15:56:48+0800","tool":"read","target":"records/sprint-2/T2/dsh/INT-20261222/requirements/test-design.md","result":"ok"}
+{"time":"2026-12-22T15:57:30+0800","tool":"bash","target":"python3 生成 records/sprint-2/T2/dsh/INT-20261222/real-cases-draft.csv（表头12列+前置条件,操作；26条）","result":"exit 0; sha256=0accc8f412f6a15430cad89f9eeca733e2da4ab407514401c61eac95917a4708"}
+{"time":"2026-12-22T15:58:11+0800","tool":"bash","target":"环境探测 01-11：date/git/tool-versions/lsof/docker info/processes/curl 8080,8081,3000,5173；输出存 records/sprint-2/T2/dsh/INT-20261222/real-run/readiness/","result":"wrapper exit 0；01/03/04/06=0，02 git=128（GIT_CONFIG_COUNT 环境缺键，后续重试），05 docker=1（daemon 未运行），07-11 curl=7（连接拒绝）；首次探测包装器参数错误已重跑覆盖"}
+{"time":"2026-12-22T15:58:25+0800","tool":"bash","target":"环境探测 12-15：git HEAD 重试、app 静态契约检查、浏览器可执行性、5432/3306/6379 端口","result":"exit 0；HEAD=090deff7a42f4bfe006a89139312aa722c64fa4d 分支 test/26-functional-sprint2；静态 10 tests OK（exit 0）；Chrome/Edge/npx 存在；DB 端口无监听"}
+{"time":"2026-12-22T15:58:30+0800","tool":"bash","target":"校验 real-cases-draft.csv 表头/14列/26行/ID唯一/状态集合/空实际证据；哈希首判与模板","result":"exit 0；26 用例、去重ID唯一；首判与模板哈希未变"}
+{"time":"2026-12-22T15:58:46+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/sessions/tester-role-tool-calls.jsonl 与 sessions/tester-role.md","result":"append 本轮记录"}
+{"time":"2026-12-22T16:07:34+0800","tool":"read","target":"records/sprint-2/T2/dsh/INT-20261222/harness/README.md","result":"ok; 真实模式用法与阻塞项说明"}
+{"time":"2026-12-22T16:07:55+0800","tool":"bash","target":"cd harness; env -u INT_* python3 -B int_harness.py --real --result-file ../real-run/real-missing-config.json","result":"exit=1; summary total=25 通过=0 失败=0 阻塞=25; counts_as_real=true; synthetic_selfcheck_counted=false; stderr 0B"}
+{"time":"2026-12-22T16:07:57+0800","tool":"bash","target":"cd harness; INT_BASE_URL=127.0.0.1:8080 + 6个 probe-dummy-* 令牌 python3 -B int_harness.py --real --result-file ../real-run/real-unreachable.json","result":"exit=1; summary total=25 通过=0 失败=0 阻塞=25; counts_as_real=true; synthetic_selfcheck_counted=false; blocked_reason=ConnectionRefusedError; stderr 0B"}
+{"time":"2026-12-22T16:08:05+0800","tool":"bash","target":"python3 解析两次 real 结果 JSON 的 summary/mode/counts_as_real/synthetic_selfcheck_counted/target/blocked_reason","result":"exit 0; 两次均 25 阻塞；未产生真实响应"}
+{"time":"2026-12-22T16:08:20+0800","tool":"bash","target":"python3 由 real-cases-draft.csv 生成 records/sprint-2/T2/dsh/INT-20261222/real-cases.csv（26 条同列；填实际/状态/证据/缺陷/复测；INT22-19 前置 green→就绪）","result":"exit 0; 阻塞25 未执行1 通过0 失败0; sha256=ff3f808fab72936ede7d98d996ecab67ef508f70e7a7d0bbf8b9f6dd3852101f"}
+{"time":"2026-12-22T16:08:25+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/real-run/README.md 与 records/sprint-2/T2/dsh/INT-20261222/handoffs/tester-to-lead.txt","result":"created; handoff 84字"}
+{"time":"2026-12-22T16:08:18+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/sessions/tester-role-tool-calls.jsonl 与 sessions/tester-role.md","result":"append 真实执行轮记录"}
+{"time":"2026-12-22T16:08:22+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/handoffs/tester-to-lead.txt","result":"修正为≤100字（原108字）；见本轮会话记录"}
+{"time":"2026-12-22T16:09:16+0800","tool":"bash","target":"python3 仅改 records/sprint-2/T2/dsh/INT-20261222/real-cases.csv 中 INT22-05/06/09 前置 green→就绪；重建旧版校验哈希 ff3f808f… 后逐格 diff；重新校验 26 行/25阻塞/1未执行/唯一去重ID","result":"exit 0; 仅 3 格（前置条件）变化；新 sha256=ab98e4b20e7f0bf3d4746b43d1bc687abf01f92ec6c9f64494832eede2c6c44d"}
+{"time":"2026-12-22T16:09:16+0800","tool":"write","target":"records/sprint-2/T2/dsh/INT-20261222/sessions/tester-role-tool-calls.jsonl 与 sessions/tester-role.md","result":"append 定稿措辞修正记录"}
